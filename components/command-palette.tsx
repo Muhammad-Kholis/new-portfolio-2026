@@ -57,6 +57,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
   const pages = [
     { href: "/", label: t(uiDictionary.nav.home), icon: IconHome },
     { href: "/projects", label: t(uiDictionary.nav.projects), icon: IconFolder },
+    { href: "/activity", label: t(uiDictionary.nav.activity), icon: IconBuildingStore },
     { href: "/studio", label: "Kholis Studio", icon: IconBuildingStore },
     { href: "/dashboard", label: t(uiDictionary.nav.dashboard), icon: IconLayoutDashboard },
     { href: "/about", label: t(uiDictionary.nav.about), icon: IconUser },

@@ -89,7 +89,7 @@ export const projectsData: Project[] = [
     role: { en: "Full-Stack & Mobile Developer", id: "Full-Stack & Mobile Developer" },
     status: "In Production",
     featured: true,
-    coverImage: "/Portfolio/webportfolio.webp",
+    coverImage: "/Portfolio/ZelloPOS.png",
     tags: ["Flutter", "Next.js", "Supabase", "POS", "Mobile"],
     techStack: ["Flutter", "Dart", "Next.js", "Supabase", "PostgreSQL"],
     liveUrl: "https://kholis.vercel.app",
@@ -117,6 +117,43 @@ export const projectsData: Project[] = [
     ],
   },
   {
+    slug: "sistem-erp-pt-semadam",
+    title: {
+      en: "PT Semadam ERP System",
+      id: "Sistem ERP PT Semadam",
+    },
+    subtitle: {
+      en: "Web-based Enterprise Resource Planning for inventory, transactions, and reporting.",
+      id: "Sistem web ERP terintegrasi untuk inventaris, transaksi, dan pelaporan bisnis.",
+    },
+    discipline: "it",
+    year: 2025,
+    client: "PT Semadam",
+    role: { en: "Full-Stack Web Developer", id: "Full-Stack Web Developer" },
+    status: "Completed",
+    featured: true,
+    coverImage: "/Portfolio/erpptsemadam.png",
+    tags: ["Next.js", "Supabase", "ERP", "RBAC"],
+    techStack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
+    repoUrl: "https://github.com/TissuGalon",
+    overview: {
+      en: "Enterprise Resource Planning (ERP) web system for PT Semadam designed to streamline core business operations, featuring integrated modules for inventory, transactions, and role-based reporting.",
+      id: "Sistem web Enterprise Resource Planning (ERP) untuk PT Semadam guna menyederhanakan operasional bisnis inti, menampilkan modul terintegrasi untuk inventaris, transaksi, dan pelaporan dengan kontrol akses berbasis peran.",
+    },
+    challenge: {
+      en: "Manual tracking across inventory and transaction departments caused reporting delays and inconsistent access control.",
+      id: "Pencatatan manual di bagian inventaris dan transaksi menyebabkan keterlambatan laporan dan kontrol akses yang kurang terstruktur.",
+    },
+    solution: {
+      en: "Delivered a modular Next.js + Supabase web application with role-based access control (RBAC) and automated operational reports.",
+      id: "Menghadirkan aplikasi web modular Next.js + Supabase dengan kontrol akses berbasis peran (RBAC) serta laporan operasional otomatis.",
+    },
+    architecture: {
+      en: "Next.js App Router with Supabase Auth, Postgres relational schema, and role-scoped policies.",
+      id: "Next.js App Router dengan Supabase Auth, skema relasional Postgres, dan kebijakan akses berbasis peran.",
+    },
+  },
+  {
     slug: "parzello-website",
     title: {
       en: "Parzello Digital Agency Website",
@@ -126,16 +163,16 @@ export const projectsData: Project[] = [
       en: "Official web presence for Parzello digital agency with clean modern UI.",
       id: "Situs web resmi untuk agensi digital Parzello dengan desain UI modern dan bersih.",
     },
-    discipline: "design",
+    discipline: "it",
     year: 2025,
     client: "Parzello Agency",
     role: { en: "UI/UX & Frontend Developer", id: "UI/UX & Frontend Developer" },
     status: "Completed",
     featured: true,
-    coverImage: "/Portfolio/parzelloweb.webp",
-    tags: ["Next.js", "Tailwind CSS", "UI/UX", "Figma"],
-    deliverables: ["Landing Page UI", "Responsive Web Build", "Visual Identity System"],
-    palette: ["#09090B", "#F4F4F5", "#6366F1", "#14B8A6"],
+    coverImage: "/Portfolio/ParzelloWebNew.png",
+    tags: ["Next.js", "Tailwind CSS", "UI/UX", "Web"],
+    techStack: ["Next.js", "React", "Tailwind CSS", "Figma"],
+    repoUrl: "https://github.com/TissuGalon",
     overview: {
       en: "Official website for Parzello digital agency showcasing services, case studies, and conversion-focused UI design.",
       id: "Situs web resmi untuk agensi digital Parzello yang menampilkan layanan, portofolio, dan desain UI yang modern serta bersih.",
@@ -148,12 +185,10 @@ export const projectsData: Project[] = [
       en: "Designed in Figma and implemented with Next.js and Tailwind CSS for responsive typography and crisp component spacing.",
       id: "Dirancang di Figma dan diimplementasikan menggunakan Next.js dan Tailwind CSS dengan tipografi responsif serta tata letak yang presisi.",
     },
-    gallery: [
-      {
-        src: "/Portfolio/parzelloweb.webp",
-        caption: { en: "Parzello Agency Website Showcase", id: "Tampilan Website Agensi Parzello" },
-      },
-    ],
+    architecture: {
+      en: "Next.js App Router static/hybrid web build styled with Tailwind CSS.",
+      id: "Aplikasi web Next.js App Router dengan styling Tailwind CSS.",
+    },
   },
   {
     slug: "ticzy-money-tracker-app",
@@ -207,7 +242,7 @@ export const projectsData: Project[] = [
     client: "UKM POLICY — PNL",
     role: { en: "Head of Programming & Web Dev", id: "Ketua Bidang Pemrograman & Web Dev" },
     status: "Completed",
-    featured: true,
+    featured: false,
     coverImage: "/Portfolio/webpolicy.webp",
     tags: ["Next.js", "Tailwind CSS", "Community", "Web"],
     techStack: ["Next.js", "React", "Tailwind CSS"],
@@ -227,43 +262,6 @@ export const projectsData: Project[] = [
     architecture: {
       en: "Next.js web application with responsive Tailwind CSS layout.",
       id: "Aplikasi web Next.js dengan tata letak responsif Tailwind CSS.",
-    },
-  },
-  {
-    slug: "sistem-erp-pt-semadam",
-    title: {
-      en: "PT Semadam ERP System",
-      id: "Sistem ERP PT Semadam",
-    },
-    subtitle: {
-      en: "Web-based Enterprise Resource Planning for inventory, transactions, and reporting.",
-      id: "Sistem web ERP terintegrasi untuk inventaris, transaksi, dan pelaporan bisnis.",
-    },
-    discipline: "it",
-    year: 2025,
-    client: "PT Semadam",
-    role: { en: "Full-Stack Web Developer", id: "Full-Stack Web Developer" },
-    status: "Completed",
-    featured: false,
-    coverImage: "/images/project-it-emr.svg",
-    tags: ["Next.js", "Supabase", "ERP", "RBAC"],
-    techStack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
-    repoUrl: "https://github.com/TissuGalon",
-    overview: {
-      en: "Enterprise Resource Planning (ERP) web system for PT Semadam designed to streamline core business operations, featuring integrated modules for inventory, transactions, and role-based reporting.",
-      id: "Sistem web Enterprise Resource Planning (ERP) untuk PT Semadam guna menyederhanakan operasional bisnis inti, menampilkan modul terintegrasi untuk inventaris, transaksi, dan pelaporan dengan kontrol akses berbasis peran.",
-    },
-    challenge: {
-      en: "Manual tracking across inventory and transaction departments caused reporting delays and inconsistent access control.",
-      id: "Pencatatan manual di bagian inventaris dan transaksi menyebabkan keterlambatan laporan dan kontrol akses yang kurang terstruktur.",
-    },
-    solution: {
-      en: "Delivered a modular Next.js + Supabase web application with role-based access control (RBAC) and automated operational reports.",
-      id: "Menghadirkan aplikasi web modular Next.js + Supabase dengan kontrol akses berbasis peran (RBAC) serta laporan operasional otomatis.",
-    },
-    architecture: {
-      en: "Next.js App Router with Supabase Auth, Postgres relational schema, and role-scoped policies.",
-      id: "Next.js App Router dengan Supabase Auth, skema relasional Postgres, dan kebijakan akses berbasis peran.",
     },
   },
   {
@@ -310,19 +308,19 @@ export const projectsData: Project[] = [
       id: "E-Konsul PNL",
     },
     subtitle: {
-      en: "Academic consultation mobile app UI & build for students and lecturers at PNL.",
+      en: "Academic consultation mobile app for students and lecturers at PNL.",
       id: "Aplikasi konsultasi akademik untuk mahasiswa dan dosen di Politeknik Negeri Lhokseumawe.",
     },
-    discipline: "design",
+    discipline: "it",
     year: 2024,
     client: "Politeknik Negeri Lhokseumawe",
     role: { en: "UI/UX & Mobile Developer", id: "UI/UX & Mobile Developer" },
     status: "Completed",
     featured: false,
     coverImage: "/Portfolio/ekonsul.webp",
-    tags: ["Flutter", "Firebase", "UI/UX", "Education"],
-    deliverables: ["Mobile UI/UX Prototype", "Consultation Booking Flow", "Flutter Implementation"],
-    palette: ["#18181B", "#F4F4F5", "#0EA5E9", "#10B981"],
+    tags: ["Flutter", "Firebase", "Mobile", "Education"],
+    techStack: ["Flutter", "Dart", "Firebase", "Figma"],
+    repoUrl: "https://github.com/TissuGalon",
     overview: {
       en: "Consultation app connecting students and lecturers at Politeknik Negeri Lhokseumawe with structured scheduling and chat.",
       id: "Aplikasi konsultasi yang menghubungkan mahasiswa dan dosen di Politeknik Negeri Lhokseumawe secara terstruktur.",
@@ -335,12 +333,10 @@ export const projectsData: Project[] = [
       en: "Designed a clear mobile consultation flow in Figma and built it with Flutter and Firebase.",
       id: "Merancang alur konsultasi mobile yang jelas di Figma dan membangunnya menggunakan Flutter serta Firebase.",
     },
-    gallery: [
-      {
-        src: "/Portfolio/ekonsul.webp",
-        caption: { en: "E-Konsul Mobile Interface", id: "Antarmuka Mobile E-Konsul" },
-      },
-    ],
+    architecture: {
+      en: "Flutter mobile application backed by Firebase Auth and Cloud Firestore.",
+      id: "Aplikasi mobile Flutter dengan backend Firebase Auth dan Cloud Firestore.",
+    },
   },
   {
     slug: "emergency-center-emter",
@@ -389,16 +385,16 @@ export const projectsData: Project[] = [
       en: "Modern UI/UX mobile delivery app built with Flutter and Dart.",
       id: "Aplikasi mobile pengantaran dengan fokus UI/UX modern menggunakan Flutter & Dart.",
     },
-    discipline: "design",
+    discipline: "it",
     year: 2023,
-    client: "Mobile UI/UX Showcase",
+    client: "Mobile App Project",
     role: { en: "Flutter & UI Designer", id: "Flutter & UI Designer" },
     status: "Completed",
     featured: false,
     coverImage: "/Portfolio/sipaling.webp",
-    tags: ["Flutter", "Dart", "UI/UX", "Mobile"],
-    deliverables: ["Mobile UI Kit", "Order Tracking Screens", "Flutter Prototype"],
-    palette: ["#18181B", "#F43F5E", "#F4F4F5", "#27272A"],
+    tags: ["Flutter", "Dart", "Mobile", "UI/UX"],
+    techStack: ["Flutter", "Dart", "Figma"],
+    repoUrl: "https://github.com/TissuGalon",
     overview: {
       en: "Mobile delivery application project built with Flutter focusing on clean, modern UI/UX patterns and smooth ordering flows.",
       id: "Proyek aplikasi mobile pengantaran yang dibangun dengan Flutter dengan fokus pada pola UI/UX modern dan alur pemesanan yang mulus.",
@@ -411,12 +407,10 @@ export const projectsData: Project[] = [
       en: "Crafted modular card components and clear step indicators using Flutter custom widgets.",
       id: "Merancang komponen kartu modular dan indikator tahapan yang jelas menggunakan widget kustom Flutter.",
     },
-    gallery: [
-      {
-        src: "/Portfolio/sipaling.webp",
-        caption: { en: "Sipaling Delivery Mobile Screens", id: "Tampilan Layar Sipaling Delivery" },
-      },
-    ],
+    architecture: {
+      en: "Flutter multi-screen mobile architecture with modular custom widgets.",
+      id: "Arsitektur mobile multi-layar Flutter dengan widget kustom modular.",
+    },
   },
   {
     slug: "personal-portfolio-v1",
@@ -455,45 +449,6 @@ export const projectsData: Project[] = [
       en: "Next.js App Router deployed on Vercel.",
       id: "Next.js App Router yang di-deploy di Vercel.",
     },
-  },
-  {
-    slug: "komit-pnl-digihub-creative",
-    title: {
-      en: "Komit PNL — Digihub Visual & Branding",
-      id: "Komit PNL — Aset Visual & Branding Digihub",
-    },
-    subtitle: {
-      en: "Creative visual assets, event publications, and digital branding materials.",
-      id: "Perancangan aset visual kreatif, materi publikasi digital, dan branding organisasi.",
-    },
-    discipline: "design",
-    year: 2025,
-    client: "Komit PNL",
-    role: { en: "Digihub Division Member", id: "Anggota Divisi Digihub" },
-    status: "Completed",
-    featured: false,
-    coverImage: "/Dokumentasi/komitpnl.webp",
-    tags: ["Photoshop", "Canva", "Figma", "Branding"],
-    deliverables: ["Event Posters", "Social Media Kits", "Digital Branding Assets"],
-    palette: ["#18181B", "#F59E0B", "#E11D48", "#FAFAFA"],
-    overview: {
-      en: "Designed high-quality creative visual assets and digital publication materials supporting organization events and branding at Politeknik Negeri Lhokseumawe.",
-      id: "Merancang dan menyediakan aset visual kreatif serta materi publikasi digital berkualitas tinggi untuk mendukung seluruh kegiatan dan branding organisasi.",
-    },
-    challenge: {
-      en: "Maintaining a cohesive visual identity across diverse campus tech events and social channels.",
-      id: "Menjaga konsistensi identitas visual di berbagai kegiatan teknologi kampus dan kanal media sosial.",
-    },
-    solution: {
-      en: "Built reusable visual templates and publication kits using Photoshop, Figma, and Canva.",
-      id: "Membuat templat visual dan paket publikasi yang konsisten menggunakan Photoshop, Figma, dan Canva.",
-    },
-    gallery: [
-      {
-        src: "/Dokumentasi/komitpnl.webp",
-        caption: { en: "Komit PNL Team & Digihub Documentation", id: "Dokumentasi Tim Komit PNL & Digihub" },
-      },
-    ],
   },
 ]
 

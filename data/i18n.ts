@@ -16,6 +16,7 @@ export const uiDictionary = {
     home: { en: "Home", id: "Beranda" },
     dashboard: { en: "Dashboard", id: "Dasbor" },
     projects: { en: "Projects", id: "Proyek" },
+    activity: { en: "Activity", id: "Aktivitas" },
     about: { en: "About", id: "Tentang" },
     contact: { en: "Contact", id: "Kontak" },
   },
