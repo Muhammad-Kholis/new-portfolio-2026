@@ -42,8 +42,6 @@ export function TopNavbar() {
     { href: "/", label: t(uiDictionary.nav.home) },
     { href: "/projects", label: t(uiDictionary.nav.projects) },
     { href: "/activity", label: t(uiDictionary.nav.activity) },
-    { href: "/studio", label: "Studio" },
-    { href: "/dashboard", label: t(uiDictionary.nav.dashboard) },
     { href: "/about", label: t(uiDictionary.nav.about) },
     { href: "/contact", label: t(uiDictionary.nav.contact) },
   ]
