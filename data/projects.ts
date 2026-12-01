@@ -995,6 +995,123 @@ export const projectsData: Project[] = [
       },
     ],
   },
+  {
+    slug: "dokumentasi-festival-technology-policy-ii-2024",
+    title: {
+      en: "Festival Technology POLICY II – 2024 Documentation",
+      id: "Dokumentasi Festival Technology POLICY II - 2024",
+    },
+    subtitle: {
+      en: "Official event documentation and aftermovie for Festival Technology POLICY II 2024 at Politeknik Negeri Lhokseumawe.",
+      id: "Dokumentasi resmi dan aftermovie acara Festival Technology POLICY II 2024 di Politeknik Negeri Lhokseumawe.",
+    },
+    discipline: "editing",
+    year: 2024,
+    client: "UKM POLICY – Politeknik Negeri Lhokseumawe",
+    role: {
+      en: "Video Editor & Videographer",
+      id: "Video Editor & Videografer",
+    },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/festival-technology-policy-ii-2024.jpg",
+    tags: ["Video Editing", "Event Documentation", "Aftermovie", "POLICY II", "PNL"],
+    duration: "Aftermovie",
+    aspectRatio: "16:9",
+    videoUrl: "https://www.youtube.com/embed/-FnK6Ccs7TQ",
+    software: ["CapCut"],
+    gear: ["Canon EOS 250D"],
+    overview: {
+      en: "Official video documentation capturing the energy, tech competitions, seminars, and collaborative moments of Festival Technology POLICY II (2024) hosted at Politeknik Negeri Lhokseumawe.",
+      id: "Video dokumentasi resmi yang merangkum kemeriahan, rangkaian kompetisi teknologi, seminar, serta momen kolaborasi dalam acara Festival Technology POLICY II (2024) di Politeknik Negeri Lhokseumawe.",
+    },
+    challenge: {
+      en: "Consolidating multi-session event footage from various indoor and stage lighting conditions into a cohesive, engaging narrative.",
+      id: "Menggabungkan rekaman dari berbagai sesi acara dengan kondisi pencahayaan panggung dan ruangan yang beragam menjadi satu alur cerita yang padu dan menarik.",
+    },
+    solution: {
+      en: "Applied rhythmic pacing, clean transitions, color matching, and audio mixing to highlight key event milestones and participant enthusiasm.",
+      id: "Menerapkan ritme editing yang dinamis, transisi yang rapi, penyelarasan warna (color matching), serta mixing audio untuk menonjolkan momen puncak acara.",
+    },
+  },
+  {
+    slug: "cinematic-edits-rizka-amanda",
+    title: {
+      en: "Cinematic Edits | Inframe: Rizka Amanda",
+      id: "Cinematic Edits | Inframe : Rizka Amanda",
+    },
+    subtitle: {
+      en: "Cinematic portrait video edit featuring atmospheric pacing, smooth transitions, and mood-driven color grading.",
+      id: "Video cinematic portrait dengan ritme editing yang halus, transisi mulus, serta color grading yang membangun suasana.",
+    },
+    discipline: "editing",
+    year: 2026,
+    client: "Rizka Amanda",
+    role: {
+      en: "Video Editor & Colorist",
+      id: "Video Editor & Colorist",
+    },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/cinematic-edits-rizka-amanda.jpg",
+    tags: ["Video Editing", "Cinematic", "Color Grading", "Portrait"],
+    duration: "Cinematic Edit",
+    aspectRatio: "16:9",
+    videoUrl: "https://www.youtube.com/embed/BRse-S6gI4Y",
+    software: ["Premiere Pro"],
+    gear: ["iPhone"],
+    overview: {
+      en: "A cinematic portrait edit featuring Rizka Amanda, crafted to highlight natural movement, expressive framing, and an emotional visual tone.",
+      id: "Karya video editing bergaya cinematic portrait bersama Rizka Amanda yang menonjolkan gerakan natural, komposisi visual ekspresif, serta nuansa warna yang emosional.",
+    },
+    challenge: {
+      en: "Maintaining a consistent cinematic mood and seamless visual flow across varying natural light conditions.",
+      id: "Menjaga konsistensi mood sinematik dan alur visual yang mulus di tengah variasi pencahayaan alami.",
+    },
+    solution: {
+      en: "Combined beat-synced cuts, speed-ramping, and cohesive color grading in Premiere Pro to produce a polished cinematic sequence.",
+      id: "Mengombinasikan pemotongan klip sesuai ketukan musik, speed-ramping, dan color grading yang seragam di Premiere Pro untuk menghasilkan rangkaian visual yang rapi.",
+    },
+  },
+  {
+    slug: "a-moment-in-the-deep",
+    title: {
+      en: "A Moment in the Deep",
+      id: "A Moment in the Deep",
+    },
+    subtitle: {
+      en: "Atmospheric short cinematic video edit shot on mobile and finished in Premiere Pro.",
+      id: "Video pendek sinematik bernuansa atmosferik yang direkam menggunakan ponsel dan disunting di Premiere Pro.",
+    },
+    discipline: "editing",
+    year: 2026,
+    client: "Personal Project",
+    role: {
+      en: "Video Editor & Videographer",
+      id: "Video Editor & Videografer",
+    },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/a-moment-in-the-deep.jpg",
+    tags: ["Video Editing", "Cinematic", "Mobile Filmmaking", "Color Grading"],
+    duration: "Short Film / Reel",
+    aspectRatio: "16:9",
+    videoUrl: "https://www.youtube.com/embed/fWlrIU3ldKo",
+    software: ["Premiere Pro"],
+    gear: ["Poco X3 Pro"],
+    overview: {
+      en: "\"A Moment in the Deep\" is an atmospheric visual edit exploring moody pacing, deep-toned color grading, and immersive sound design, proving that compelling storytelling can be captured on a smartphone.",
+      id: "\"A Moment in the Deep\" adalah karya video editing bernuansa atmosferik yang mengeksplorasi ritme tenang, color grading bernuansa dalam, dan tata suara imersif dengan rekaman kamera ponsel.",
+    },
+    challenge: {
+      en: "Maximizing dynamic range and maintaining clean visual texture from smartphone footage under low-light or high-contrast scenes.",
+      id: "Memaksimalkan dynamic range dan menjaga tekstur gambar tetap bersih dari rekaman kamera ponsel pada kondisi cahaya minim atau kontras tinggi.",
+    },
+    solution: {
+      en: "Used careful exposure control during shooting followed by Lumetri color grading, subtle grain balancing, and sound layering in Premiere Pro.",
+      id: "Mengontrol eksposur secara cermat saat pengambilan gambar, lalu menerapkan Lumetri color grading, penyeimbangan tekstur, serta layering audio di Premiere Pro.",
+    },
+  },
 ]
 
 export const monthlyOutputData = [
