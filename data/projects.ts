@@ -7,6 +7,19 @@ export type Discipline =
   | "photography"
   | "videography"
 
+export function getProjectCategorySlug(
+  discipline: Discipline
+): "it" | "design" | "editing" | "photography" {
+  return discipline === "videography" ? "editing" : discipline
+}
+
+export function getProjectHref(project: {
+  slug: string
+  discipline: Discipline
+}): string {
+  return `/projects/${getProjectCategorySlug(project.discipline)}/${project.slug}`
+}
+
 export type ProjectStatus = "Completed" | "In Production" | "Case Study"
 
 interface BaseProject {

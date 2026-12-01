@@ -17,7 +17,7 @@ import {
 } from "@tabler/icons-react"
 
 import { uiDictionary } from "@/data/i18n"
-import { projectsData } from "@/data/projects"
+import { getProjectHref, projectsData } from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
 
 interface CommandPaletteProps {
@@ -146,7 +146,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
                 <button
                   key={project.slug}
                   type="button"
-                  onClick={() => navigate(`/projects/${project.slug}`)}
+                  onClick={() => navigate(getProjectHref(project))}
                   className="flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-sm transition-colors hover:bg-muted"
                 >
                   <span className="truncate">{t(project.title)}</span>

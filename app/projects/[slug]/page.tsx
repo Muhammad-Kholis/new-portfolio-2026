@@ -1,21 +1,39 @@
+import { Suspense } from "react"
 import type { Metadata } from "next"
-import { notFound } from "next/navigation"
+import { notFound, redirect } from "next/navigation"
 
-import { projectsData } from "@/data/projects"
-import { ProjectDetailView } from "@/components/projects/project-detail-view"
+import { uiDictionary } from "@/data/i18n"
+import { getProjectHref, projectsData } from "@/data/projects"
+import { ProjectsCatalog } from "@/components/projects/projects-catalog"
 
-interface ProjectDetailPageProps {
+const categorySlugs = ["it", "design", "editing", "photography"] as const
+type CategorySlug = (typeof categorySlugs)[number]
+
+function isCategorySlug(slug: string): slug is CategorySlug {
+  return (categorySlugs as readonly string[]).includes(slug)
+}
+
+interface ProjectCategoryPageProps {
   params: Promise<{ slug: string }>
 }
 
 export async function generateStaticParams() {
-  return projectsData.map((project) => ({ slug: project.slug }))
+  return categorySlugs.map((slug) => ({ slug }))
 }
 
 export async function generateMetadata({
   params,
-}: ProjectDetailPageProps): Promise<Metadata> {
+}: ProjectCategoryPageProps): Promise<Metadata> {
   const { slug } = await params
+
+  if (isCategorySlug(slug)) {
+    const label = uiDictionary.disciplines[slug].en
+    return {
+      title: `Projects — ${label}`,
+      description: `Portfolio projects in ${label}.`,
+    }
+  }
+
   const project = projectsData.find((p) => p.slug === slug)
   if (!project) return { title: "Project Not Found" }
 
@@ -25,23 +43,27 @@ export async function generateMetadata({
   }
 }
 
-export default async function ProjectDetailPage({
+export default async function ProjectCategoryPage({
   params,
-}: ProjectDetailPageProps) {
+}: ProjectCategoryPageProps) {
   const { slug } = await params
-  const index = projectsData.findIndex((p) => p.slug === slug)
-  if (index === -1) notFound()
 
-  const project = projectsData[index]
-  const prevProject = index > 0 ? projectsData[index - 1] : null
-  const nextProject =
-    index < projectsData.length - 1 ? projectsData[index + 1] : null
+  if (isCategorySlug(slug)) {
+    return (
+      <Suspense
+        fallback={
+          <div className="py-12 text-sm text-muted-foreground">
+            Loading projects...
+          </div>
+        }
+      >
+        <ProjectsCatalog initialDiscipline={slug} />
+      </Suspense>
+    )
+  }
 
-  return (
-    <ProjectDetailView
-      project={project}
-      prevProject={prevProject}
-      nextProject={nextProject}
-    />
-  )
+  const project = projectsData.find((p) => p.slug === slug)
+  if (!project) notFound()
+
+  redirect(getProjectHref(project))
 }

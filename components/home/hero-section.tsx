@@ -192,7 +192,7 @@ export function HeroSection() {
                 </h2>
               </div>
               <Link
-                href={`/projects?discipline=${active.key}`}
+                href={`/projects/${active.key}`}
                 className="text-xs font-medium text-muted-foreground hover:text-foreground hover:underline"
               >
                 {locale === "id" ? "Lihat karya →" : "See works →"}

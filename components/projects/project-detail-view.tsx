@@ -14,7 +14,11 @@ import {
 } from "@tabler/icons-react"
 
 import { uiDictionary } from "@/data/i18n"
-import type { Project } from "@/data/projects"
+import {
+  getProjectCategorySlug,
+  getProjectHref,
+  type Project,
+} from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
 import {
   LightboxGallery,
@@ -41,7 +45,7 @@ export function ProjectDetailView({
     <article className="space-y-8">
       <div>
         <Link
-          href="/projects"
+          href={`/projects/${getProjectCategorySlug(project.discipline)}`}
           className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           <IconArrowLeft className="size-3.5" stroke={1.75} />
@@ -341,7 +345,7 @@ export function ProjectDetailView({
       <nav className="grid grid-cols-1 gap-3 border-t border-border pt-6 sm:grid-cols-2">
         {prevProject ? (
           <Link
-            href={`/projects/${prevProject.slug}`}
+            href={getProjectHref(prevProject)}
             className="flex items-center gap-3 rounded-xl border border-border bg-card p-4 transition-colors hover:border-foreground/30"
           >
             <IconArrowLeft className="size-4 shrink-0 text-muted-foreground" />
@@ -360,7 +364,7 @@ export function ProjectDetailView({
 
         {nextProject && (
           <Link
-            href={`/projects/${nextProject.slug}`}
+            href={getProjectHref(nextProject)}
             className="flex items-center justify-end gap-3 rounded-xl border border-border bg-card p-4 text-right transition-colors hover:border-foreground/30"
           >
             <div className="min-w-0">

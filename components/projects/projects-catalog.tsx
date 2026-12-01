@@ -3,11 +3,16 @@
 import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { useSearchParams } from "next/navigation"
+import { useRouter, useSearchParams } from "next/navigation"
 import { IconArrowUpRight, IconSearch, IconX } from "@tabler/icons-react"
 
 import { uiDictionary } from "@/data/i18n"
-import { projectsData, type Discipline, type Project } from "@/data/projects"
+import {
+  getProjectHref,
+  projectsData,
+  type Discipline,
+  type Project,
+} from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
 import { Badge } from "@/components/ui/badge"
 import { Input } from "@/components/ui/input"
@@ -38,7 +43,7 @@ function ProjectTimelineCard({ project }: { project: Project }) {
 
   return (
     <Link
-      href={`/projects/${project.slug}`}
+      href={getProjectHref(project)}
       className="group flex flex-col gap-5 p-4 transition-colors hover:bg-muted/30 sm:flex-row sm:items-center sm:p-5"
     >
       <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-xl border border-border bg-muted/40 sm:w-56 md:w-64">
@@ -91,15 +96,33 @@ function ProjectTimelineCard({ project }: { project: Project }) {
   )
 }
 
-export function ProjectsCatalog() {
+export function ProjectsCatalog({
+  initialDiscipline,
+}: {
+  initialDiscipline?: DisciplineFilter
+} = {}) {
   const { locale, t } = useLanguage()
+  const router = useRouter()
   const searchParams = useSearchParams()
-  const initialParam = searchParams.get("discipline") as DisciplineFilter | null
+  const queryParam = searchParams.get("discipline") as DisciplineFilter | null
 
-  const [activeFilter, setActiveFilter] = React.useState<DisciplineFilter>(
-    initialParam && filters.includes(initialParam) ? initialParam : "all"
-  )
+  const resolvedInitial =
+    initialDiscipline && filters.includes(initialDiscipline)
+      ? initialDiscipline
+      : queryParam && filters.includes(queryParam)
+        ? queryParam
+        : "all"
+
+  const [activeFilter, setActiveFilter] =
+    React.useState<DisciplineFilter>(resolvedInitial)
   const [query, setQuery] = React.useState("")
+
+  const handleFilterClick = (key: DisciplineFilter) => {
+    setActiveFilter(key)
+    router.push(key === "all" ? "/projects" : `/projects/${key}`, {
+      scroll: false,
+    })
+  }
 
   const featuredProjects = React.useMemo(
     () => projectsData.filter((p) => p.featured),
@@ -220,7 +243,7 @@ export function ProjectsCatalog() {
               <button
                 key={key}
                 type="button"
-                onClick={() => setActiveFilter(key)}
+                onClick={() => handleFilterClick(key)}
                 className={cn(
                   "inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors",
                   active

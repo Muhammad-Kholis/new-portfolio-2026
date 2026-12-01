@@ -3,7 +3,7 @@
 import Link from "next/link"
 
 import { uiDictionary } from "@/data/i18n"
-import { projectsData } from "@/data/projects"
+import { getProjectHref, projectsData } from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
 import { Badge } from "@/components/ui/badge"
 import {
@@ -47,7 +47,7 @@ export function PortfolioTable() {
               <TableRow key={project.slug}>
                 <TableCell className="font-medium">
                   <Link
-                    href={`/projects/${project.slug}`}
+                    href={getProjectHref(project)}
                     className="hover:underline"
                   >
                     {t(project.title)}

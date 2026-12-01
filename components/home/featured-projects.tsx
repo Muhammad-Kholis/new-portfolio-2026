@@ -5,7 +5,7 @@ import Link from "next/link"
 import { IconArrowRight, IconArrowUpRight } from "@tabler/icons-react"
 
 import { uiDictionary } from "@/data/i18n"
-import { projectsData } from "@/data/projects"
+import { getProjectHref, projectsData } from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
 import { Badge } from "@/components/ui/badge"
 import { cn } from "@/lib/utils"
@@ -39,7 +39,7 @@ export function FeaturedProjects() {
       {/* Hero Featured Card */}
       {heroProject && (
         <Link
-          href={`/projects/${heroProject.slug}`}
+          href={getProjectHref(heroProject)}
           className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-foreground/25 md:grid-cols-12"
         >
           <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-muted md:col-span-7 md:aspect-auto md:min-h-[260px] md:border-r md:border-b-0">
@@ -93,7 +93,7 @@ export function FeaturedProjects() {
         {restProjects.map((project, idx) => (
           <Link
             key={project.slug}
-            href={`/projects/${project.slug}`}
+            href={getProjectHref(project)}
             className={cn(
               "group flex flex-col overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-foreground/25",
               idx === 0 && restProjects.length === 2 && "md:col-span-2"
