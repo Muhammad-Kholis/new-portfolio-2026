@@ -48,7 +48,8 @@ function ProjectTimelineCard({ project }: { project: Project }) {
           alt={t(project.title)}
           fill
           className={
-            project.discipline === "design"
+            project.discipline === "design" ||
+            project.discipline === "photography"
               ? "object-contain p-1.5 transition-transform duration-300 group-hover:scale-[1.03]"
               : "object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           }

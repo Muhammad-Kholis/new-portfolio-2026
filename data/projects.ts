@@ -824,6 +824,164 @@ export const projectsData: Project[] = [
       },
     ],
   },
+  {
+    slug: "fotografi-wisuda-dinda-fitria-indriana",
+    title: {
+      en: "Graduation Photography — Dinda Fitria Indriana",
+      id: "Fotografi Wisuda — Dinda Fitria Indriana",
+    },
+    subtitle: {
+      en: "Editorial graduation portrait series and curated 9-slide visual story.",
+      id: "Seri potret wisuda editorial dan kurasi 9 slide cerita visual.",
+    },
+    discipline: "photography",
+    year: 2026,
+    client: "Dinda Fitria Indriana",
+    role: { en: "Photographer & Retoucher", id: "Fotografer & Retoucher" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 1.png",
+    tags: ["Graduation", "Portrait", "Editorial", "Lightroom"],
+    location: "Lhokseumawe, Aceh",
+    exif: {
+      camera: "Mirrorless Camera",
+      lens: "Portrait Prime / Zoom",
+      focalLength: "50mm",
+      aperture: "f/2.0",
+      shutterSpeed: "1/250s",
+      iso: "200",
+    },
+    overview: {
+      en: "A 9-frame graduation photography series capturing candid expressions, academic regalia details, and warm natural lighting.",
+      id: "Seri fotografi wisuda berisi 9 bingkai yang menangkap ekspresi natural, detail toga akademik, dan pencahayaan alami yang hangat.",
+    },
+    challenge: {
+      en: "Managing outdoor midday contrast and crowded campus spots during graduation day.",
+      id: "Mengelola kontras cahaya luar ruangan di siang hari serta keramaian lokasi kampus saat hari wisuda.",
+    },
+    solution: {
+      en: "Used open-shade framing, shallow depth of field for clean subject separation, and consistent warm color grading.",
+      id: "Memanfaatkan pencahayaan teduh alami, depth of field dangkal untuk pemisahan subjek, dan color grading hangat yang konsisten.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 1.png",
+        caption: { en: "Slide 1", id: "Slide 1" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 2.png",
+        caption: { en: "Slide 2", id: "Slide 2" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 3.png",
+        caption: { en: "Slide 3", id: "Slide 3" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 4.png",
+        caption: { en: "Slide 4", id: "Slide 4" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 5.png",
+        caption: { en: "Slide 5", id: "Slide 5" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 6.png",
+        caption: { en: "Slide 6", id: "Slide 6" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 7.png",
+        caption: { en: "Slide 7", id: "Slide 7" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 8.png",
+        caption: { en: "Slide 8", id: "Slide 8" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 9.png",
+        caption: { en: "Slide 9", id: "Slide 9" },
+      },
+    ],
+  },
+  {
+    slug: "fotografi-wisuda-muhammad-kholis",
+    title: {
+      en: "Graduation Portrait Series — Muhammad Kholis",
+      id: "Fotografi Wisuda — Muhammad Kholis",
+    },
+    subtitle: {
+      en: "9-slide graduation portrait carousel at Politeknik Negeri Lhokseumawe.",
+      id: "Seri potret wisuda 9 slide di Politeknik Negeri Lhokseumawe.",
+    },
+    discipline: "photography",
+    year: 2026,
+    client: "Politeknik Negeri Lhokseumawe",
+    role: { en: "Photographer & Visual Editor", id: "Fotografer & Editor Visual" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis.png",
+    tags: ["Graduation", "Portrait", "Carousel", "Color Grading"],
+    location: "Politeknik Negeri Lhokseumawe",
+    exif: {
+      camera: "Mirrorless Camera",
+      lens: "Portrait Prime / Zoom",
+      focalLength: "50mm",
+      aperture: "f/2.2",
+      shutterSpeed: "1/320s",
+      iso: "250",
+    },
+    overview: {
+      en: "Curated 9-slide graduation portrait carousel highlighting formal academic attire, metallic architectural backgrounds, and editorial tones.",
+      id: "Kurasi 9 slide potret wisuda yang menonjolkan busana akademik formal, latar arsitektur metalik, dan tone warna editorial.",
+    },
+    challenge: {
+      en: "Keeping skin tones natural and consistent across indoor elevator/hallway lighting and outdoor campus shots.",
+      id: "Menjaga warna kulit tetap natural dan konsisten antara pencahayaan indoor dan area kampus luar ruangan.",
+    },
+    solution: {
+      en: "Applied balanced white-balance correction and subtle contrast grading across the entire carousel set.",
+      id: "Menerapkan koreksi white-balance yang seimbang serta grading kontras halus di seluruh rangkaian slide.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis.png",
+        caption: { en: "Carousel Kholis — 1", id: "Carousel Kholis — 1" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-2.png",
+        caption: { en: "Carousel Kholis — 2", id: "Carousel Kholis — 2" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-3.png",
+        caption: { en: "Carousel Kholis — 3", id: "Carousel Kholis — 3" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-4.png",
+        caption: { en: "Carousel Kholis — 4", id: "Carousel Kholis — 4" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-5.png",
+        caption: { en: "Carousel Kholis — 5", id: "Carousel Kholis — 5" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-7.png",
+        caption: { en: "Carousel Kholis — 6", id: "Carousel Kholis — 6" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-8.png",
+        caption: { en: "Carousel Kholis — 7", id: "Carousel Kholis — 7" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-9.png",
+        caption: { en: "Carousel Kholis — 8", id: "Carousel Kholis — 8" },
+      },
+      {
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-10.png",
+        caption: { en: "Carousel Kholis — 9", id: "Carousel Kholis — 9" },
+      },
+    ],
+  },
 ]
 
 export const monthlyOutputData = [

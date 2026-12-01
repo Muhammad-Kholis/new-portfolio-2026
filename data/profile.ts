@@ -80,10 +80,10 @@ export const profileData: ProfileData = {
   metrics: [
     {
       id: "projects",
-      value: "17+",
+      value: "19+",
       label: {
-        en: "Web, mobile & design projects shipped",
-        id: "Proyek web, mobile & desain dirilis",
+        en: "Web, mobile, design & photo projects",
+        id: "Proyek web, mobile, desain & foto",
       },
     },
     {

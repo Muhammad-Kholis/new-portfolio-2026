@@ -190,44 +190,77 @@ export function LightboxModal({
 export function LightboxGallery({
   items,
   contain = false,
+  feed = false,
 }: {
   items: GalleryItem[]
   contain?: boolean
+  feed?: boolean
 }) {
   const { t } = useLanguage()
   const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {items.map((item, idx) => (
-          <button
-            key={`${item.src}-${idx}`}
-            type="button"
-            onClick={() => setSelectedIndex(idx)}
-            className="group overflow-hidden rounded-xl border border-border bg-card text-left transition-colors hover:border-foreground/30"
-          >
-            <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden bg-muted/40 p-2">
+      {feed ? (
+        <div className="grid grid-cols-3 gap-1 overflow-hidden rounded-xl border border-border bg-border sm:gap-1.5">
+          {items.map((item, idx) => (
+            <button
+              key={`${item.src}-${idx}`}
+              type="button"
+              onClick={() => setSelectedIndex(idx)}
+              aria-label={t(item.caption)}
+              className="group relative aspect-square w-full overflow-hidden bg-muted/40 focus:outline-none"
+            >
               <Image
                 src={item.src}
                 alt={t(item.caption)}
                 fill
                 className={
                   contain
-                    ? "object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
-                    : "object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    ? "object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+                    : "object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                 }
               />
-              <span className="absolute right-2.5 bottom-2.5 inline-flex size-7 items-center justify-center rounded-md bg-background/85 text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">
-                <IconZoomIn className="size-4" stroke={1.75} />
-              </span>
-            </div>
-            <p className="border-t border-border px-3.5 py-2.5 text-xs text-muted-foreground">
-              {t(item.caption)}
-            </p>
-          </button>
-        ))}
-      </div>
+              <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors group-hover:bg-black/25">
+                <IconZoomIn
+                  className="size-5 text-white opacity-0 transition-opacity group-hover:opacity-100"
+                  stroke={1.75}
+                />
+              </div>
+            </button>
+          ))}
+        </div>
+      ) : (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {items.map((item, idx) => (
+            <button
+              key={`${item.src}-${idx}`}
+              type="button"
+              onClick={() => setSelectedIndex(idx)}
+              className="group overflow-hidden rounded-xl border border-border bg-card text-left transition-colors hover:border-foreground/30"
+            >
+              <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden bg-muted/40 p-2">
+                <Image
+                  src={item.src}
+                  alt={t(item.caption)}
+                  fill
+                  className={
+                    contain
+                      ? "object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
+                      : "object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  }
+                />
+                <span className="absolute right-2.5 bottom-2.5 inline-flex size-7 items-center justify-center rounded-md bg-background/85 text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">
+                  <IconZoomIn className="size-4" stroke={1.75} />
+                </span>
+              </div>
+              <p className="border-t border-border px-3.5 py-2.5 text-xs text-muted-foreground">
+                {t(item.caption)}
+              </p>
+            </button>
+          ))}
+        </div>
+      )}
 
       <LightboxModal
         items={items}

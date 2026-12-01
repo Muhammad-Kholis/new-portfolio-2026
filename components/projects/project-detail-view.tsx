@@ -119,7 +119,8 @@ export function ProjectDetailView({
             />
           </div>
         </div>
-      ) : project.discipline === "design" ? (
+      ) : project.discipline === "design" ||
+        project.discipline === "photography" ? (
         <>
           <button
             type="button"
@@ -168,6 +169,7 @@ export function ProjectDetailView({
         </button>
       )}
       {project.discipline !== "design" &&
+        project.discipline !== "photography" &&
         project.discipline !== "editing" &&
         project.discipline !== "videography" && (
           <LightboxModal
@@ -260,7 +262,7 @@ export function ProjectDetailView({
             <h2 className="text-sm font-semibold text-foreground">
               {t(uiDictionary.projects.gallery)}
             </h2>
-            <LightboxGallery items={project.gallery} contain />
+            <LightboxGallery items={project.gallery} contain feed />
           </div>
         </section>
       )}
@@ -304,7 +306,7 @@ export function ProjectDetailView({
             <h2 className="text-sm font-semibold text-foreground">
               {t(uiDictionary.projects.gallery)}
             </h2>
-            <LightboxGallery items={project.gallery} contain />
+            <LightboxGallery items={project.gallery} contain feed />
           </div>
         </section>
       )}
