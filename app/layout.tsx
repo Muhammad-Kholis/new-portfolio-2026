@@ -20,18 +20,124 @@ const fontMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(profileData.website),
   title: {
-    default: `${profileData.name} — Portfolio`,
+    default: `${profileData.name} (${profileData.handle}) — Full Stack, Mobile & UI/UX Portfolio`,
     template: `%s — ${profileData.name}`,
   },
   description:
-    "Multi-disciplinary portfolio spanning Software Engineering, UI/UX Design, Video Editing, Photography, and Videography.",
+    "Portfolio of Muhammad Kholis (@TissuGalon), Informatics Engineering graduate building web & mobile apps with Flutter, Next.js, React, Golang, Firebase, Supabase, UI/UX Design, and Visual Production.",
+  keywords: [
+    "Muhammad Kholis",
+    "TissuGalon",
+    "Kholis Studio",
+    "Portfolio",
+    "Full Stack Developer",
+    "Mobile Developer",
+    "Flutter Developer",
+    "Next.js Developer",
+    "Golang Developer",
+    "UI/UX Designer",
+    "Politeknik Negeri Lhokseumawe",
+    "Kota Langsa",
+    "Aceh",
+  ],
+  authors: [{ name: profileData.name, url: profileData.website }],
+  creator: profileData.name,
+  publisher: profileData.name,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
     title: `${profileData.name} — Multi-Disciplinary Portfolio`,
     description:
-      "Software engineering, product design, commercial video editing, and visual storytelling.",
+      "Software engineering, Flutter & Next.js development, UI/UX design, commercial video editing, and visual storytelling.",
+    url: profileData.website,
+    siteName: `${profileData.name} — ${profileData.studio.name}`,
+    locale: "en_US",
+    alternateLocale: ["id_ID"],
     type: "website",
+    images: [
+      {
+        url: profileData.avatars[0],
+        width: 1200,
+        height: 630,
+        alt: `${profileData.name} — Portfolio`,
+      },
+    ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: `${profileData.name} (${profileData.handle}) — Portfolio`,
+    description:
+      "Full Stack & Mobile Developer (Flutter, Next.js, Golang) and UI/UX Designer.",
+    images: [profileData.avatars[0]],
+  },
+}
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${profileData.website}/#person`,
+      name: profileData.name,
+      alternateName: profileData.handle,
+      url: profileData.website,
+      image: `${profileData.website}${profileData.avatars[0]}`,
+      email: profileData.email,
+      jobTitle: "Full Stack & Mobile Developer",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Kota Langsa",
+        addressRegion: "Aceh",
+        addressCountry: "ID",
+      },
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Politeknik Negeri Lhokseumawe",
+      },
+      knowsAbout: [
+        "Flutter",
+        "Dart",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Golang",
+        "Firebase",
+        "Supabase",
+        "UI/UX Design",
+        "Video Editing",
+        "Photography",
+      ],
+      sameAs: profileData.socials
+        .filter((s) => s.href.startsWith("http"))
+        .map((s) => s.href),
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${profileData.website}/#website`,
+      url: profileData.website,
+      name: `${profileData.name} — ${profileData.studio.name}`,
+      description:
+        "Multi-disciplinary portfolio spanning Software Engineering, UI/UX Design, Video Editing, Photography, and Videography.",
+      publisher: {
+        "@id": `${profileData.website}/#person`,
+      },
+      inLanguage: ["en", "id"],
+    },
+  ],
 }
 
 export default function RootLayout({
@@ -51,6 +157,10 @@ export default function RootLayout({
       )}
     >
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <ThemeProvider>
           <LanguageProvider>
             <PortfolioShell>{children}</PortfolioShell>

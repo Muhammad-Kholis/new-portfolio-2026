@@ -6,6 +6,13 @@ export const metadata: Metadata = {
   title: "Projects",
   description:
     "Multi-disciplinary portfolio projects across IT & Programming, Design, Video Editing, Photography, and Videography.",
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    title: "Projects — Muhammad Kholis",
+    description:
+      "Multi-disciplinary portfolio projects across IT & Programming, Design, Video Editing, Photography, and Videography.",
+    url: "/projects",
+  },
 }
 
 export default function ProjectsPage() {

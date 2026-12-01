@@ -30,7 +30,13 @@ export async function generateMetadata({
     const label = uiDictionary.disciplines[slug].en
     return {
       title: `Projects — ${label}`,
-      description: `Portfolio projects in ${label}.`,
+      description: `Portfolio projects in ${label} by Muhammad Kholis.`,
+      alternates: { canonical: `/projects/${slug}` },
+      openGraph: {
+        title: `Projects — ${label} | Muhammad Kholis`,
+        description: `Portfolio projects in ${label} by Muhammad Kholis.`,
+        url: `/projects/${slug}`,
+      },
     }
   }
 
@@ -40,6 +46,14 @@ export async function generateMetadata({
   return {
     title: project.title.en,
     description: project.subtitle.en,
+    keywords: project.tags,
+    alternates: { canonical: getProjectHref(project) },
+    openGraph: {
+      title: project.title.en,
+      description: project.subtitle.en,
+      url: getProjectHref(project),
+      images: [{ url: project.coverImage, alt: project.title.en }],
+    },
   }
 }
 

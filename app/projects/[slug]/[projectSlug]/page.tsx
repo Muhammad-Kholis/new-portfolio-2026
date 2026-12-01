@@ -28,7 +28,29 @@ export async function generateMetadata({
 
   return {
     title: project.title.en,
-    description: project.subtitle.en,
+    description: project.overview.en,
+    keywords: [project.client, ...project.tags],
+    alternates: {
+      canonical: `/projects/${slug}/${projectSlug}`,
+    },
+    openGraph: {
+      title: `${project.title.en} — Muhammad Kholis`,
+      description: project.subtitle.en,
+      url: `/projects/${slug}/${projectSlug}`,
+      type: "article",
+      images: [
+        {
+          url: project.coverImage,
+          alt: project.title.en,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: project.title.en,
+      description: project.subtitle.en,
+      images: [project.coverImage],
+    },
   }
 }
 
