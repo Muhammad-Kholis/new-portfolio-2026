@@ -2,28 +2,200 @@
 
 import * as React from "react"
 import Image from "next/image"
-import { IconX, IconZoomIn } from "@tabler/icons-react"
+import {
+  IconChevronLeft,
+  IconChevronRight,
+  IconRotateClockwise,
+  IconX,
+  IconZoomIn,
+  IconZoomOut,
+} from "@tabler/icons-react"
 
 import type { LocalizedText } from "@/data/i18n"
 import { useLanguage } from "@/components/language-provider"
 
-interface GalleryItem {
+export interface GalleryItem {
   src: string
   caption: LocalizedText
 }
 
-export function LightboxGallery({ items }: { items: GalleryItem[] }) {
+export function LightboxModal({
+  items,
+  selectedIndex,
+  onSelectIndex,
+  onClose,
+}: {
+  items: GalleryItem[]
+  selectedIndex: number | null
+  onSelectIndex: (index: number | null) => void
+  onClose: () => void
+}) {
   const { t } = useLanguage()
-  const [selected, setSelected] = React.useState<GalleryItem | null>(null)
+  const [zoomState, setZoomState] = React.useState<{
+    index: number | null
+    value: number
+  }>({ index: null, value: 1 })
+
+  const zoom = zoomState.index === selectedIndex ? zoomState.value : 1
+  const setZoom = React.useCallback(
+    (updater: number | ((prev: number) => number)) => {
+      setZoomState((prev) => {
+        const current = prev.index === selectedIndex ? prev.value : 1
+        const next = typeof updater === "function" ? updater(current) : updater
+        return { index: selectedIndex, value: next }
+      })
+    },
+    [selectedIndex]
+  )
+
+  const selected = selectedIndex !== null ? items[selectedIndex] : null
+
+  const zoomIn = React.useCallback(
+    () => setZoom((z) => Math.min(3, Number((z + 0.25).toFixed(2)))),
+    [setZoom]
+  )
+  const zoomOut = React.useCallback(
+    () => setZoom((z) => Math.max(0.5, Number((z - 0.25).toFixed(2)))),
+    [setZoom]
+  )
+  const resetZoom = React.useCallback(() => setZoom(1), [setZoom])
 
   React.useEffect(() => {
-    if (!selected) return
+    if (selectedIndex === null) return
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setSelected(null)
+      if (e.key === "Escape") onClose()
+      else if (e.key === "+" || e.key === "=") zoomIn()
+      else if (e.key === "-") zoomOut()
+      else if (e.key === "0") resetZoom()
+      else if (e.key === "ArrowRight" && items.length > 1) {
+        onSelectIndex((selectedIndex + 1) % items.length)
+      } else if (e.key === "ArrowLeft" && items.length > 1) {
+        onSelectIndex((selectedIndex - 1 + items.length) % items.length)
+      }
     }
     window.addEventListener("keydown", onKeyDown)
     return () => window.removeEventListener("keydown", onKeyDown)
-  }, [selected])
+  }, [selectedIndex, items.length, onClose, onSelectIndex, zoomIn, zoomOut, resetZoom])
+
+  if (!selected) return null
+
+  return (
+    <div
+      role="dialog"
+      aria-modal="true"
+      onClick={onClose}
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 backdrop-blur-xs sm:p-6"
+    >
+      <div
+        onClick={(e) => e.stopPropagation()}
+        className="relative flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl"
+      >
+        <div className="flex items-center justify-between gap-2 border-b border-border bg-card px-4 py-2.5">
+          <p className="truncate text-xs font-medium text-foreground">
+            {t(selected.caption)}
+          </p>
+
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              onClick={zoomOut}
+              aria-label="Zoom out"
+              title="Zoom out (-)"
+              className="inline-flex size-8 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-muted"
+            >
+              <IconZoomOut className="size-4" stroke={1.75} />
+            </button>
+            <span className="min-w-[46px] text-center font-mono text-xs text-muted-foreground">
+              {Math.round(zoom * 100)}%
+            </span>
+            <button
+              type="button"
+              onClick={zoomIn}
+              aria-label="Zoom in"
+              title="Zoom in (+)"
+              className="inline-flex size-8 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-muted"
+            >
+              <IconZoomIn className="size-4" stroke={1.75} />
+            </button>
+            <button
+              type="button"
+              onClick={resetZoom}
+              aria-label="Reset zoom"
+              title="Reset (0)"
+              className="inline-flex size-8 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-muted"
+            >
+              <IconRotateClockwise className="size-4" stroke={1.75} />
+            </button>
+            <span className="mx-1 h-4 w-px bg-border" />
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label="Close lightbox"
+              className="inline-flex size-8 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-muted"
+            >
+              <IconX className="size-4" stroke={1.75} />
+            </button>
+          </div>
+        </div>
+
+        <div className="relative flex-1 overflow-auto bg-muted/30 p-4">
+          <div className="flex min-h-[55vh] items-center justify-center">
+            <img
+              src={selected.src}
+              alt={t(selected.caption)}
+              style={{
+                transform: `scale(${zoom})`,
+                transformOrigin: "center center",
+              }}
+              onClick={() => (zoom === 1 ? zoomIn() : resetZoom())}
+              className="max-h-[72vh] w-auto cursor-zoom-in rounded-md object-contain transition-transform duration-150"
+            />
+          </div>
+        </div>
+
+        {items.length > 1 && (
+          <div className="flex items-center justify-between border-t border-border bg-card px-4 py-2 text-xs text-muted-foreground">
+            <button
+              type="button"
+              onClick={() =>
+                onSelectIndex(
+                  ((selectedIndex ?? 0) - 1 + items.length) % items.length
+                )
+              }
+              className="inline-flex items-center gap-1 rounded-md px-2 py-1 hover:bg-muted hover:text-foreground"
+            >
+              <IconChevronLeft className="size-4" />
+              <span>Prev</span>
+            </button>
+            <span className="font-mono text-[11px]">
+              {(selectedIndex ?? 0) + 1} / {items.length}
+            </span>
+            <button
+              type="button"
+              onClick={() =>
+                onSelectIndex(((selectedIndex ?? 0) + 1) % items.length)
+              }
+              className="inline-flex items-center gap-1 rounded-md px-2 py-1 hover:bg-muted hover:text-foreground"
+            >
+              <span>Next</span>
+              <IconChevronRight className="size-4" />
+            </button>
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+
+export function LightboxGallery({
+  items,
+  contain = false,
+}: {
+  items: GalleryItem[]
+  contain?: boolean
+}) {
+  const { t } = useLanguage()
+  const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
 
   return (
     <>
@@ -32,60 +204,37 @@ export function LightboxGallery({ items }: { items: GalleryItem[] }) {
           <button
             key={`${item.src}-${idx}`}
             type="button"
-            onClick={() => setSelected(item)}
+            onClick={() => setSelectedIndex(idx)}
             className="group overflow-hidden rounded-xl border border-border bg-card text-left transition-colors hover:border-foreground/30"
           >
-            <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
+            <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden bg-muted/40 p-2">
               <Image
                 src={item.src}
                 alt={t(item.caption)}
                 fill
-                className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                className={
+                  contain
+                    ? "object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
+                    : "object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                }
               />
               <span className="absolute right-2.5 bottom-2.5 inline-flex size-7 items-center justify-center rounded-md bg-background/85 text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">
                 <IconZoomIn className="size-4" stroke={1.75} />
               </span>
             </div>
-            <p className="px-3.5 py-2.5 text-xs text-muted-foreground">
+            <p className="border-t border-border px-3.5 py-2.5 text-xs text-muted-foreground">
               {t(item.caption)}
             </p>
           </button>
         ))}
       </div>
 
-      {selected && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          onClick={() => setSelected(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-4xl overflow-hidden rounded-2xl border border-border bg-card shadow-2xl"
-          >
-            <button
-              type="button"
-              onClick={() => setSelected(null)}
-              aria-label="Close lightbox"
-              className="absolute top-3 right-3 z-10 inline-flex size-8 items-center justify-center rounded-full bg-background/90 text-foreground shadow-sm hover:bg-background"
-            >
-              <IconX className="size-4" />
-            </button>
-            <div className="relative aspect-[16/10] w-full bg-muted">
-              <Image
-                src={selected.src}
-                alt={t(selected.caption)}
-                fill
-                className="object-contain"
-              />
-            </div>
-            <div className="border-t border-border px-4 py-3 text-xs text-muted-foreground">
-              {t(selected.caption)}
-            </div>
-          </div>
-        </div>
-      )}
+      <LightboxModal
+        items={items}
+        selectedIndex={selectedIndex}
+        onSelectIndex={setSelectedIndex}
+        onClose={() => setSelectedIndex(null)}
+      />
     </>
   )
 }

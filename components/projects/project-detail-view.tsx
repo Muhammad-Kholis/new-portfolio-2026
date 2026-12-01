@@ -1,5 +1,6 @@
 "use client"
 
+import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
 import {
@@ -9,12 +10,16 @@ import {
   IconBrandGithub,
   IconCamera,
   IconExternalLink,
+  IconZoomIn,
 } from "@tabler/icons-react"
 
 import { uiDictionary } from "@/data/i18n"
 import type { Project } from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
-import { LightboxGallery } from "@/components/projects/lightbox-gallery"
+import {
+  LightboxGallery,
+  LightboxModal,
+} from "@/components/projects/lightbox-gallery"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 
@@ -30,6 +35,7 @@ export function ProjectDetailView({
   nextProject,
 }: ProjectDetailViewProps) {
   const { t } = useLanguage()
+  const [heroZoomIndex, setHeroZoomIndex] = React.useState<number | null>(null)
 
   return (
     <article className="space-y-8">
@@ -113,17 +119,64 @@ export function ProjectDetailView({
             />
           </div>
         </div>
+      ) : project.discipline === "design" ? (
+        <>
+          <button
+            type="button"
+            onClick={() => setHeroZoomIndex(0)}
+            className="group relative flex w-full cursor-zoom-in items-center justify-center overflow-hidden rounded-xl border border-border bg-muted/30 p-3 transition-colors hover:border-foreground/30"
+          >
+            <img
+              src={project.coverImage}
+              alt={t(project.title)}
+              className="max-h-[580px] w-auto rounded-lg object-contain transition-transform duration-300 group-hover:scale-[1.01]"
+            />
+            <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/90 px-2.5 py-1.5 text-xs font-medium text-foreground shadow-xs backdrop-blur-xs">
+              <IconZoomIn className="size-3.5" stroke={1.75} />
+              <span>Zoom</span>
+            </span>
+          </button>
+
+          <LightboxModal
+            items={
+              project.gallery.length > 0
+                ? project.gallery
+                : [{ src: project.coverImage, caption: project.title }]
+            }
+            selectedIndex={heroZoomIndex}
+            onSelectIndex={setHeroZoomIndex}
+            onClose={() => setHeroZoomIndex(null)}
+          />
+        </>
       ) : (
-        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-border bg-muted">
+        <button
+          type="button"
+          onClick={() => setHeroZoomIndex(0)}
+          className="group relative aspect-[16/9] w-full cursor-zoom-in overflow-hidden rounded-xl border border-border bg-muted"
+        >
           <Image
             src={project.coverImage}
             alt={t(project.title)}
             fill
             priority
-            className="object-cover"
+            className="object-cover transition-transform duration-300 group-hover:scale-[1.01]"
           />
-        </div>
+          <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/90 px-2.5 py-1.5 text-xs font-medium text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">
+            <IconZoomIn className="size-3.5" stroke={1.75} />
+            <span>Zoom</span>
+          </span>
+        </button>
       )}
+      {project.discipline !== "design" &&
+        project.discipline !== "editing" &&
+        project.discipline !== "videography" && (
+          <LightboxModal
+            items={[{ src: project.coverImage, caption: project.title }]}
+            selectedIndex={heroZoomIndex}
+            onSelectIndex={setHeroZoomIndex}
+            onClose={() => setHeroZoomIndex(null)}
+          />
+        )}
 
       {/* Optional Metrics */}
       {project.metrics && project.metrics.length > 0 && (
@@ -207,7 +260,7 @@ export function ProjectDetailView({
             <h2 className="text-sm font-semibold text-foreground">
               {t(uiDictionary.projects.gallery)}
             </h2>
-            <LightboxGallery items={project.gallery} />
+            <LightboxGallery items={project.gallery} contain />
           </div>
         </section>
       )}
@@ -251,7 +304,7 @@ export function ProjectDetailView({
             <h2 className="text-sm font-semibold text-foreground">
               {t(uiDictionary.projects.gallery)}
             </h2>
-            <LightboxGallery items={project.gallery} />
+            <LightboxGallery items={project.gallery} contain />
           </div>
         </section>
       )}

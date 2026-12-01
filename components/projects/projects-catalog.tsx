@@ -42,12 +42,16 @@ function ProjectTimelineCard({ project }: { project: Project }) {
       href={`/projects/${project.slug}`}
       className="group flex flex-col gap-5 p-4 transition-colors hover:bg-muted/30 sm:flex-row sm:items-center sm:p-5"
     >
-      <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-xl border border-border bg-muted sm:w-56 md:w-64">
+      <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-xl border border-border bg-muted/40 sm:w-56 md:w-64">
         <Image
           src={project.coverImage}
           alt={t(project.title)}
           fill
-          className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+          className={
+            project.discipline === "design"
+              ? "object-contain p-1.5 transition-transform duration-300 group-hover:scale-[1.03]"
+              : "object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+          }
         />
       </div>
 
