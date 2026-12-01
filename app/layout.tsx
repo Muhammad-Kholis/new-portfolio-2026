@@ -59,6 +59,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "Pj9ysNZ4Tsc8bpOYjQZIvz_6Tic2_cB2v9Cjkp5BKpc",
+  },
   openGraph: {
     title: `${profileData.name} — Multi-Disciplinary Portfolio`,
     description:
