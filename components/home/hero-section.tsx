@@ -1,64 +1,220 @@
 "use client"
 
+import * as React from "react"
+import Image from "next/image"
 import Link from "next/link"
+import {
+  IconArrowRight,
+  IconCamera,
+  IconCode,
+  IconMovie,
+  IconPalette,
+  IconSparkles,
+} from "@tabler/icons-react"
+
 import { uiDictionary } from "@/data/i18n"
 import { profileData } from "@/data/profile"
 import type { Discipline } from "@/data/projects"
 import { useLanguage } from "@/components/language-provider"
+import { Button } from "@/components/ui/button"
+import { cn } from "@/lib/utils"
 
-const disciplinePills: { key: Discipline; labelKey: keyof typeof uiDictionary.disciplines }[] = [
-  { key: "it", labelKey: "it" },
-  { key: "design", labelKey: "design" },
-  { key: "editing", labelKey: "editing" },
-  { key: "photography", labelKey: "photography" },
-  { key: "videography", labelKey: "videography" },
+const spotlights: {
+  key: Discipline
+  icon: React.ComponentType<{ className?: string; stroke?: number }>
+  label: { en: string; id: string }
+  summary: { en: string; id: string }
+  stack: string[]
+  accent: string
+}[] = [
+  {
+    key: "it",
+    icon: IconCode,
+    label: { en: "Software & Systems", id: "Software & Sistem" },
+    summary: {
+      en: "Full-stack web apps, resilient APIs, and containerized cloud architectures.",
+      id: "Aplikasi web full-stack, API handal, dan arsitektur cloud berbasis container.",
+    },
+    stack: ["Next.js", "TypeScript", "Laravel", "PostgreSQL"],
+    accent: "text-teal-600 dark:text-teal-400",
+  },
+  {
+    key: "design",
+    icon: IconPalette,
+    label: { en: "UI/UX & Branding", id: "UI/UX & Branding" },
+    summary: {
+      en: "Token-driven design systems, editorial interfaces, and cohesive brand kits.",
+      id: "Sistem desain berbasis token, antarmuka editorial, dan identitas merek.",
+    },
+    stack: ["Figma", "Tailwind v4", "Illustrator", "Framer"],
+    accent: "text-sky-600 dark:text-sky-400",
+  },
+  {
+    key: "editing",
+    icon: IconMovie,
+    label: { en: "Video & Motion", id: "Video & Motion" },
+    summary: {
+      en: "Commercial brand films, rhythmic short-form edits, and ACES color grading.",
+      id: "Film komersial, penyuntingan short-form ritmis, dan color grading ACES.",
+    },
+    stack: ["Premiere Pro", "After Effects", "DaVinci Resolve"],
+    accent: "text-amber-600 dark:text-amber-400",
+  },
+  {
+    key: "photography",
+    icon: IconCamera,
+    label: { en: "Photo & Cinema", id: "Foto & Sinema" },
+    summary: {
+      en: "Editorial street essays, product lighting, and handheld documentary rigs.",
+      id: "Esai foto editorial, pencahayaan produk, dan sinematografi dokumenter.",
+    },
+    stack: ["Sony FX3 / A7 IV", "Lightroom", "Aputure"],
+    accent: "text-rose-600 dark:text-rose-400",
+  },
 ]
 
 export function HeroSection() {
-  const { t } = useLanguage()
+  const { locale, t } = useLanguage()
+  const [activeIndex, setActiveIndex] = React.useState(0)
+  const active = spotlights[activeIndex]
+  const ActiveIcon = active.icon
 
   return (
-    <section className="space-y-4">
-      <div className="space-y-1.5">
-        <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-[34px]">
-          {t(uiDictionary.home.greeting)} {profileData.firstName}{" "}
-          <span className="inline-block" aria-hidden="true">
-            👋
-          </span>
-        </h1>
-        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
-          <span>{t(profileData.location)}</span>
+    <section className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
+      {/* Left Narrative */}
+      <div className="space-y-6 lg:col-span-7">
+        <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/80 px-3 py-1 text-xs text-muted-foreground shadow-2xs backdrop-blur-xs">
+          <span className="size-2 rounded-full bg-emerald-500" />
+          <span>{t(profileData.availability)}</span>
           <span aria-hidden="true">•</span>
-          <span className="inline-flex items-center gap-1.5">
-            {profileData.availableForWork && (
-              <span className="size-1.5 rounded-full bg-emerald-500" />
-            )}
-            <span>{t(profileData.availability)}</span>
-          </span>
-        </p>
+          <span>{t(profileData.location)}</span>
+        </div>
+
+        <div className="space-y-3">
+          <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-[42px] lg:leading-[1.12]">
+            {locale === "id"
+              ? "Membangun Sistem Digital & Karya Visual Lintas Disiplin."
+              : "Engineering Digital Systems & Crafting Visual Stories."}
+          </h1>
+          <p className="max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
+            {t(profileData.bioBeforeStudio)}
+            <Link
+              href={profileData.studio.href}
+              className="font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:decoration-foreground"
+            >
+              {profileData.bioStudioName}
+            </Link>
+            {t(profileData.bioAfterStudio)}
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-3">
+          <Button render={<Link href="/projects" />}>
+            <span>{t(uiDictionary.home.viewAllProjects)}</span>
+            <IconArrowRight className="ml-1.5 size-4" stroke={1.75} />
+          </Button>
+          <Button variant="outline" render={<Link href="/contact" />}>
+            {t(uiDictionary.studio.ctaButton)}
+          </Button>
+        </div>
       </div>
 
-      <p className="max-w-3xl text-[15px] leading-relaxed text-foreground/85">
-        {t(profileData.bioBeforeStudio)}
-        <Link
-          href={profileData.studio.href}
-          className="font-medium text-teal-600 underline-offset-4 hover:underline dark:text-teal-400"
-        >
-          {profileData.bioStudioName}
-        </Link>
-        {t(profileData.bioAfterStudio)}
-      </p>
+      {/* Right Interactive Identity & Discipline Card */}
+      <div className="lg:col-span-5">
+        <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+          <div className="flex items-center gap-4 border-b border-border bg-muted/30 p-5">
+            <div className="relative size-16 shrink-0 overflow-hidden rounded-2xl border border-border bg-background shadow-xs">
+              <Image
+                src={profileData.avatars[0]}
+                alt={profileData.name}
+                fill
+                priority
+                className="object-cover"
+              />
+            </div>
+            <div className="min-w-0">
+              <p className="truncate text-base font-semibold text-foreground">
+                {profileData.name}
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {profileData.handle} • {profileData.studio.name}
+              </p>
+              <p className="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-muted-foreground">
+                <IconSparkles className="size-3" stroke={1.75} />
+                {locale === "id"
+                  ? "Multi-Disiplin Kreatif & IT"
+                  : "Creative Technologist"}
+              </p>
+            </div>
+          </div>
 
-      <div className="flex flex-wrap gap-2 pt-1">
-        {disciplinePills.map((pill) => (
-          <Link
-            key={pill.key}
-            href={`/projects?discipline=${pill.key}`}
-            className="rounded-full border border-border bg-muted/40 px-3 py-1 text-xs font-medium text-muted-foreground transition-colors hover:border-foreground/30 hover:bg-muted hover:text-foreground"
-          >
-            {t(uiDictionary.disciplines[pill.labelKey])}
-          </Link>
-        ))}
+          {/* Interactive Discipline Switcher */}
+          <div className="grid grid-cols-4 border-b border-border bg-muted/15">
+            {spotlights.map((item, idx) => {
+              const Icon = item.icon
+              const isSelected = idx === activeIndex
+              return (
+                <button
+                  key={item.key}
+                  type="button"
+                  onClick={() => setActiveIndex(idx)}
+                  className={cn(
+                    "flex flex-col items-center gap-1 border-r border-border py-2.5 text-[11px] font-medium transition-colors last:border-r-0",
+                    isSelected
+                      ? "bg-background text-foreground"
+                      : "text-muted-foreground hover:bg-muted/40 hover:text-foreground"
+                  )}
+                >
+                  <Icon
+                    className={cn("size-4", isSelected && item.accent)}
+                    stroke={1.75}
+                  />
+                  <span className="hidden sm:inline">
+                    {item.key === "it"
+                      ? "IT"
+                      : item.key === "design"
+                        ? "Design"
+                        : item.key === "editing"
+                          ? "Video"
+                          : "Photo"}
+                  </span>
+                </button>
+              )
+            })}
+          </div>
+
+          <div className="space-y-4 p-5">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <ActiveIcon className={cn("size-4", active.accent)} stroke={1.75} />
+                <h2 className="text-sm font-semibold text-foreground">
+                  {t(active.label)}
+                </h2>
+              </div>
+              <Link
+                href={`/projects?discipline=${active.key}`}
+                className="text-xs font-medium text-muted-foreground hover:text-foreground hover:underline"
+              >
+                {locale === "id" ? "Lihat karya →" : "See works →"}
+              </Link>
+            </div>
+
+            <p className="text-xs leading-relaxed text-muted-foreground">
+              {t(active.summary)}
+            </p>
+
+            <div className="flex flex-wrap gap-1.5">
+              {active.stack.map((tech) => (
+                <span
+                  key={tech}
+                  className="rounded-md border border-border bg-muted/40 px-2 py-0.5 text-[11px] font-medium text-foreground/85"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   )
