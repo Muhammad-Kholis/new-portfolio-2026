@@ -450,6 +450,380 @@ export const projectsData: Project[] = [
       id: "Next.js App Router yang di-deploy di Vercel.",
     },
   },
+  {
+    slug: "sempro-ti-2022-pnl-2026",
+    title: {
+      en: "Sempro TI 2022 — Politeknik Negeri Lhokseumawe",
+      id: "Poster & Spanduk Sempro TI 2022 — PNL",
+    },
+    subtitle: {
+      en: "Participant poster and event banner design for Sempro TI 2022 at Politeknik Negeri Lhokseumawe.",
+      id: "Desain poster peserta dan spanduk acara Sempro TI 2022 di Politeknik Negeri Lhokseumawe.",
+    },
+    discipline: "design",
+    year: 2026,
+    client: "Politeknik Negeri Lhokseumawe",
+    role: { en: "Graphic Designer", id: "Desainer Grafis" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/DesignPortfolio/Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.png",
+    tags: ["Poster", "Spanduk", "Event Branding", "Photoshop"],
+    deliverables: ["Poster Peserta Sempro TI 2022", "Spanduk Sempro TI 2022"],
+    palette: ["#18181B", "#F4F4F5", "#0EA5E9", "#EAB308"],
+    overview: {
+      en: "Visual publication suite including participant poster and banner for Sempro TI 2022 at Politeknik Negeri Lhokseumawe.",
+      id: "Materi publikasi visual berupa poster peserta dan spanduk untuk kegiatan Sempro TI 2022 di Politeknik Negeri Lhokseumawe.",
+    },
+    challenge: {
+      en: "Presenting academic seminar details clearly across both vertical social posters and wide physical banners.",
+      id: "Menyajikan informasi seminar akademik secara jelas baik pada format poster vertikal maupun spanduk lebar.",
+    },
+    solution: {
+      en: "Created a cohesive typographic layout and print-ready banner assets with consistent institutional branding.",
+      id: "Menyusun tata letak tipografi yang rapi dan aset spanduk siap cetak dengan identitas visual yang konsisten.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.png",
+        caption: {
+          en: "Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
+          id: "Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
+        },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.png",
+        caption: {
+          en: "Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
+          id: "Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
+        },
+      },
+    ],
+  },
+  {
+    slug: "instagram-feed-parzello",
+    title: {
+      en: "Instagram Feed Parzello",
+      id: "Instagram Feed Parzello",
+    },
+    subtitle: {
+      en: "Multi-slide carousel and social media feed visual system for Parzello.",
+      id: "Sistem desain carousel multi-halaman dan feed Instagram untuk Parzello.",
+    },
+    discipline: "design",
+    year: 2025,
+    client: "Parzello Agency",
+    role: { en: "Visual & Social Media Designer", id: "Desainer Visual & Media Sosial" },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 1.png",
+    tags: ["Instagram Feed", "Carousel", "Branding", "Figma"],
+    deliverables: ["Page 1–7 Carousel Slides", "End Page CTA", "Social Feed Layout"],
+    palette: ["#09090B", "#FAFAFA", "#6366F1", "#14B8A6"],
+    overview: {
+      en: "8-slide Instagram carousel and feed series (Page 1 through Page 7 + End Page) designed for Parzello digital agency.",
+      id: "Seri carousel Instagram 8 halaman (Page 1 hingga Page 7 + End Page) yang dirancang untuk agensi digital Parzello.",
+    },
+    challenge: {
+      en: "Keeping multi-slide educational and promotional copy scannable on mobile screens.",
+      id: "Menjaga agar konten edukasi dan promosi multi-slide tetap nyaman dibaca di layar ponsel.",
+    },
+    solution: {
+      en: "Built a clean grid rhythm with bold headlines, consistent margins, and a dedicated closing CTA slide.",
+      id: "Membangun ritme grid yang bersih dengan judul tegas, margin konsisten, dan slide penutup CTA khusus.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 1.png",
+        caption: { en: "Instagram Feed Parzello — Page 1", id: "Instagram Feed Parzello — Page 1" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 2.png",
+        caption: { en: "Instagram Feed Parzello — Page 2", id: "Instagram Feed Parzello — Page 2" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 3.png",
+        caption: { en: "Instagram Feed Parzello — Page 3", id: "Instagram Feed Parzello — Page 3" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 4.png",
+        caption: { en: "Instagram Feed Parzello — Page 4", id: "Instagram Feed Parzello — Page 4" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 5.png",
+        caption: { en: "Instagram Feed Parzello — Page 5", id: "Instagram Feed Parzello — Page 5" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 6.png",
+        caption: { en: "Instagram Feed Parzello — Page 6", id: "Instagram Feed Parzello — Page 6" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 7.png",
+        caption: { en: "Instagram Feed Parzello — Page 7", id: "Instagram Feed Parzello — Page 7" },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/End Page.png",
+        caption: { en: "Instagram Feed Parzello — End Page", id: "Instagram Feed Parzello — End Page" },
+      },
+    ],
+  },
+  {
+    slug: "pei-ukm-policy-2025",
+    title: {
+      en: "PEI — UKM POLICY 2025 Event Kit",
+      id: "Desain Event PEI — UKM POLICY 2025",
+    },
+    subtitle: {
+      en: "Event banner, wallpaper, committee badge, and participant badge for PEI 2025.",
+      id: "Spanduk, wallpaper, badge panitia, dan badge peserta untuk kegiatan PEI UKM POLICY 2025.",
+    },
+    discipline: "design",
+    year: 2025,
+    client: "UKM POLICY — PNL",
+    role: { en: "Visual & Event Designer", id: "Desainer Visual & Acara" },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.png",
+    tags: ["Spanduk", "Badge", "Wallpaper", "UKM POLICY"],
+    deliverables: [
+      "Spanduk PEI 2025",
+      "Wallpaper PEI 2025",
+      "Badge Panitia PEI 2025",
+      "Badge Peserta PEI 2025",
+    ],
+    palette: ["#18181B", "#22C55E", "#F4F4F5", "#0EA5E9"],
+    overview: {
+      en: "Complete visual identity package for PEI (Pekan Edukasi & Inovasi / UKM POLICY 2025), covering banner, desktop wallpaper, committee ID badge, and participant ID badge.",
+      id: "Paket identitas visual lengkap untuk acara PEI UKM POLICY 2025, mencakup spanduk, wallpaper, badge panitia, dan badge peserta.",
+    },
+    challenge: {
+      en: "Unifying physical print collateral (banners & ID cards) with digital screen wallpapers.",
+      id: "Menyatukan identitas visual antara media cetak (spanduk & kartu panitia/peserta) dengan media layar digital.",
+    },
+    solution: {
+      en: "Designed a shared graphic motif and color system adapted cleanly across print and digital aspect ratios.",
+      id: "Merancang motif grafis dan sistem warna terpadu yang diadaptasi rapi ke berbagai rasio cetak dan digital.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.png",
+        caption: {
+          en: "Spanduk - PEI - UKM POLICY 2025",
+          id: "Spanduk - PEI - UKM POLICY 2025",
+        },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Wallpaper - PEI - UKM POLICY 2025.png",
+        caption: {
+          en: "Wallpaper - PEI - UKM POLICY 2025",
+          id: "Wallpaper - PEI - UKM POLICY 2025",
+        },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Badge Panitia - PEI - UKM POLICY 2025.png",
+        caption: {
+          en: "Badge Panitia - PEI - UKM POLICY 2025",
+          id: "Badge Panitia - PEI - UKM POLICY 2025",
+        },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Badge Peserta - PEI - UKM POLICY 2025.png.png",
+        caption: {
+          en: "Badge Peserta - PEI - UKM POLICY 2025",
+          id: "Badge Peserta - PEI - UKM POLICY 2025",
+        },
+      },
+    ],
+  },
+  {
+    slug: "poster-festival-technology-policy-2025",
+    title: {
+      en: "Poster Festival Technology Policy 2 — UKM POLICY 2025",
+      id: "Poster Festival Technology Policy 2 — UKM POLICY 2025",
+    },
+    subtitle: {
+      en: "Promotional event poster for Festival Technology Policy 2025.",
+      id: "Poster promosi acara Festival Technology Policy 2 — UKM POLICY 2025.",
+    },
+    discipline: "design",
+    year: 2025,
+    client: "UKM POLICY — PNL",
+    role: { en: "Graphic Designer", id: "Desainer Grafis" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/DesignPortfolio/Poster Festival Technology Policy 2 - UKM POLICY 2025.png",
+    tags: ["Poster", "Event", "Photoshop", "UKM POLICY"],
+    deliverables: ["Poster Festival Technology Policy 2 (2025)"],
+    palette: ["#18181B", "#3B82F6", "#F4F4F5", "#10B981"],
+    overview: {
+      en: "Promotional poster design for Festival Technology Policy 2 by UKM POLICY in 2025.",
+      id: "Desain poster promosi untuk Festival Technology Policy 2 oleh UKM POLICY pada tahun 2025.",
+    },
+    challenge: {
+      en: "Capturing student interest with an energetic tech-festival aesthetic while keeping schedule details legible.",
+      id: "Menarik perhatian mahasiswa dengan nuansa festival teknologi yang energik namun tetap informatif.",
+    },
+    solution: {
+      en: "Combined bold focal typography with structured event metadata blocks.",
+      id: "Memadukan tipografi utama yang kuat dengan blok informasi acara yang terstruktur.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Poster Festival Technology Policy 2 - UKM POLICY 2025.png",
+        caption: {
+          en: "Poster Festival Technology Policy 2 - UKM POLICY 2025",
+          id: "Poster Festival Technology Policy 2 - UKM POLICY 2025",
+        },
+      },
+    ],
+  },
+  {
+    slug: "festival-technology-policy-or-2024",
+    title: {
+      en: "Festival Technology Policy & OR — UKM POLICY 2024",
+      id: "Backdrop FTP & Badge Panitia OR — UKM POLICY 2024",
+    },
+    subtitle: {
+      en: "Stage backdrop for Festival Technology Policy and committee badge for Open Recruitment 2024.",
+      id: "Desain backdrop panggung Festival Technology Policy dan badge panitia OR UKM POLICY 2024.",
+    },
+    discipline: "design",
+    year: 2024,
+    client: "UKM POLICY — PNL",
+    role: { en: "Graphic Designer", id: "Desainer Grafis" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy - UKM POLICY 2024.png",
+    tags: ["Backdrop", "Badge", "Event Branding", "UKM POLICY"],
+    deliverables: [
+      "Backdrop Festival Technology Policy 2024",
+      "Badge Panitia OR UKM POLICY 2024",
+    ],
+    palette: ["#09090B", "#14B8A6", "#F4F4F5", "#6366F1"],
+    overview: {
+      en: "Large-format stage backdrop for Festival Technology Policy 2024 alongside committee ID badge design for Open Recruitment (OR) UKM POLICY 2024.",
+      id: "Desain backdrop panggung skala besar untuk Festival Technology Policy 2024 serta badge panitia untuk Open Recruitment (OR) UKM POLICY 2024.",
+    },
+    challenge: {
+      en: "Ensuring high contrast and readability from across an auditorium stage.",
+      id: "Memastikan kontras visual dan keterbacaan teks tetap optimal dari jarak jauh di panggung acara.",
+    },
+    solution: {
+      en: "Used clean high-contrast framing and balanced logo placement for stage visibility.",
+      id: "Menggunakan komposisi kontras tinggi dan penempatan logo yang seimbang untuk visibilitas panggung.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy - UKM POLICY 2024.png",
+        caption: {
+          en: "Backdrop Festival Technology Policy - UKM POLICY 2024",
+          id: "Backdrop Festival Technology Policy - UKM POLICY 2024",
+        },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.png.png",
+        caption: {
+          en: "Badge Panitia - OR - UKM POLICY 2024",
+          id: "Badge Panitia - OR - UKM POLICY 2024",
+        },
+      },
+    ],
+  },
+  {
+    slug: "poster-festival-technology-policy-2023",
+    title: {
+      en: "Poster Festival Technology Policy — UKM POLICY 2023",
+      id: "Poster Festival Technology Policy — UKM POLICY 2023",
+    },
+    subtitle: {
+      en: "Official event poster for Festival Technology Policy 2023.",
+      id: "Poster resmi acara Festival Technology Policy UKM POLICY 2023.",
+    },
+    discipline: "design",
+    year: 2023,
+    client: "UKM POLICY — PNL",
+    role: { en: "Graphic Designer", id: "Desainer Grafis" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/DesignPortfolio/Poster Festival Technology Policy - UKM POLICY 2023.png",
+    tags: ["Poster", "Event", "UKM POLICY"],
+    deliverables: ["Poster Festival Technology Policy (2023)"],
+    palette: ["#18181B", "#10B981", "#F4F4F5"],
+    overview: {
+      en: "Official event poster for Festival Technology Policy organized by UKM POLICY in 2023.",
+      id: "Poster resmi kegiatan Festival Technology Policy yang diselenggarakan oleh UKM POLICY pada tahun 2023.",
+    },
+    challenge: {
+      en: "Communicating multiple festival tracks in a single social-ready poster.",
+      id: "Menyampaikan rangkaian acara festival dalam satu poster yang ringkas untuk media sosial.",
+    },
+    solution: {
+      en: "Structured visual hierarchy separating headline branding, event date, and registration callouts.",
+      id: "Menyusun hierarki visual yang memisahkan judul utama, tanggal acara, dan informasi pendaftaran.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Poster Festival Technology Policy - UKM POLICY 2023.png",
+        caption: {
+          en: "Poster Festival Technology Policy - UKM POLICY 2023",
+          id: "Poster Festival Technology Policy - UKM POLICY 2023",
+        },
+      },
+    ],
+  },
+  {
+    slug: "cyber-day-ukm-policy-2023",
+    title: {
+      en: "Cyber Day — UKM POLICY 2023",
+      id: "Poster & Spanduk Cyber Day — UKM POLICY 2023",
+    },
+    subtitle: {
+      en: "Poster and banner design for Cyber Day 2023 by UKM POLICY.",
+      id: "Desain poster dan spanduk untuk acara Cyber Day UKM POLICY 2023.",
+    },
+    discipline: "design",
+    year: 2023,
+    client: "UKM POLICY — PNL",
+    role: { en: "Graphic Designer", id: "Desainer Grafis" },
+    status: "Completed",
+    featured: false,
+    coverImage:
+      "/Portfolio/DesignPortfolio/Poster Cyber Day - UKM POLICY 2023.png",
+    tags: ["Poster", "Spanduk", "Cyber Day", "UKM POLICY"],
+    deliverables: ["Poster Cyber Day 2023", "Spanduk Cyber Day 2023"],
+    palette: ["#09090B", "#0EA5E9", "#22C55E", "#F4F4F5"],
+    overview: {
+      en: "Event branding collateral including promotional poster and venue banner for Cyber Day 2023 at UKM POLICY.",
+      id: "Materi branding acara meliputi poster promosi dan spanduk lokasi untuk kegiatan Cyber Day 2023 di UKM POLICY.",
+    },
+    challenge: {
+      en: "Establishing a cybersecurity-themed visual identity suited for both digital announcements and print banners.",
+      id: "Membangun identitas visual bertema keamanan siber yang cocok untuk pengumuman digital maupun spanduk cetak.",
+    },
+    solution: {
+      en: "Crafted dark-toned tech visuals with sharp accent highlights across poster and banner formats.",
+      id: "Merancang visual teknologi bernuansa gelap dengan aksen kontras yang tajam pada format poster dan spanduk.",
+    },
+    gallery: [
+      {
+        src: "/Portfolio/DesignPortfolio/Poster Cyber Day - UKM POLICY 2023.png",
+        caption: {
+          en: "Poster Cyber Day - UKM POLICY 2023",
+          id: "Poster Cyber Day - UKM POLICY 2023",
+        },
+      },
+      {
+        src: "/Portfolio/DesignPortfolio/Spanduk Cyber Day - UKM POLICY 2023.png",
+        caption: {
+          en: "Spanduk Cyber Day - UKM POLICY 2023",
+          id: "Spanduk Cyber Day - UKM POLICY 2023",
+        },
+      },
+    ],
+  },
 ]
 
 export const monthlyOutputData = [
