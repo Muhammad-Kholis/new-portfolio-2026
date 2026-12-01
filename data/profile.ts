@@ -122,6 +122,13 @@ export const profileData: ProfileData = {
       icon: "linkedin",
     },
     {
+      id: "instagram",
+      label: "Instagram",
+      handle: "@its.przvl._",
+      href: "https://www.instagram.com/its.przvl._",
+      icon: "instagram",
+    },
+    {
       id: "mail",
       label: "Email",
       handle: "parzivalxdd@gmail.com",

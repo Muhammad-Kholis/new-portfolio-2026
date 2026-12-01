@@ -1,9 +1,9 @@
 "use client"
 
-import * as React from "react"
 import Link from "next/link"
 import {
   IconBrandGithub,
+  IconBrandInstagram,
   IconBrandLinkedin,
   IconMail,
 } from "@tabler/icons-react"
@@ -14,40 +14,11 @@ import { useLanguage } from "@/components/language-provider"
 
 export function SiteFooter() {
   const { t } = useLanguage()
-  const [visits, setVisits] = React.useState<number | null>(null)
-
-  React.useEffect(() => {
-    let cancelled = false
-    fetch("/api/visits", { method: "POST" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (!cancelled && data && typeof data.visits === "number") {
-          setVisits(data.visits)
-        }
-      })
-      .catch(() => {
-        if (!cancelled) setVisits(222)
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [])
 
   return (
     <footer className="border-t border-border/70 bg-background/60 backdrop-blur-xs">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-        <div className="space-y-1">
-          <p className="font-medium text-foreground">
-            {profileData.name} • {profileData.studio.name}
-          </p>
-          <p>
-            {t(uiDictionary.sidebar.visitedPrefix)}{" "}
-            <span className="font-medium text-foreground">
-              {visits !== null ? visits.toLocaleString() : "—"}
-            </span>{" "}
-            {t(uiDictionary.sidebar.visitedSuffix)}
-          </p>
-        </div>
+        <p className="font-medium text-foreground">{profileData.name}</p>
 
         <div className="flex flex-wrap items-center gap-3">
           <Link href="/projects" className="hover:text-foreground">
@@ -80,6 +51,15 @@ export function SiteFooter() {
               className="rounded-md p-1 hover:bg-muted hover:text-foreground"
             >
               <IconBrandLinkedin className="size-4" stroke={1.75} />
+            </a>
+            <a
+              href="https://www.instagram.com/its.przvl._"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+              className="rounded-md p-1 hover:bg-muted hover:text-foreground"
+            >
+              <IconBrandInstagram className="size-4" stroke={1.75} />
             </a>
             <a
               href={`mailto:${profileData.email}`}
