@@ -21,7 +21,6 @@ const filters: DisciplineFilter[] = [
   "design",
   "editing",
   "photography",
-  "videography",
 ]
 
 function getProjectStack(project: Project): string[] {
@@ -111,7 +110,11 @@ export function ProjectsCatalog() {
     const q = query.trim().toLowerCase()
     return projectsData.filter((project) => {
       const matchesDiscipline =
-        activeFilter === "all" || project.discipline === activeFilter
+        activeFilter === "all" ||
+        (activeFilter === "editing"
+          ? project.discipline === "editing" ||
+            project.discipline === "videography"
+          : project.discipline === activeFilter)
       if (!matchesDiscipline) return false
       if (!q) return true
 
@@ -204,7 +207,13 @@ export function ProjectsCatalog() {
             const count =
               key === "all"
                 ? projectsData.length
-                : projectsData.filter((p) => p.discipline === key).length
+                : key === "editing"
+                  ? projectsData.filter(
+                      (p) =>
+                        p.discipline === "editing" ||
+                        p.discipline === "videography"
+                    ).length
+                  : projectsData.filter((p) => p.discipline === key).length
             const active = activeFilter === key
 
             return (
