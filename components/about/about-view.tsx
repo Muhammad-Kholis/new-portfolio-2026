@@ -1,29 +1,30 @@
 "use client"
 
-import { IconAward, IconBriefcase, IconCpu, IconDownload, IconSchool } from "@tabler/icons-react"
-import { toast } from "sonner"
+import {
+  IconAward,
+  IconBriefcase,
+  IconCamera,
+  IconCpu,
+  IconDownload,
+  IconExternalLink,
+  IconSchool,
+} from "@tabler/icons-react"
 
 import {
   certificationsList,
+  documentationPhotos,
   experienceList,
   gearCategories,
 } from "@/data/experience"
 import { uiDictionary } from "@/data/i18n"
 import { profileData } from "@/data/profile"
 import { useLanguage } from "@/components/language-provider"
+import { LightboxGallery } from "@/components/projects/lightbox-gallery"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 
 export function AboutView() {
   const { locale, t } = useLanguage()
-
-  const handleCvClick = () => {
-    toast.info(
-      locale === "id"
-        ? "CV ringkas sedang disiapkan — hubungi via halaman Contact untuk versi PDF lengkap."
-        : "CV summary ready — reach out via the Contact page for the full tailored PDF."
-    )
-  }
 
   return (
     <div className="space-y-10">
@@ -37,7 +38,13 @@ export function AboutView() {
           </p>
         </div>
 
-        <Button variant="outline" size="sm" onClick={handleCvClick}>
+        <Button
+          variant="outline"
+          size="sm"
+          render={
+            <a href={profileData.cvUrl} download="CV-Muhammad-Kholis.pdf" />
+          }
+        >
           <IconDownload className="mr-1.5 size-4" stroke={1.75} />
           {t(uiDictionary.about.downloadCv)}
         </Button>
@@ -142,17 +149,46 @@ export function AboutView() {
           {certificationsList.map((cert) => (
             <div
               key={cert.id}
-              className="rounded-xl border border-border bg-card p-4"
+              className="flex flex-col justify-between gap-3 rounded-xl border border-border bg-card p-4"
             >
-              <p className="text-xs font-semibold text-foreground">
-                {cert.title}
-              </p>
-              <p className="mt-1 text-[11px] text-muted-foreground">
-                {cert.issuer} • {cert.year}
-              </p>
+              <div>
+                <p className="text-xs font-semibold text-foreground">
+                  {cert.title}
+                </p>
+                <p className="mt-1 text-[11px] text-muted-foreground">
+                  {cert.issuer} • {cert.year}
+                </p>
+              </div>
+              {cert.certificateUrl && (
+                <a
+                  href={cert.certificateUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex w-fit items-center gap-1 text-[11px] font-medium text-foreground underline-offset-4 hover:underline"
+                >
+                  <span>
+                    {locale === "id" ? "Lihat Sertifikat" : "View Certificate"}
+                  </span>
+                  <IconExternalLink className="size-3" stroke={1.75} />
+                </a>
+              )}
             </div>
           ))}
         </div>
+      </section>
+
+      {/* Documentation Gallery */}
+      <section className="space-y-4">
+        <div className="flex items-center gap-2">
+          <IconCamera className="size-4 text-muted-foreground" stroke={1.75} />
+          <h2 className="text-lg font-semibold tracking-tight text-foreground">
+            {locale === "id"
+              ? "Dokumentasi & Kegiatan"
+              : "Documentation & Highlights"}
+          </h2>
+        </div>
+
+        <LightboxGallery items={documentationPhotos} />
       </section>
     </div>
   )

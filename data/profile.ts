@@ -23,6 +23,7 @@ export interface ProfileData {
   availableForWork: boolean
   email: string
   phone: string
+  website: string
   cvUrl: string
   avatars: string[]
   bioBeforeStudio: LocalizedText
@@ -38,66 +39,67 @@ export interface ProfileData {
 }
 
 export const profileData: ProfileData = {
-  name: "Alexandro Pratama",
-  firstName: "Alexandro",
-  handle: "@alexpratama",
+  name: "Muhammad Kholis",
+  firstName: "Kholis",
+  handle: "@TissuGalon",
   location: {
-    en: "Based in Jakarta, Indonesia",
-    id: "Berdomisili di Jakarta, Indonesia",
+    en: "Kota Langsa, Indonesia",
+    id: "Kota Langsa, Indonesia",
   },
   availability: {
     en: "Available for projects",
     id: "Terbuka untuk proyek",
   },
   availableForWork: true,
-  email: "hello@alexpratama.dev",
-  phone: "+62 812-0000-0000",
-  cvUrl: "/api/cv",
+  email: "parzivalxdd@gmail.com",
+  phone: "+62 851-6178-7501",
+  website: "https://kholis.vercel.app",
+  cvUrl: "/resume-id.pdf",
   avatars: [
-    "/images/avatar-main.svg",
-    "/images/avatar-stack-1.svg",
-    "/images/avatar-stack-2.svg",
+    "/images/foto2.webp",
+    "/images/foto1.webp",
+    "/images/foto2.webp",
   ],
   bioBeforeStudio: {
-    en: "I'm a multi-disciplinary engineer and visual creator. I build production web systems with TypeScript, Next.js, and Laravel—while crafting brand identities, commercial video edits, and editorial photography & cinematography. I also lead ",
-    id: "Saya adalah seorang engineer dan kreator visual lintas disiplin. Sehari-hari saya membangun sistem web produksi menggunakan TypeScript, Next.js, dan Laravel—sekaligus mengerjakan desain identitas merek, video editing komersial, serta fotografi & sinematografi. Saya juga mengelola ",
+    en: "Informatics Engineering graduate from Politeknik Negeri Lhokseumawe (GPA 3.54/4.00) building web & mobile applications since 2022. Specialized in Flutter, Next.js, React, Golang, Firebase, and Supabase—crafting clean interfaces and impactful digital products through ",
+    id: "Lulusan Teknik Informatika dari Politeknik Negeri Lhokseumawe (IPK 3.54/4.00) dengan pengalaman membangun aplikasi web & mobile sejak 2022. Menguasai Flutter, Next.js, React, Golang, Firebase, dan Supabase—merancang antarmuka bersih serta solusi digital berdampak melalui ",
   },
-  bioStudioName: "Karsa Studio",
+  bioStudioName: "Freelance & Studio",
   bioAfterStudio: {
-    en: ", an independent creative & technology practice helping brands ship digital products and visual stories.",
-    id: ", sebuah studio independen di bidang teknologi dan kreatif yang membantu brand menghadirkan produk digital serta cerita visual.",
+    en: ", internships, and collaborative tech & creative initiatives.",
+    id: ", proyek lepas, pengalaman magang, serta kolaborasi kreatif dan teknologi.",
   },
   studio: {
-    name: "Karsa Studio",
+    name: "Kholis Studio",
     tagline: {
-      en: "Digital Product & Visual Production",
-      id: "Produk Digital & Produksi Visual",
+      en: "Web, Mobile & UI/UX Engineering",
+      id: "Pengembangan Web, Mobile & UI/UX",
     },
     href: "/studio",
   },
   metrics: [
     {
       id: "projects",
-      value: "48+",
+      value: "11+",
       label: {
-        en: "Projects delivered across IT & creative",
-        id: "Proyek selesai di bidang IT & kreatif",
+        en: "Web, mobile & UI/UX projects shipped",
+        id: "Proyek web, mobile & UI/UX dirilis",
       },
     },
     {
       id: "experience",
-      value: "5+ yrs",
+      value: "4+ yrs",
       label: {
-        en: "Multi-disciplinary production experience",
-        id: "Tahun pengalaman produksi lintas disiplin",
+        en: "Hands-on development since 2022",
+        id: "Pengalaman pengembangan sejak 2022",
       },
     },
     {
-      id: "clients",
-      value: "24+",
+      id: "awards",
+      value: "2x",
       label: {
-        en: "Brands, startups & teams collaborated",
-        id: "Brand, startup & tim yang berkolaborasi",
+        en: "National finalist (KMIPN VI & UI/UX)",
+        id: "Finalis nasional (KMIPN VI & UI/UX)",
       },
     },
   ],
@@ -105,43 +107,22 @@ export const profileData: ProfileData = {
     {
       id: "github",
       label: "GitHub",
-      handle: "github.com/alexpratama",
-      href: "https://github.com",
+      handle: "github.com/TissuGalon",
+      href: "https://github.com/TissuGalon",
       icon: "github",
     },
     {
       id: "linkedin",
       label: "LinkedIn",
-      handle: "in/alexpratama",
-      href: "https://linkedin.com",
+      handle: "in/muhammad-kholis-51ba57195",
+      href: "https://www.linkedin.com/in/muhammad-kholis-51ba57195",
       icon: "linkedin",
-    },
-    {
-      id: "instagram",
-      label: "Instagram",
-      handle: "@alexpratama.vis",
-      href: "https://instagram.com",
-      icon: "instagram",
-    },
-    {
-      id: "youtube",
-      label: "YouTube",
-      handle: "@alexpratamafilm",
-      href: "https://youtube.com",
-      icon: "youtube",
-    },
-    {
-      id: "behance",
-      label: "Behance",
-      handle: "behance.net/alexpratama",
-      href: "https://behance.net",
-      icon: "behance",
     },
     {
       id: "mail",
       label: "Email",
-      handle: "hello@alexpratama.dev",
-      href: "mailto:hello@alexpratama.dev",
+      handle: "parzivalxdd@gmail.com",
+      href: "mailto:parzivalxdd@gmail.com",
       icon: "mail",
     },
   ],

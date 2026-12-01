@@ -20,107 +20,155 @@ export interface CertificationItem {
   title: string
   issuer: string
   year: string
+  certificateUrl?: string
+}
+
+export interface DocumentationPhoto {
+  src: string
+  caption: LocalizedText
 }
 
 export const experienceList: ExperienceItem[] = [
   {
-    id: "karsa",
-    period: "2024 — Present",
+    id: "tapugha",
+    period: "Apr 2026 — Sep 2026",
     title: {
-      en: "Founder, Lead Engineer & Creative Director",
-      id: "Pendiri, Lead Engineer & Direktur Kreatif",
+      en: "Fullstack Developer",
+      id: "Fullstack Developer",
     },
-    organization: "Karsa Studio",
-    type: "freelance",
-    description: {
-      en: "Leading end-to-end web application builds, design systems, and commercial photo/video production for startups and SMEs.",
-      id: "Memimpin pengembangan aplikasi web menyeluruh, sistem desain, serta produksi foto/video komersial untuk startup dan UMKM.",
-    },
-  },
-  {
-    id: "nusantara-health",
-    period: "2022 — 2024",
-    title: {
-      en: "Backend & Systems Software Engineer",
-      id: "Backend & Systems Software Engineer",
-    },
-    organization: "Nusantara Health Group",
+    organization: "Tapugha Tech (Remote)",
     type: "work",
     description: {
-      en: "Modernized clinical EMR services across 7 units, introduced automated integration testing, and maintained 99.95% uptime.",
-      id: "Memodernisasi layanan rekam medis di 7 unit klinik, membangun pengujian integrasi otomatis, dan menjaga uptime 99.95%.",
+      en: "Developed web applications using Golang for backend services and Next.js for frontend, alongside cross-platform mobile apps with Flutter and Docker containerization.",
+      id: "Mengembangkan aplikasi web menggunakan Golang untuk layanan backend dan Next.js untuk frontend, serta aplikasi mobile lintas platform dengan Flutter dan kontainerisasi Docker.",
     },
   },
   {
-    id: "visual-freelance",
-    period: "2021 — 2022",
+    id: "diskominfo-aceh",
+    period: "Agu 2025 — Jan 2026",
     title: {
-      en: "Video Editor & Commercial Photographer",
-      id: "Video Editor & Fotografer Komersial",
+      en: "Mobile Developer Intern",
+      id: "Mobile Developer Intern",
     },
-    organization: "Independent / Agency Partner",
+    organization: "Dinas Komunikasi, Informatika dan Persandian Aceh (Banda Aceh)",
+    type: "work",
+    description: {
+      en: "Developed and maintained provincial government digital service mobile applications using Flutter and Firebase, collaborating with the IT team for user-friendly public services.",
+      id: "Mengembangkan dan memelihara aplikasi mobile untuk layanan digital pemerintah provinsi menggunakan Flutter dan Firebase bersama tim IT.",
+    },
+  },
+  {
+    id: "freelance",
+    period: "2022 — Present",
+    title: {
+      en: "Freelance Full Stack & Mobile Developer",
+      id: "Freelance Full Stack & Mobile Developer",
+    },
+    organization: "Self-employed (Remote)",
     type: "freelance",
     description: {
-      en: "Delivered campaign reels, product photography, and event highlight films for F&B and lifestyle brands.",
-      id: "Mengerjakan video kampanye, fotografi produk, dan film dokumentasi acara untuk berbagai brand F&B dan gaya hidup.",
+      en: "Delivered end-to-end client web and mobile applications from UI/UX design to backend integration using Next.js, React, Flutter, Firebase, and Supabase.",
+      id: "Menyelesaikan berbagai proyek klien aplikasi web dan mobile secara end-to-end mulai dari desain UI/UX hingga integrasi backend dengan Next.js, React, Flutter, Firebase, dan Supabase.",
     },
   },
   {
-    id: "education-cs",
-    period: "2018 — 2022",
+    id: "komit-pnl",
+    period: "2024 — 2025",
     title: {
-      en: "B.Sc. in Informatics Engineering",
-      id: "S.Kom. Teknik Informatika",
+      en: "Digihub Division Member — Komit PNL",
+      id: "Anggota Divisi Digihub — Komit PNL",
     },
-    organization: "Institut Teknologi Nusantara",
+    organization: "Politeknik Negeri Lhokseumawe",
+    type: "freelance",
+    description: {
+      en: "Designed and produced creative visual assets and high-quality digital publication materials to support organization events and branding.",
+      id: "Merancang dan menyediakan aset visual kreatif serta materi publikasi digital berkualitas tinggi untuk mendukung kegiatan dan branding organisasi.",
+    },
+  },
+  {
+    id: "ukm-policy",
+    period: "2023 — 2024",
+    title: {
+      en: "Head of Programming Division — UKM POLICY (Linux Community)",
+      id: "Ketua Bidang Pemrograman — UKM POLICY (Linux Community)",
+    },
+    organization: "Politeknik Negeri Lhokseumawe",
+    type: "freelance",
+    description: {
+      en: "Led application development initiatives and maintained the organization's official website throughout the term.",
+      id: "Mengembangkan kebutuhan aplikasi dan melakukan pemeliharaan situs web organisasi selama periode kepengurusan.",
+    },
+  },
+  {
+    id: "edu-pnl",
+    period: "2022 — 2026",
+    title: {
+      en: "Informatics Engineering (GPA: 3.54 / 4.00)",
+      id: "Teknik Informatika (IPK: 3.54 / 4.00)",
+    },
+    organization: "Politeknik Negeri Lhokseumawe",
     type: "education",
     description: {
-      en: "Focused on distributed systems, human-computer interaction, and led the campus multimedia & film club.",
-      id: "Berfokus pada sistem terdistribusi, interaksi manusia-komputer, serta memimpin komunitas multimedia dan film kampus.",
+      en: "Focused on software engineering, web & mobile application development, and active in campus tech & creative communities.",
+      id: "Berfokus pada rekayasa perangkat lunak, pengembangan aplikasi web & mobile, serta aktif di komunitas teknologi dan kreatif kampus.",
+    },
+  },
+  {
+    id: "edu-smk",
+    period: "2019 — 2022",
+    title: {
+      en: "Software Engineering (Final Score: 84.81)",
+      id: "Rekayasa Perangkat Lunak (Nilai Akhir: 84.81)",
+    },
+    organization: "SMK Negeri 2 Kota Langsa",
+    type: "education",
+    description: {
+      en: "Vocational foundation in software engineering, programming fundamentals, and web development.",
+      id: "Fondasi kejuruan di bidang rekayasa perangkat lunak, dasar pemrograman, dan pengembangan web.",
     },
   },
 ]
 
 export const gearCategories: GearCategory[] = [
   {
-    id: "workstation",
+    id: "dev-stack",
     title: {
-      en: "Dev & Post-Production Workstation",
-      id: "Workstation Dev & Pasca-Produksi",
+      en: "Core Engineering Stack",
+      id: "Stack Utama Engineering",
     },
     items: [
       {
-        name: "MacBook Pro 14\" M3 Pro (36GB)",
-        note: { en: "Primary coding, Figma & DaVinci Resolve machine", id: "Perangkat utama untuk coding, Figma & DaVinci Resolve" },
+        name: "Flutter, Dart & Android Studio",
+        note: { en: "Cross-platform Android & iOS mobile builds", id: "Pengembangan aplikasi mobile lintas platform" },
       },
       {
-        name: "Custom Linux / Windows Dual-Boot Rig",
-        note: { en: "Ryzen 9, RTX 4070 Ti, 64GB RAM for 3D & Docker", id: "Ryzen 9, RTX 4070 Ti, 64GB RAM untuk 3D & Docker" },
+        name: "Next.js, React, TypeScript & Tailwind CSS",
+        note: { en: "Modern responsive web interfaces & SSR", id: "Antarmuka web modern responsif & SSR" },
       },
       {
-        name: "27\" 4K Calibrated IPS Display",
-        note: { en: "100% sRGB / 98% DCI-P3 color grading reference", id: "Referensi warna 100% sRGB / 98% DCI-P3" },
+        name: "Golang, Firebase, Supabase & PostgreSQL",
+        note: { en: "Backend services, real-time sync & relational data", id: "Layanan backend, sinkronisasi real-time & database" },
       },
     ],
   },
   {
-    id: "camera-audio",
+    id: "design-creative",
     title: {
-      en: "Camera, Lenses & Lighting",
-      id: "Kamera, Lensa & Pencahayaan",
+      en: "Design & Creative Suite",
+      id: "Perangkat Desain & Kreatif",
     },
     items: [
       {
-        name: "Sony A7 IV & Sony FX3",
-        note: { en: "Hybrid stills & 10-bit 4:2:2 cinema bodies", id: "Bodi hybrid foto & sinema 10-bit 4:2:2" },
+        name: "Figma",
+        note: { en: "UI/UX wireframing, prototyping & design systems", id: "Wireframing UI/UX, prototipe & sistem desain" },
       },
       {
-        name: "FE 35mm f/1.4 GM & 24-70mm f/2.8 GM II",
-        note: { en: "Primary street, portrait, and documentary glass", id: "Lensa utama untuk street, potret, dan dokumenter" },
+        name: "Adobe Photoshop & Canva",
+        note: { en: "Digital publications, posters & brand visuals", id: "Publikasi digital, poster & visual branding" },
       },
       {
-        name: "DJI RS3 Pro + Aputure 300d II + Sennheiser MKH",
-        note: { en: "Stabilization, soft key lighting & broadcast audio", id: "Stabilisasi, pencahayaan lembut & audio siaran" },
+        name: "Blender",
+        note: { en: "3D visual exploration & creative assets", id: "Eksplorasi visual 3D & aset kreatif" },
       },
     ],
   },
@@ -128,21 +176,49 @@ export const gearCategories: GearCategory[] = [
 
 export const certificationsList: CertificationItem[] = [
   {
-    id: "aws",
-    title: "AWS Certified Solutions Architect – Associate",
-    issuer: "Amazon Web Services",
-    year: "2025",
+    id: "uiux-usk",
+    title: "Finalis – UI/UX, Computer Multi-Challenge Day 2025",
+    issuer: "Universitas Syiah Kuala",
+    year: "Nov 2025",
+    certificateUrl: "/Sertifikat/Sertifikat Finalis CMD USK 2025.pdf",
   },
   {
-    id: "davinci",
-    title: "DaVinci Resolve Certified Colorist",
-    issuer: "Blackmagic Design",
-    year: "2024",
+    id: "kmipn-vi",
+    title: "Finalis – Hackathon KMIPN VI (No. 1232/PL3/KM.05/03/2024)",
+    issuer: "Politeknik Negeri Jakarta",
+    year: "Mar 2024",
+    certificateUrl: "/Sertifikat/Sertifikat Finalis KMIPN 2024.pdf",
   },
   {
-    id: "figma",
-    title: "Design Systems & Accessibility Specialist",
-    issuer: "Interaction Design Foundation",
-    year: "2024",
+    id: "ukm-policy-cert",
+    title: "Sertifikat Pengurus UKM POLICY — Ketua Bidang Pemrograman",
+    issuer: "Politeknik Negeri Lhokseumawe",
+    year: "2023 — 2024",
+    certificateUrl:
+      "/Sertifikat/Sertifikat Pengurus UKM POLICY -  Muhammad Kholis_rotated.pdf",
+  },
+]
+
+export const documentationPhotos: DocumentationPhoto[] = [
+  {
+    src: "/Dokumentasi/kmipn.webp",
+    caption: {
+      en: "Finalist at Hackathon KMIPN VI — Politeknik Negeri Jakarta (2024)",
+      id: "Finalis Hackathon KMIPN VI — Politeknik Negeri Jakarta (2024)",
+    },
+  },
+  {
+    src: "/Dokumentasi/komitpnl.webp",
+    caption: {
+      en: "Digihub Division — Komit PNL Creative & Branding Team (2024–2025)",
+      id: "Divisi Digihub — Tim Kreatif & Branding Komit PNL (2024–2025)",
+    },
+  },
+  {
+    src: "/Dokumentasi/ukmpolicy.webp",
+    caption: {
+      en: "UKM POLICY (Linux Community) — Politeknik Negeri Lhokseumawe",
+      id: "UKM POLICY (Linux Community) — Politeknik Negeri Lhokseumawe",
+    },
   },
 ]

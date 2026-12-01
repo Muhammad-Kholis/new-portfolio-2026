@@ -115,7 +115,7 @@ export const uiDictionary = {
     directTitle: { en: "Direct Channels", id: "Kontak Langsung" },
   },
   studio: {
-    title: { en: "Karsa Creative & Tech", id: "Karsa Kreatif & Teknologi" },
+    title: { en: "Kholis Creative & Tech", id: "Kholis Kreatif & Teknologi" },
     subtitle: {
       en: "Independent studio practice delivering end-to-end digital products and visual campaigns.",
       id: "Praktik studio independen yang menghadirkan produk digital dan kampanye visual secara menyeluruh.",

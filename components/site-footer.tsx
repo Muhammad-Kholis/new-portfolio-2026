@@ -4,9 +4,7 @@ import * as React from "react"
 import Link from "next/link"
 import {
   IconBrandGithub,
-  IconBrandInstagram,
   IconBrandLinkedin,
-  IconBrandYoutube,
   IconMail,
 } from "@tabler/icons-react"
 
@@ -69,7 +67,7 @@ export function SiteFooter() {
 
           <div className="flex items-center gap-2">
             <a
-              href="https://github.com"
+              href="https://github.com/TissuGalon"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
@@ -78,31 +76,13 @@ export function SiteFooter() {
               <IconBrandGithub className="size-4" stroke={1.75} />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/muhammad-kholis-51ba57195"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
               className="rounded-md p-1 hover:bg-muted hover:text-foreground"
             >
               <IconBrandLinkedin className="size-4" stroke={1.75} />
-            </a>
-            <a
-              href="https://instagram.com"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram"
-              className="rounded-md p-1 hover:bg-muted hover:text-foreground"
-            >
-              <IconBrandInstagram className="size-4" stroke={1.75} />
-            </a>
-            <a
-              href="https://youtube.com"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="YouTube"
-              className="rounded-md p-1 hover:bg-muted hover:text-foreground"
-            >
-              <IconBrandYoutube className="size-4" stroke={1.75} />
             </a>
             <a
               href={`mailto:${profileData.email}`}
