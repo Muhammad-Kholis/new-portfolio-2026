@@ -1035,45 +1035,6 @@ export const projectsData: Project[] = [
     },
   },
   {
-    slug: "cinematic-edits-rizka-amanda",
-    title: {
-      en: "Cinematic Edits | Inframe: Rizka Amanda",
-      id: "Cinematic Edits | Inframe : Rizka Amanda",
-    },
-    subtitle: {
-      en: "Cinematic portrait video edit featuring atmospheric pacing, smooth transitions, and mood-driven color grading.",
-      id: "Video cinematic portrait dengan ritme editing yang halus, transisi mulus, serta color grading yang membangun suasana.",
-    },
-    discipline: "editing",
-    year: 2026,
-    client: "Rizka Amanda",
-    role: {
-      en: "Video Editor & Colorist",
-      id: "Video Editor & Colorist",
-    },
-    status: "Completed",
-    featured: false,
-    coverImage: "/Portfolio/cinematic-edits-rizka-amanda.jpg",
-    tags: ["Video Editing", "Cinematic", "Color Grading", "Portrait"],
-    duration: "Cinematic Edit",
-    aspectRatio: "16:9",
-    videoUrl: "https://www.youtube.com/embed/BRse-S6gI4Y",
-    software: ["Premiere Pro"],
-    gear: ["iPhone"],
-    overview: {
-      en: "A cinematic portrait edit featuring Rizka Amanda, crafted to highlight natural movement, expressive framing, and an emotional visual tone.",
-      id: "Karya video editing bergaya cinematic portrait bersama Rizka Amanda yang menonjolkan gerakan natural, komposisi visual ekspresif, serta nuansa warna yang emosional.",
-    },
-    challenge: {
-      en: "Maintaining a consistent cinematic mood and seamless visual flow across varying natural light conditions.",
-      id: "Menjaga konsistensi mood sinematik dan alur visual yang mulus di tengah variasi pencahayaan alami.",
-    },
-    solution: {
-      en: "Combined beat-synced cuts, speed-ramping, and cohesive color grading in Premiere Pro to produce a polished cinematic sequence.",
-      id: "Mengombinasikan pemotongan klip sesuai ketukan musik, speed-ramping, dan color grading yang seragam di Premiere Pro untuk menghasilkan rangkaian visual yang rapi.",
-    },
-  },
-  {
     slug: "a-moment-in-the-deep",
     title: {
       en: "A Moment in the Deep",
