@@ -7,6 +7,7 @@ import {
   IconCpu,
   IconDownload,
   IconExternalLink,
+  IconFileText,
   IconSchool,
 } from "@tabler/icons-react"
 
@@ -25,6 +26,13 @@ import { Button } from "@/components/ui/button"
 
 export function AboutView() {
   const { locale, t } = useLanguage()
+  const resumeHref = profileData.cvUrls[locale]
+  const resumeFilename =
+    locale === "id"
+      ? "CV-Muhammad-Kholis-ID.pdf"
+      : "CV-Muhammad-Kholis-EN.pdf"
+  const altLocale = locale === "id" ? "en" : "id"
+  const altResumeHref = profileData.cvUrls[altLocale]
 
   return (
     <div className="space-y-10">
@@ -38,16 +46,37 @@ export function AboutView() {
           </p>
         </div>
 
-        <Button
-          variant="outline"
-          size="sm"
-          render={
-            <a href={profileData.cvUrl} download="CV-Muhammad-Kholis.pdf" />
-          }
-        >
-          <IconDownload className="mr-1.5 size-4" stroke={1.75} />
-          {t(uiDictionary.about.downloadCv)}
-        </Button>
+        <div className="flex flex-col items-start gap-1.5 sm:items-end">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              render={<a href={resumeHref} target="_blank" rel="noreferrer" />}
+            >
+              <IconFileText className="mr-1.5 size-4" stroke={1.75} />
+              {t(uiDictionary.home.viewResume)} ({locale.toUpperCase()})
+            </Button>
+
+            <Button
+              size="sm"
+              render={<a href={resumeHref} download={resumeFilename} />}
+            >
+              <IconDownload className="mr-1.5 size-4" stroke={1.75} />
+              {t(uiDictionary.home.downloadResume)}
+            </Button>
+          </div>
+
+          <a
+            href={altResumeHref}
+            target="_blank"
+            rel="noreferrer"
+            className="text-[11px] text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+          >
+            {locale === "id"
+              ? "Lihat versi Bahasa Inggris (EN) →"
+              : "View Indonesian version (ID) →"}
+          </a>
+        </div>
       </header>
 
       {/* Bio */}

@@ -7,6 +7,8 @@ import {
   IconArrowRight,
   IconCamera,
   IconCode,
+  IconDownload,
+  IconFileText,
   IconMovie,
   IconPalette,
   IconSparkles,
@@ -78,6 +80,11 @@ export function HeroSection() {
   const [activeIndex, setActiveIndex] = React.useState(0)
   const active = spotlights[activeIndex]
   const ActiveIcon = active.icon
+  const resumeHref = profileData.cvUrls[locale]
+  const resumeFilename =
+    locale === "id"
+      ? "CV-Muhammad-Kholis-ID.pdf"
+      : "CV-Muhammad-Kholis-EN.pdf"
 
   return (
     <section className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
@@ -108,12 +115,30 @@ export function HeroSection() {
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2.5">
           <Button render={<Link href="/projects" />}>
             <span>{t(uiDictionary.home.viewAllProjects)}</span>
             <IconArrowRight className="ml-1.5 size-4" stroke={1.75} />
           </Button>
-          <Button variant="outline" render={<Link href="/contact" />}>
+          <Button
+            variant="outline"
+            render={
+              <a href={resumeHref} target="_blank" rel="noreferrer" />
+            }
+          >
+            <IconFileText className="mr-1.5 size-4" stroke={1.75} />
+            <span>{t(uiDictionary.home.viewResume)}</span>
+          </Button>
+          <Button
+            variant="outline"
+            size="icon"
+            aria-label={t(uiDictionary.home.downloadResume)}
+            title={t(uiDictionary.home.downloadResume)}
+            render={<a href={resumeHref} download={resumeFilename} />}
+          >
+            <IconDownload className="size-4" stroke={1.75} />
+          </Button>
+          <Button variant="ghost" render={<Link href="/contact" />}>
             {t(uiDictionary.studio.ctaButton)}
           </Button>
         </div>

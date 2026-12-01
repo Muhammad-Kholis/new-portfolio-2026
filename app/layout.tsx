@@ -21,7 +21,7 @@ const fontMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: `${profileData.name} — Multi-Disciplinary Portfolio`,
+    default: `${profileData.name} — Portfolio`,
     template: `%s — ${profileData.name}`,
   },
   description:

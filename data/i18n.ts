@@ -37,6 +37,8 @@ export const uiDictionary = {
       id: "Karya pilihan lintas disiplin di bidang rekayasa perangkat lunak, desain, dan produksi visual.",
     },
     viewAllProjects: { en: "View all projects", id: "Lihat semua proyek" },
+    viewResume: { en: "View Resume", id: "Lihat Resume" },
+    downloadResume: { en: "Download Resume", id: "Unduh Resume" },
     filterAll: { en: "All", id: "Semua" },
   },
   disciplines: {

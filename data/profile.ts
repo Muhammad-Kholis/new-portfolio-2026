@@ -1,4 +1,4 @@
-import type { LocalizedText } from "./i18n"
+import type { Locale, LocalizedText } from "./i18n"
 
 export interface HighlightMetric {
   id: string
@@ -24,7 +24,7 @@ export interface ProfileData {
   email: string
   phone: string
   website: string
-  cvUrl: string
+  cvUrls: Record<Locale, string>
   avatars: string[]
   bioBeforeStudio: LocalizedText
   bioStudioName: string
@@ -54,7 +54,10 @@ export const profileData: ProfileData = {
   email: "parzivalxdd@gmail.com",
   phone: "+62 851-6178-7501",
   website: "https://kholis.vercel.app",
-  cvUrl: "/resume-id.pdf",
+  cvUrls: {
+    en: "/resume-eng.pdf",
+    id: "/resume-id.pdf",
+  },
   avatars: [
     "/images/foto2.webp",
     "/images/foto1.webp",
