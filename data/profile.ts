@@ -78,7 +78,7 @@ export const profileData: ProfileData = {
       en: "Web, Mobile & UI/UX Engineering",
       id: "Pengembangan Web, Mobile & UI/UX",
     },
-    href: "/studio",
+    href: "/projects",
   },
   metrics: [
     {

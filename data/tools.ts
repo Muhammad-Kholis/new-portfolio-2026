@@ -63,4 +63,20 @@ export const toolCategories: ToolCategory[] = [
       { name: "HTML / CSS", iconKey: "tailwind" },
     ],
   },
+  {
+    id: "photo-editing",
+    group: "photo-video",
+    title: {
+      en: "PHOTOGRAPHY & VIDEO EDITING",
+      id: "FOTOGRAFI & VIDEO EDITING",
+    },
+    items: [
+      { name: "Canon EOS 250D", iconKey: "camera" },
+      { name: "50.0 mm Lens", iconKey: "lightroom" },
+      { name: "Lightroom Web", iconKey: "lightroom" },
+      { name: "Premiere Pro", iconKey: "premiere" },
+      { name: "CapCut", iconKey: "capcut" },
+      { name: "DaVinci Resolve", iconKey: "davinci" },
+    ],
+  },
 ]

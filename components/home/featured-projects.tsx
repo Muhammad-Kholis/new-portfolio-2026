@@ -42,12 +42,17 @@ export function FeaturedProjects() {
           href={getProjectHref(heroProject)}
           className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-foreground/25 md:grid-cols-12"
         >
-          <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-muted md:col-span-7 md:aspect-auto md:min-h-[260px] md:border-r md:border-b-0">
+          <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-muted/40 md:col-span-7 md:aspect-auto md:min-h-[260px] md:border-r md:border-b-0">
             <Image
               src={heroProject.coverImage}
               alt={t(heroProject.title)}
               fill
-              className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+              className={
+                heroProject.discipline === "design" ||
+                heroProject.discipline === "photography"
+                  ? "object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]"
+                  : "object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+              }
             />
           </div>
           <div className="flex flex-col justify-between space-y-4 p-6 md:col-span-5">
@@ -99,12 +104,17 @@ export function FeaturedProjects() {
               idx === 0 && restProjects.length === 2 && "md:col-span-2"
             )}
           >
-            <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-muted">
+            <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-muted/40">
               <Image
                 src={project.coverImage}
                 alt={t(project.title)}
                 fill
-                className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                className={
+                  project.discipline === "design" ||
+                  project.discipline === "photography"
+                    ? "object-contain p-2 transition-transform duration-300 group-hover:scale-[1.03]"
+                    : "object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                }
               />
             </div>
 

@@ -76,7 +76,6 @@ const filterTabs: { key: FilterOption; label: { en: string; id: string } }[] = [
   { key: "all", label: { en: "All", id: "Semua" } },
   { key: "it", label: { en: "IT & Dev", id: "IT & Dev" } },
   { key: "design", label: { en: "Design", id: "Desain" } },
-  { key: "editing", label: { en: "Editing & Motion", id: "Editing & Motion" } },
   { key: "photo-video", label: { en: "Photo & Video", id: "Foto & Video" } },
 ]
 
