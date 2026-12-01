@@ -189,35 +189,35 @@ export function ProjectsCatalog({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-          <div className="px-5 py-4">
-            <p className="text-2xl font-bold tracking-tight text-foreground">
+        <div className="grid grid-cols-3 divide-x divide-border overflow-hidden rounded-xl border border-border bg-card sm:rounded-2xl">
+          <div className="px-3 py-2.5 sm:px-5 sm:py-4">
+            <p className="text-lg font-bold tracking-tight text-foreground sm:text-2xl">
               {projectsData.length}
             </p>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-[11px] leading-tight text-muted-foreground sm:text-xs">
               {locale === "id"
                 ? `Proyek (${minYear}–${maxYear})`
                 : `Projects (${minYear}–${maxYear})`}
             </p>
           </div>
-          <div className="px-5 py-4">
-            <p className="text-2xl font-bold tracking-tight text-foreground">
+          <div className="px-3 py-2.5 sm:px-5 sm:py-4">
+            <p className="text-lg font-bold tracking-tight text-foreground sm:text-2xl">
               {activeClientsCount}
             </p>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-[11px] leading-tight text-muted-foreground sm:text-xs">
               {locale === "id"
-                ? "Klien, organisasi & platform"
-                : "Clients, orgs & platforms"}
+                ? "Klien & platform"
+                : "Clients & orgs"}
             </p>
           </div>
-          <div className="px-5 py-4">
-            <p className="text-2xl font-bold tracking-tight text-foreground">
+          <div className="px-3 py-2.5 sm:px-5 sm:py-4">
+            <p className="text-lg font-bold tracking-tight text-foreground sm:text-2xl">
               {featuredProjects.length}
             </p>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-[11px] leading-tight text-muted-foreground sm:text-xs">
               {locale === "id"
-                ? "Karya unggulan terpilih"
-                : "Selected featured works"}
+                ? "Karya unggulan"
+                : "Featured works"}
             </p>
           </div>
         </div>
