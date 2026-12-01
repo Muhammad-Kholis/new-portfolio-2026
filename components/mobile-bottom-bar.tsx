@@ -3,7 +3,6 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import {
-  IconActivity,
   IconFolder,
   IconHome,
   IconMail,
@@ -25,7 +24,6 @@ export function MobileBottomBar() {
   const navItems = [
     { href: "/", label: t(uiDictionary.nav.home), icon: IconHome },
     { href: "/projects", label: t(uiDictionary.nav.projects), icon: IconFolder },
-    { href: "/activity", label: t(uiDictionary.nav.activity), icon: IconActivity },
     { href: "/about", label: t(uiDictionary.nav.about), icon: IconUser },
     { href: "/contact", label: t(uiDictionary.nav.contact), icon: IconMail },
   ]
@@ -39,7 +37,7 @@ export function MobileBottomBar() {
     <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:hidden">
       <nav
         aria-label="Mobile Navigation"
-        className="pointer-events-auto mx-auto grid w-full max-w-md grid-cols-5 items-center gap-1 rounded-2xl border border-border/80 bg-background/85 p-1.5 shadow-lg shadow-black/10 backdrop-blur-xl dark:shadow-black/40"
+        className="pointer-events-auto mx-auto grid w-full max-w-md grid-cols-4 items-center gap-1 rounded-2xl border border-border/80 bg-background/85 p-1.5 shadow-lg shadow-black/10 backdrop-blur-xl dark:shadow-black/40"
       >
         {navItems.map((item) => {
           const active = isActive(item.href)

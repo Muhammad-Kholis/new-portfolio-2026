@@ -1,21 +1,22 @@
 "use client"
 
+import { useState, type ReactNode } from "react"
 import {
   IconAward,
   IconBriefcase,
   IconCamera,
-  IconCpu,
   IconDownload,
   IconExternalLink,
   IconFileText,
   IconSchool,
+  IconUsersGroup,
 } from "@tabler/icons-react"
 
 import {
   certificationsList,
   documentationPhotos,
   experienceList,
-  gearCategories,
+  type ExperienceItem,
 } from "@/data/experience"
 import { uiDictionary } from "@/data/i18n"
 import { profileData } from "@/data/profile"
@@ -26,6 +27,13 @@ import { Button } from "@/components/ui/button"
 
 export function AboutView() {
   const { locale, t } = useLanguage()
+  const workExperiences = experienceList.filter(
+    (item) => item.type === "work" || item.type === "freelance"
+  )
+  const orgExperiences = experienceList.filter(
+    (item) => item.type === "organization"
+  )
+  const educations = experienceList.filter((item) => item.type === "education")
   const resumeHref = profileData.cvUrls[locale]
   const resumeFilename =
     locale === "id"
@@ -90,80 +98,26 @@ export function AboutView() {
         </p>
       </section>
 
-      {/* Experience & Education */}
-      <section className="space-y-4">
-        <h2 className="text-lg font-semibold tracking-tight text-foreground">
-          {t(uiDictionary.about.experienceTitle)}
-        </h2>
+      {/* Education */}
+      <TimelineSection
+        title={t(uiDictionary.about.educationTitle)}
+        icon={<IconSchool className="size-4 text-muted-foreground" stroke={1.75} />}
+        items={educations}
+      />
 
-        <div className="space-y-3">
-          {experienceList.map((item) => {
-            const Icon = item.type === "education" ? IconSchool : IconBriefcase
-            return (
-              <div
-                key={item.id}
-                className="flex flex-col gap-3 rounded-xl border border-border bg-card p-5 sm:flex-row sm:items-start sm:justify-between"
-              >
-                <div className="flex gap-3.5">
-                  <div className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-lg border border-border bg-muted/50 text-muted-foreground">
-                    <Icon className="size-4" stroke={1.75} />
-                  </div>
-                  <div className="space-y-1">
-                    <h3 className="text-sm font-semibold text-foreground">
-                      {t(item.title)}
-                    </h3>
-                    <p className="text-xs font-medium text-muted-foreground">
-                      {item.organization}
-                    </p>
-                    <p className="pt-1 text-xs leading-relaxed text-muted-foreground">
-                      {t(item.description)}
-                    </p>
-                  </div>
-                </div>
+      {/* Work Experience */}
+      <TimelineSection
+        title={t(uiDictionary.about.workExperienceTitle)}
+        icon={<IconBriefcase className="size-4 text-muted-foreground" stroke={1.75} />}
+        items={workExperiences}
+      />
 
-                <Badge variant="secondary" className="w-fit shrink-0 text-[11px]">
-                  {item.period}
-                </Badge>
-              </div>
-            )
-          })}
-        </div>
-      </section>
-
-      {/* Gear & Workstation */}
-      <section className="space-y-4">
-        <div className="flex items-center gap-2">
-          <IconCpu className="size-4 text-muted-foreground" stroke={1.75} />
-          <h2 className="text-lg font-semibold tracking-tight text-foreground">
-            {t(uiDictionary.about.gearTitle)}
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-          {gearCategories.map((cat) => (
-            <div
-              key={cat.id}
-              className="space-y-3 rounded-xl border border-border bg-card p-5"
-            >
-              <h3 className="text-sm font-semibold text-foreground">
-                {t(cat.title)}
-              </h3>
-              <ul className="space-y-2.5">
-                {cat.items.map((gear) => (
-                  <li key={gear.name} className="border-t border-border pt-2.5 first:border-t-0 first:pt-0">
-                    <p className="text-xs font-medium text-foreground">
-                      {gear.name}
-                    </p>
-                    <p className="text-[11px] text-muted-foreground">
-                      {t(gear.note)}
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
+      {/* Organizational Experience */}
+      <TimelineSection
+        title={t(uiDictionary.about.orgExperienceTitle)}
+        icon={<IconUsersGroup className="size-4 text-muted-foreground" stroke={1.75} />}
+        items={orgExperiences}
+      />
 
       {/* Certifications */}
       <section className="space-y-4">
@@ -174,19 +128,37 @@ export function AboutView() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
           {certificationsList.map((cert) => (
             <div
               key={cert.id}
-              className="flex flex-col justify-between gap-3 rounded-xl border border-border bg-card p-4"
+              className="group flex flex-col justify-between gap-3 overflow-hidden rounded-xl border border-border bg-card p-3.5"
             >
-              <div>
-                <p className="text-xs font-semibold text-foreground">
-                  {cert.title}
-                </p>
-                <p className="mt-1 text-[11px] text-muted-foreground">
-                  {cert.issuer} • {cert.year}
-                </p>
+              <div className="space-y-3">
+                {cert.thumbnail && (
+                  <a
+                    href={cert.certificateUrl ?? cert.thumbnail}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="block aspect-[4/3] w-full overflow-hidden rounded-lg border border-border bg-muted/40"
+                  >
+                    <img
+                      src={cert.thumbnail}
+                      alt={cert.title}
+                      loading="lazy"
+                      className="size-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                    />
+                  </a>
+                )}
+
+                <div>
+                  <p className="text-xs font-semibold text-foreground">
+                    {cert.title}
+                  </p>
+                  <p className="mt-1 text-[11px] text-muted-foreground">
+                    {cert.issuer} • {cert.year}
+                  </p>
+                </div>
               </div>
               {cert.certificateUrl && (
                 <a
@@ -219,6 +191,109 @@ export function AboutView() {
 
         <LightboxGallery items={documentationPhotos} />
       </section>
+    </div>
+  )
+}
+
+interface TimelineSectionProps {
+  title: string
+  icon: ReactNode
+  items: ExperienceItem[]
+}
+
+function TimelineSection({ title, icon, items }: TimelineSectionProps) {
+  const { t } = useLanguage()
+
+  return (
+    <section className="space-y-4">
+      <div className="flex items-center gap-2">
+        {icon}
+        <h2 className="text-lg font-semibold tracking-tight text-foreground">
+          {title}
+        </h2>
+      </div>
+
+      <ol className="relative space-y-4">
+        {items.map((item, index) => (
+          <li key={item.id} className="relative pl-7">
+            {index < items.length - 1 && (
+              <span
+                aria-hidden="true"
+                className="absolute left-[9px] top-7 bottom-[-16px] w-px bg-border"
+              />
+            )}
+
+            <span
+              aria-hidden="true"
+              className="absolute left-0 top-5 flex size-5 items-center justify-center rounded-full border border-border bg-background"
+            >
+              <span
+                className={
+                  index === 0
+                    ? "size-2 rounded-full bg-foreground"
+                    : "size-2 rounded-full bg-muted-foreground/50"
+                }
+              />
+            </span>
+
+            <div className="rounded-xl border border-border bg-card p-5">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                <div className="flex items-start gap-3.5">
+                  <TimelineItemIcon item={item} />
+                  <div className="space-y-0.5">
+                    <h3 className="text-sm font-semibold text-foreground">
+                      {t(item.title)}
+                    </h3>
+                    <p className="text-xs font-medium text-muted-foreground">
+                      {item.organization}
+                    </p>
+                  </div>
+                </div>
+
+                <Badge variant="secondary" className="w-fit shrink-0 text-[11px]">
+                  {item.period}
+                </Badge>
+              </div>
+
+              <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground">
+                {t(item.description)}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
+function TimelineItemIcon({ item }: { item: ExperienceItem }) {
+  const [hasError, setHasError] = useState(false)
+  const FallbackIcon =
+    item.type === "education"
+      ? IconSchool
+      : item.type === "organization"
+        ? IconUsersGroup
+        : IconBriefcase
+  const showImage = Boolean(item.icon) && !hasError
+
+  return (
+    <div
+      className={
+        showImage
+          ? "mt-0.5 flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-white p-0.5"
+          : "mt-0.5 flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-muted/50 text-muted-foreground"
+      }
+    >
+      {showImage ? (
+        <img
+          src={item.icon}
+          alt={item.organization}
+          className="size-full object-contain"
+          onError={() => setHasError(true)}
+        />
+      ) : (
+        <FallbackIcon className="size-4" stroke={1.75} />
+      )}
     </div>
   )
 }

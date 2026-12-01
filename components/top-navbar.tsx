@@ -41,7 +41,6 @@ export function TopNavbar() {
   const navItems = [
     { href: "/", label: t(uiDictionary.nav.home) },
     { href: "/projects", label: t(uiDictionary.nav.projects) },
-    { href: "/activity", label: t(uiDictionary.nav.activity) },
     { href: "/about", label: t(uiDictionary.nav.about) },
     { href: "/contact", label: t(uiDictionary.nav.contact) },
   ]

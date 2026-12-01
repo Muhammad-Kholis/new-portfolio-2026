@@ -4,7 +4,6 @@ import * as React from "react"
 import { useRouter } from "next/navigation"
 import { useTheme } from "next-themes"
 import {
-  IconBuildingStore,
   IconFolder,
   IconHome,
   IconLanguage,
@@ -56,7 +55,6 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
   const pages = [
     { href: "/", label: t(uiDictionary.nav.home), icon: IconHome },
     { href: "/projects", label: t(uiDictionary.nav.projects), icon: IconFolder },
-    { href: "/activity", label: t(uiDictionary.nav.activity), icon: IconBuildingStore },
     { href: "/about", label: t(uiDictionary.nav.about), icon: IconUser },
     { href: "/contact", label: t(uiDictionary.nav.contact), icon: IconMail },
   ]

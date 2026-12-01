@@ -5,7 +5,9 @@ export interface ExperienceItem {
   period: string
   title: LocalizedText
   organization: string
-  type: "work" | "freelance" | "education"
+  type: "work" | "freelance" | "organization" | "education"
+  /** Path ke gambar icon/logo instansi (contoh: "/images/experience/logo.png") */
+  icon?: string
   description: LocalizedText
 }
 
@@ -21,6 +23,7 @@ export interface CertificationItem {
   issuer: string
   year: string
   certificateUrl?: string
+  thumbnail?: string
 }
 
 export interface DocumentationPhoto {
@@ -38,6 +41,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Tapugha Tech (Remote)",
     type: "work",
+    icon: "/Icon/TapugaTech.jpg",
     description: {
       en: "Developed web applications using Golang for backend services and Next.js for frontend, alongside cross-platform mobile apps with Flutter and Docker containerization.",
       id: "Mengembangkan aplikasi web menggunakan Golang untuk layanan backend dan Next.js untuk frontend, serta aplikasi mobile lintas platform dengan Flutter dan kontainerisasi Docker.",
@@ -52,6 +56,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Dinas Komunikasi, Informatika dan Persandian Aceh (Banda Aceh)",
     type: "work",
+    icon: "/Icon/DiskominsaBandaAceh.jpg",
     description: {
       en: "Developed and maintained provincial government digital service mobile applications using Flutter and Firebase, collaborating with the IT team for user-friendly public services.",
       id: "Mengembangkan dan memelihara aplikasi mobile untuk layanan digital pemerintah provinsi menggunakan Flutter dan Firebase bersama tim IT.",
@@ -66,6 +71,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Self-employed (Remote)",
     type: "freelance",
+    icon: "",
     description: {
       en: "Delivered end-to-end client web and mobile applications from UI/UX design to backend integration using Next.js, React, Flutter, Firebase, and Supabase.",
       id: "Menyelesaikan berbagai proyek klien aplikasi web dan mobile secara end-to-end mulai dari desain UI/UX hingga integrasi backend dengan Next.js, React, Flutter, Firebase, dan Supabase.",
@@ -79,7 +85,8 @@ export const experienceList: ExperienceItem[] = [
       id: "Anggota Divisi Digihub — Komit PNL",
     },
     organization: "Politeknik Negeri Lhokseumawe",
-    type: "freelance",
+    type: "organization",
+    icon: "/Icon/PoliteknikNegeriLhokseumawe.png",
     description: {
       en: "Designed and produced creative visual assets and high-quality digital publication materials to support organization events and branding.",
       id: "Merancang dan menyediakan aset visual kreatif serta materi publikasi digital berkualitas tinggi untuk mendukung kegiatan dan branding organisasi.",
@@ -93,7 +100,8 @@ export const experienceList: ExperienceItem[] = [
       id: "Ketua Bidang Pemrograman — UKM POLICY (Linux Community)",
     },
     organization: "Politeknik Negeri Lhokseumawe",
-    type: "freelance",
+    type: "organization",
+    icon: "/Icon/UKMPolicy.png",
     description: {
       en: "Led application development initiatives and maintained the organization's official website throughout the term.",
       id: "Mengembangkan kebutuhan aplikasi dan melakukan pemeliharaan situs web organisasi selama periode kepengurusan.",
@@ -108,6 +116,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     type: "education",
+    icon: "/Icon/PoliteknikNegeriLhokseumawe.png",
     description: {
       en: "Focused on software engineering, web & mobile application development, and active in campus tech & creative communities.",
       id: "Berfokus pada rekayasa perangkat lunak, pengembangan aplikasi web & mobile, serta aktif di komunitas teknologi dan kreatif kampus.",
@@ -122,6 +131,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "SMK Negeri 2 Kota Langsa",
     type: "education",
+    icon: "/Icon/SMK2Langsa.jpg",
     description: {
       en: "Vocational foundation in software engineering, programming fundamentals, and web development.",
       id: "Fondasi kejuruan di bidang rekayasa perangkat lunak, dasar pemrograman, dan pengembangan web.",
@@ -181,6 +191,7 @@ export const certificationsList: CertificationItem[] = [
     issuer: "Universitas Syiah Kuala",
     year: "Nov 2025",
     certificateUrl: "/Sertifikat/Sertifikat Finalis CMD USK 2025.pdf",
+    thumbnail: "/Sertifikat/thumbnails/cmd-usk-2025.jpg",
   },
   {
     id: "kmipn-vi",
@@ -188,6 +199,7 @@ export const certificationsList: CertificationItem[] = [
     issuer: "Politeknik Negeri Jakarta",
     year: "Mar 2024",
     certificateUrl: "/Sertifikat/Sertifikat Finalis KMIPN 2024.pdf",
+    thumbnail: "/Sertifikat/thumbnails/kmipn-2024.jpg",
   },
   {
     id: "ukm-policy-cert",
@@ -196,6 +208,7 @@ export const certificationsList: CertificationItem[] = [
     year: "2023 — 2024",
     certificateUrl:
       "/Sertifikat/Sertifikat Pengurus UKM POLICY -  Muhammad Kholis_rotated.pdf",
+    thumbnail: "/Sertifikat/thumbnails/ukm-policy-2023-2024.jpg",
   },
 ]
 
