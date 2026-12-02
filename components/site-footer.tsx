@@ -24,6 +24,9 @@ export function SiteFooter() {
           <Link href="/projects" className="hover:text-foreground">
             {t(uiDictionary.nav.projects)}
           </Link>
+          <Link href="/activity" className="hover:text-foreground">
+            {t(uiDictionary.nav.activity)}
+          </Link>
           <Link href="/about" className="hover:text-foreground">
             {t(uiDictionary.nav.about)}
           </Link>

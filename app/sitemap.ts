@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next"
+import { activityList, getActivityHref } from "@/data/activity"
 import { profileData } from "@/data/profile"
 import { getProjectHref, projectsData } from "@/data/projects"
 
@@ -44,6 +45,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/activity`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/about`,
       lastModified: now,
       changeFrequency: "monthly",
@@ -64,5 +71,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: project.featured ? 0.85 : 0.7,
   }))
 
-  return [...staticRoutes, ...projectRoutes]
+  const activityRoutes: MetadataRoute.Sitemap = activityList.map((item) => ({
+    url: `${baseUrl}${getActivityHref(item)}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }))
+
+  return [...staticRoutes, ...projectRoutes, ...activityRoutes]
 }
