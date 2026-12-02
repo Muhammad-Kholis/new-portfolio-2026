@@ -1218,71 +1218,14 @@
       ]
     },
     {
-      "slug": "poster-festival-technology-policy-2025",
+      "slug": "festival-technology-policy-ii-2024",
       "title": {
-        "en": "Poster Festival Technology Policy 2 — UKM POLICY 2025",
-        "id": "Poster Festival Technology Policy 2 — UKM POLICY 2025"
+        "en": "Backdrop & Banner Festival Technology Policy II — UKM POLICY 2024",
+        "id": "Backdrop & Spanduk Festival Technology Policy II — UKM POLICY 2024"
       },
       "subtitle": {
-        "en": "Promotional event poster for Festival Technology Policy 2025.",
-        "id": "Poster promosi acara Festival Technology Policy 2 — UKM POLICY 2025."
-      },
-      "discipline": "design",
-      "year": 2025,
-      "client": "UKM POLICY — PNL",
-      "role": {
-        "en": "Graphic Designer",
-        "id": "Desainer Grafis"
-      },
-      "status": "Completed",
-      "featured": false,
-      "coverImage": "/Portfolio/DesignPortfolio/Poster Festival Technology Policy 2 - UKM POLICY 2025.png",
-      "tags": [
-        "Poster",
-        "Event",
-        "Photoshop",
-        "UKM POLICY"
-      ],
-      "deliverables": [
-        "Poster Festival Technology Policy 2 (2025)"
-      ],
-      "palette": [
-        "#18181B",
-        "#3B82F6",
-        "#F4F4F5",
-        "#10B981"
-      ],
-      "overview": {
-        "en": "Promotional poster design for Festival Technology Policy 2 by UKM POLICY in 2025.",
-        "id": "Desain poster promosi untuk Festival Technology Policy 2 oleh UKM POLICY pada tahun 2025."
-      },
-      "challenge": {
-        "en": "Capturing student interest with an energetic tech-festival aesthetic while keeping schedule details legible.",
-        "id": "Menarik perhatian mahasiswa dengan nuansa festival teknologi yang energik namun tetap informatif."
-      },
-      "solution": {
-        "en": "Combined bold focal typography with structured event metadata blocks.",
-        "id": "Memadukan tipografi utama yang kuat dengan blok informasi acara yang terstruktur."
-      },
-      "gallery": [
-        {
-          "src": "/Portfolio/DesignPortfolio/Poster Festival Technology Policy 2 - UKM POLICY 2025.png",
-          "caption": {
-            "en": "Poster Festival Technology Policy 2 - UKM POLICY 2025",
-            "id": "Poster Festival Technology Policy 2 - UKM POLICY 2025"
-          }
-        }
-      ]
-    },
-    {
-      "slug": "festival-technology-policy-or-2024",
-      "title": {
-        "en": "Festival Technology Policy & OR — UKM POLICY 2024",
-        "id": "Backdrop FTP & Badge Panitia OR — UKM POLICY 2024"
-      },
-      "subtitle": {
-        "en": "Stage backdrop for Festival Technology Policy and committee badge for Open Recruitment 2024.",
-        "id": "Desain backdrop panggung Festival Technology Policy dan badge panitia OR UKM POLICY 2024."
+        "en": "Stage backdrop and event banner for Festival Technology Policy II (CyberShield) 2024.",
+        "id": "Desain backdrop panggung dan spanduk acara Festival Technology Policy II (CyberShield) — UKM POLICY 2024."
       },
       "discipline": "design",
       "year": 2024,
@@ -1293,16 +1236,79 @@
       },
       "status": "Completed",
       "featured": false,
-      "coverImage": "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy - UKM POLICY 2024.png",
+      "coverImage": "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.png",
       "tags": [
         "Backdrop",
+        "Spanduk",
+        "Event Branding",
+        "UKM POLICY"
+      ],
+      "deliverables": [
+        "Backdrop Festival Technology Policy II (2024)",
+        "Spanduk Festival Technology Policy II (2024)"
+      ],
+      "palette": [
+        "#0B1A96",
+        "#F8FAFC",
+        "#FF4E00",
+        "#18181B"
+      ],
+      "overview": {
+        "en": "Stage backdrop and event banner designs for Festival Technology Policy 2nd (II) 2024 organized by UKM POLICY with the theme 'CyberShield: Edukasi, Solusi dan Cloud pada Serangan Ransomware'.",
+        "id": "Desain backdrop panggung dan spanduk acara untuk Festival Technology Policy 2nd (II) 2024 yang diselenggarakan oleh UKM POLICY dengan tema 'CyberShield: Edukasi, Solusi dan Cloud pada Serangan Ransomware'."
+      },
+      "challenge": {
+        "en": "Adapting a cohesive tech-festival visual identity across both a stage backdrop and a wide-format event banner while keeping partner/sponsor logos and theme details legible.",
+        "id": "Menyelaraskan identitas visual festival teknologi yang kohesif pada media backdrop panggung dan spanduk format lebar sambil menjaga keterbacaan tema acara serta logo sponsor dan media partner."
+      },
+      "solution": {
+        "en": "Combined bold split-tone blue and white typography, topographic line patterns, 3D iridescent accents, and structured sponsor and social metadata blocks tailored to each format.",
+        "id": "Memadukan tipografi tegas bernuansa biru-putih, pola garis topografi, aksen 3D iridescent, serta blok informasi sponsor dan media sosial yang disesuaikan untuk masing-masing format."
+      },
+      "gallery": [
+        {
+          "src": "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.png",
+          "caption": {
+            "en": "Backdrop Festival Technology Policy II - UKM POLICY 2024",
+            "id": "Backdrop Festival Technology Policy II - UKM POLICY 2024"
+          }
+        },
+        {
+          "src": "/Portfolio/DesignPortfolio/Spanduk Festival Technology Policy II - UKM POLICY 2024.png",
+          "caption": {
+            "en": "Spanduk Festival Technology Policy II - UKM POLICY 2024",
+            "id": "Spanduk Festival Technology Policy II - UKM POLICY 2024"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "badge-panitia-or-ukm-policy-2024",
+      "title": {
+        "en": "Committee Badge Open Recruitment — UKM POLICY 2024",
+        "id": "Badge Panitia Open Recruitment — UKM POLICY 2024"
+      },
+      "subtitle": {
+        "en": "Committee ID badge design for Open Recruitment (OR) UKM POLICY 2024.",
+        "id": "Desain badge panitia untuk kegiatan Open Recruitment (OR) UKM POLICY 2024."
+      },
+      "discipline": "design",
+      "year": 2024,
+      "client": "UKM POLICY — PNL",
+      "role": {
+        "en": "Graphic Designer",
+        "id": "Desainer Grafis"
+      },
+      "status": "Completed",
+      "featured": false,
+      "coverImage": "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.png.png",
+      "tags": [
         "Badge",
         "Event Branding",
         "UKM POLICY"
       ],
       "deliverables": [
-        "Backdrop Festival Technology Policy 2024",
-        "Badge Panitia OR UKM POLICY 2024"
+        "Badge Panitia Open Recruitment UKM POLICY 2024"
       ],
       "palette": [
         "#09090B",
@@ -1311,25 +1317,18 @@
         "#6366F1"
       ],
       "overview": {
-        "en": "Large-format stage backdrop for Festival Technology Policy 2024 alongside committee ID badge design for Open Recruitment (OR) UKM POLICY 2024.",
-        "id": "Desain backdrop panggung skala besar untuk Festival Technology Policy 2024 serta badge panitia untuk Open Recruitment (OR) UKM POLICY 2024."
+        "en": "Committee ID badge design created for the Open Recruitment (OR) agenda of UKM POLICY in 2024.",
+        "id": "Desain kartu identitas (badge) panitia untuk agenda Open Recruitment (OR) UKM POLICY tahun 2024."
       },
       "challenge": {
-        "en": "Ensuring high contrast and readability from across an auditorium stage.",
-        "id": "Memastikan kontras visual dan keterbacaan teks tetap optimal dari jarak jauh di panggung acara."
+        "en": "Designing a compact committee badge that remains clear and legible at lanyard print size while clearly identifying committee roles.",
+        "id": "Merancang badge panitia berukuran ringkas agar tetap jelas terbaca saat dicetak dan memudahkan identifikasi panitia di lapangan."
       },
       "solution": {
-        "en": "Used clean high-contrast framing and balanced logo placement for stage visibility.",
-        "id": "Menggunakan komposisi kontras tinggi dan penempatan logo yang seimbang untuk visibilitas panggung."
+        "en": "Applied clean typographic hierarchy, distinct role labeling, and consistent UKM POLICY visual identity elements.",
+        "id": "Menerapkan hierarki tipografi yang rapi, penandaan peran yang jelas, serta elemen identitas visual UKM POLICY yang konsisten."
       },
       "gallery": [
-        {
-          "src": "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy - UKM POLICY 2024.png",
-          "caption": {
-            "en": "Backdrop Festival Technology Policy - UKM POLICY 2024",
-            "id": "Backdrop Festival Technology Policy - UKM POLICY 2024"
-          }
-        },
         {
           "src": "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.png.png",
           "caption": {
@@ -1575,7 +1574,7 @@
     {
       "slug": "fotografi-wisuda-muhammad-kholis",
       "title": {
-        "en": "Graduation Portrait Series — Muhammad Kholis",
+        "en": "Graduation Photography — Muhammad Kholis",
         "id": "Fotografi Wisuda — Muhammad Kholis"
       },
       "subtitle": {
@@ -1584,7 +1583,7 @@
       },
       "discipline": "photography",
       "year": 2026,
-      "client": "Politeknik Negeri Lhokseumawe",
+      "client": "Muhammad Kholis",
       "role": {
         "en": "Photographer & Visual Editor",
         "id": "Fotografer & Editor Visual"
