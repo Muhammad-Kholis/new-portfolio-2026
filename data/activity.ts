@@ -43,6 +43,36 @@ export function getActivityHref(item: ActivityItem): string {
   return `/activity/${item.id}`
 }
 
+function mapActivityPhotos(
+  folder: string,
+  files: string[],
+  enPrefix: string,
+  idPrefix: string
+): ActivityPhoto[] {
+  return files.map((file, idx) => ({
+    src: `/Activity/${folder}/${file}`,
+    caption: {
+      en: `${enPrefix} — #${idx + 1}`,
+      id: `${idPrefix} — #${idx + 1}`,
+    },
+  }))
+}
+
+const diskominsaPhotoFiles = Array.from(
+  { length: 17 },
+  (_, i) => `Dokumentasi (${i + 1}).jpeg`
+)
+
+const ftpPolicy2024PhotoFiles = [
+  "Dokumentasi (1).jpg",
+  ...Array.from({ length: 11 }, (_, i) => `Dokumentasi (${i + 5}).JPG`),
+  "Dokumentasi (16).jpg",
+  "Dokumentasi (17).jpg",
+  "Dokumentasi (18).jpg",
+  ...Array.from({ length: 16 }, (_, i) => `Dokumentasi (${i + 19}).JPG`),
+  "DSC_0039.JPG",
+]
+
 export const activityList: ActivityItem[] = [
   {
     id: "tapugha",
@@ -73,6 +103,12 @@ export const activityList: ActivityItem[] = [
       en: "Developed and maintained provincial government digital service mobile applications using Flutter and Firebase, collaborating with the IT team for user-friendly public services.",
       id: "Mengembangkan dan memelihara aplikasi mobile untuk layanan digital pemerintah provinsi menggunakan Flutter dan Firebase bersama tim IT.",
     },
+    photos: mapActivityPhotos(
+      "Diskominsa Aceh - Mobile Developer Intern",
+      diskominsaPhotoFiles,
+      "Mobile Developer Intern Documentation — Diskominsa Aceh",
+      "Dokumentasi Magang Mobile Developer — Diskominsa Aceh"
+    ),
   },
   {
     id: "cmd-usk-2025",
@@ -210,6 +246,12 @@ export const activityList: ActivityItem[] = [
           id: "Desain Backdrop Panggung — Festival Technology Policy II 2024",
         },
       },
+      ...mapActivityPhotos(
+        "Festival Technology Policy II 2024",
+        ftpPolicy2024PhotoFiles,
+        "Festival Technology Policy II 2024 Documentation",
+        "Dokumentasi Festival Technology Policy II 2024"
+      ),
     ],
   },
   {

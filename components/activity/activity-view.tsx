@@ -228,6 +228,15 @@ export function ActivityView() {
                 {/* Card Footer: Media badges + Certificate + View Details */}
                 <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-border/60 pt-3">
                   <div className="flex flex-wrap items-center gap-3 text-[11px] text-muted-foreground">
+                    {item.photos && item.photos.length > 0 && (
+                      <span className="inline-flex items-center gap-1">
+                        <IconPhoto className="size-3.5" stroke={1.75} />
+                        <span>
+                          {item.photos.length}{" "}
+                          {locale === "id" ? "foto" : "photos"}
+                        </span>
+                      </span>
+                    )}
                     {item.videos && item.videos.length > 0 && (
                       <span className="inline-flex items-center gap-1">
                         <IconVideo className="size-3.5" stroke={1.75} />
