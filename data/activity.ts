@@ -68,6 +68,11 @@ const ftpPolicy2024PhotoFiles = Array.from(
   (_, i) => `Dokumentasi (${i}).webp`
 )
 
+const kmipnPhotoFiles = Array.from(
+  { length: 17 },
+  (_, i) => `KMIPN (${i + 1}).webp`
+)
+
 export const activityList: ActivityItem[] = [
   {
     id: "tapugha",
@@ -275,6 +280,12 @@ export const activityList: ActivityItem[] = [
           id: "Sertifikat Finalis Nasional — Hackathon KMIPN VI (2024)",
         },
       },
+      ...mapActivityPhotos(
+        "Finalis Hackathon KMIPN VI 2024",
+        kmipnPhotoFiles,
+        "Hackathon KMIPN VI Documentation",
+        "Dokumentasi Hackathon KMIPN VI"
+      ),
     ],
   },
   {
