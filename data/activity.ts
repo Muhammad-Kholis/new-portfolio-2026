@@ -60,12 +60,12 @@ function mapActivityPhotos(
 
 const diskominsaPhotoFiles = Array.from(
   { length: 17 },
-  (_, i) => `Dokumentasi (${i + 1}).jpeg`
+  (_, i) => `Dokumentasi (${i + 1}).webp`
 )
 
 const ftpPolicy2024PhotoFiles = Array.from(
   { length: 43 },
-  (_, i) => `Dokumentasi (${i}).jpg`
+  (_, i) => `Dokumentasi (${i}).webp`
 )
 
 export const activityList: ActivityItem[] = [
