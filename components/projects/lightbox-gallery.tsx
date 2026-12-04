@@ -237,9 +237,9 @@ export function LightboxGallery({
         <div
           className={
             columns === 4
-              ? "grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"
+              ? "grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4"
               : columns === 3
-                ? "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3"
+                ? "grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3"
                 : "grid grid-cols-1 gap-4 sm:grid-cols-2"
           }
         >
@@ -259,7 +259,7 @@ export function LightboxGallery({
                     columns === 4
                       ? "(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                       : columns === 3
-                        ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        ? "(max-width: 640px) 50vw, 33vw"
                         : "(max-width: 640px) 100vw, 50vw"
                   }
                   className={
@@ -272,7 +272,7 @@ export function LightboxGallery({
                   <IconZoomIn className="size-4" stroke={1.75} />
                 </span>
               </div>
-              <p className="border-t border-border px-3.5 py-2.5 text-xs text-muted-foreground">
+              <p className="border-t border-border px-2.5 py-2 text-[11px] text-muted-foreground sm:px-3.5 sm:py-2.5 sm:text-xs">
                 {t(item.caption)}
               </p>
             </button>

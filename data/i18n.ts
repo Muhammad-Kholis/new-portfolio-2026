@@ -129,6 +129,7 @@ export const uiDictionary = {
       id: "Kumpulan dokumentasi visual dari kegiatan magang, kompetisi nasional, organisasi kampus, serta acara teknologi.",
     },
     filterAll: { en: "All", id: "Semua" },
+    filterGallery: { en: "Gallery", id: "Galeri" },
     filterWork: { en: "Work & Internship", id: "Kerja & Magang" },
     filterOrganization: { en: "Organization & Events", id: "Organisasi & Kegiatan" },
     filterCompetition: { en: "Competitions", id: "Kompetisi" },

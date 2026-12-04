@@ -1,4 +1,6 @@
 import type { Metadata } from "next"
+
+import { getAllGalleryPhotoRecords } from "@/lib/gallery-fs"
 import { GalleryView } from "@/components/gallery/gallery-view"
 
 export const metadata: Metadata = {
@@ -15,5 +17,6 @@ export const metadata: Metadata = {
 }
 
 export default function GalleryPage() {
-  return <GalleryView />
+  const photos = getAllGalleryPhotoRecords()
+  return <GalleryView photos={photos} />
 }
