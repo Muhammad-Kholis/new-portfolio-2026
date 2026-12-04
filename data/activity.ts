@@ -63,15 +63,10 @@ const diskominsaPhotoFiles = Array.from(
   (_, i) => `Dokumentasi (${i + 1}).jpeg`
 )
 
-const ftpPolicy2024PhotoFiles = [
-  "Dokumentasi (1).jpg",
-  ...Array.from({ length: 11 }, (_, i) => `Dokumentasi (${i + 5}).JPG`),
-  "Dokumentasi (16).jpg",
-  "Dokumentasi (17).jpg",
-  "Dokumentasi (18).jpg",
-  ...Array.from({ length: 16 }, (_, i) => `Dokumentasi (${i + 19}).JPG`),
-  "DSC_0039.JPG",
-]
+const ftpPolicy2024PhotoFiles = Array.from(
+  { length: 43 },
+  (_, i) => `Dokumentasi (${i}).jpg`
+)
 
 export const activityList: ActivityItem[] = [
   {
@@ -204,8 +199,8 @@ export const activityList: ActivityItem[] = [
     id: "ftp-policy-2024",
     period: "2024",
     title: {
-      en: "Creative & Video Production — Festival Technology Policy II",
-      id: "Tim Kreatif & Produksi Video — Festival Technology Policy II",
+      en: "Festival Technology Policy II",
+      id: "Festival Technology Policy II",
     },
     organization: "UKM POLICY — Politeknik Negeri Lhokseumawe",
     category: "organization",
@@ -225,20 +220,6 @@ export const activityList: ActivityItem[] = [
       },
     ],
     photos: [
-      {
-        src: "/Portfolio/festival-technology-policy-ii-2024.jpg",
-        caption: {
-          en: "Festival Technology Policy II — UKM POLICY 2024",
-          id: "Festival Technology Policy II — UKM POLICY 2024",
-        },
-      },
-      {
-        src: "/Portfolio/VideografiPortfolio/FTPIIUKMPOLICY2024.png",
-        caption: {
-          en: "Aftermovie & Videography Documentation — FTP II 2024",
-          id: "Dokumentasi Videografi & Aftermovie — FTP II 2024",
-        },
-      },
       {
         src: "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.png",
         caption: {

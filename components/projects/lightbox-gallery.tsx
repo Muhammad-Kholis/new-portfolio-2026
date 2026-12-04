@@ -191,10 +191,12 @@ export function LightboxGallery({
   items,
   contain = false,
   feed = false,
+  columns = 2,
 }: {
   items: GalleryItem[]
   contain?: boolean
   feed?: boolean
+  columns?: 2 | 3 | 4
 }) {
   const { t } = useLanguage()
   const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
@@ -231,7 +233,15 @@ export function LightboxGallery({
           ))}
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div
+          className={
+            columns === 4
+              ? "grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"
+              : columns === 3
+                ? "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3"
+                : "grid grid-cols-1 gap-4 sm:grid-cols-2"
+          }
+        >
           {items.map((item, idx) => (
             <button
               key={`${item.src}-${idx}`}

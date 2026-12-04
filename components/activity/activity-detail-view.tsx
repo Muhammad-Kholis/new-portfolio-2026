@@ -174,7 +174,7 @@ export function ActivityDetailView({
             </h2>
           </div>
 
-          <LightboxGallery items={activity.photos!} />
+          <LightboxGallery items={activity.photos!} columns={4} />
         </section>
       )}
 

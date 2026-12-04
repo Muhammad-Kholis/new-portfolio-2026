@@ -194,8 +194,8 @@ export function ActivityView() {
                       <span>{t(uiDictionary.activity.documentationLabel)}</span>
                     </div>
 
-                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                      {item.photos.slice(0, 2).map((photo) => (
+                    <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4">
+                      {item.photos.slice(0, 4).map((photo) => (
                         <button
                           key={photo.src}
                           type="button"
