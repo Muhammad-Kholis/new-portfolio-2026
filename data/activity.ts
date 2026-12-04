@@ -377,3 +377,46 @@ export const activityList: ActivityItem[] = [
     },
   },
 ]
+
+export function getAllActivityPhotos(): ActivityPhoto[] {
+  return activityList.flatMap((item) => item.photos ?? [])
+}
+
+export function getTopActivityPhotos(limit = 6): ActivityPhoto[] {
+  const pools = activityList
+    .map((item) => {
+      const photos = (item.photos ?? []).filter(
+        (photo) => !photo.src.startsWith("/Sertifikat/")
+      )
+      const directPhotos = photos.filter(
+        (photo) =>
+          photo.src.startsWith("/Activity/") ||
+          photo.src.startsWith("/Dokumentasi/")
+      )
+      const otherPhotos = photos.filter(
+        (photo) =>
+          !photo.src.startsWith("/Activity/") &&
+          !photo.src.startsWith("/Dokumentasi/")
+      )
+      return [...directPhotos, ...otherPhotos]
+    })
+    .filter((pool) => pool.length > 0)
+
+  const picked: ActivityPhoto[] = []
+  let round = 0
+
+  while (picked.length < limit) {
+    let addedInRound = false
+    for (const pool of pools) {
+      if (round < pool.length) {
+        picked.push(pool[round])
+        addedInRound = true
+        if (picked.length >= limit) break
+      }
+    }
+    if (!addedInRound) break
+    round++
+  }
+
+  return picked
+}

@@ -1,7 +1,9 @@
 "use client"
 
-import { useState, type ReactNode } from "react"
+import { useMemo, useState, type ReactNode } from "react"
+import Link from "next/link"
 import {
+  IconArrowRight,
   IconAward,
   IconBriefcase,
   IconCamera,
@@ -12,9 +14,9 @@ import {
   IconUsersGroup,
 } from "@tabler/icons-react"
 
+import { getTopActivityPhotos } from "@/data/activity"
 import {
   certificationsList,
-  documentationPhotos,
   experienceList,
   type ExperienceItem,
 } from "@/data/experience"
@@ -41,6 +43,7 @@ export function AboutView() {
       : "CV-Muhammad-Kholis-EN.pdf"
   const altLocale = locale === "id" ? "en" : "id"
   const altResumeHref = profileData.cvUrls[altLocale]
+  const topActivityPhotos = useMemo(() => getTopActivityPhotos(6), [])
 
   return (
     <div className="space-y-10">
@@ -180,16 +183,24 @@ export function AboutView() {
 
       {/* Documentation Gallery */}
       <section className="space-y-4">
-        <div className="flex items-center gap-2">
-          <IconCamera className="size-4 text-muted-foreground" stroke={1.75} />
-          <h2 className="text-lg font-semibold tracking-tight text-foreground">
-            {locale === "id"
-              ? "Dokumentasi & Kegiatan"
-              : "Documentation & Highlights"}
-          </h2>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <IconCamera className="size-4 text-muted-foreground" stroke={1.75} />
+            <h2 className="text-lg font-semibold tracking-tight text-foreground">
+              {t(uiDictionary.about.documentationTitle)}
+            </h2>
+          </div>
+
+          <Link
+            href="/gallery"
+            className="inline-flex items-center gap-1 text-xs font-medium text-foreground underline-offset-4 hover:underline"
+          >
+            <span>{t(uiDictionary.about.viewAllGallery)}</span>
+            <IconArrowRight className="size-3.5" stroke={1.75} />
+          </Link>
         </div>
 
-        <LightboxGallery items={documentationPhotos} />
+        <LightboxGallery items={topActivityPhotos} columns={3} />
       </section>
     </div>
   )

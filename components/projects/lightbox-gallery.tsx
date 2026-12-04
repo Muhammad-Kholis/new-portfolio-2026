@@ -217,6 +217,7 @@ export function LightboxGallery({
                 src={item.src}
                 alt={t(item.caption)}
                 fill
+                sizes="(max-width: 640px) 33vw, 280px"
                 className={
                   contain
                     ? "object-contain transition-transform duration-300 group-hover:scale-[1.03]"
@@ -254,6 +255,13 @@ export function LightboxGallery({
                   src={item.src}
                   alt={t(item.caption)}
                   fill
+                  sizes={
+                    columns === 4
+                      ? "(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                      : columns === 3
+                        ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        : "(max-width: 640px) 100vw, 50vw"
+                  }
                   className={
                     contain
                       ? "object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"

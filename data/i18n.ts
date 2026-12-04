@@ -18,6 +18,7 @@ export const uiDictionary = {
     projects: { en: "Projects", id: "Proyek" },
     activity: { en: "Activity", id: "Aktivitas" },
     about: { en: "About", id: "Tentang" },
+    gallery: { en: "Gallery", id: "Galeri" },
     contact: { en: "Contact", id: "Kontak" },
   },
   sidebar: {
@@ -105,6 +106,36 @@ export const uiDictionary = {
     educationTitle: { en: "Education", id: "Pendidikan" },
     gearTitle: { en: "Gear & Workstation", id: "Perangkat & Workstation" },
     certificationsTitle: { en: "Certifications & Highlights", id: "Sertifikasi & Pencapaian" },
+    documentationTitle: {
+      en: "Documentation & Highlights",
+      id: "Dokumentasi & Kegiatan",
+    },
+    viewAllGallery: {
+      en: "View Full Gallery",
+      id: "Lihat Semua Galeri",
+    },
+  },
+  gallery: {
+    kicker: {
+      en: "Documentation & Highlights",
+      id: "Dokumentasi & Kegiatan",
+    },
+    title: {
+      en: "Documentation Gallery",
+      id: "Galeri Dokumentasi",
+    },
+    subtitle: {
+      en: "Visual documentation across internships, national competitions, campus organizations, and tech events.",
+      id: "Kumpulan dokumentasi visual dari kegiatan magang, kompetisi nasional, organisasi kampus, serta acara teknologi.",
+    },
+    filterAll: { en: "All", id: "Semua" },
+    filterWork: { en: "Work & Internship", id: "Kerja & Magang" },
+    filterOrganization: { en: "Organization & Events", id: "Organisasi & Kegiatan" },
+    filterCompetition: { en: "Competitions", id: "Kompetisi" },
+    viewActivityTimeline: {
+      en: "View Activity Timeline",
+      id: "Lihat Linimasa Aktivitas",
+    },
   },
   activity: {
     title: { en: "Activity & Documentation", id: "Aktivitas & Dokumentasi" },

@@ -10,6 +10,7 @@ import {
   IconLanguage,
   IconMail,
   IconMoon,
+  IconPhoto,
   IconSearch,
   IconSun,
   IconUser,
@@ -62,6 +63,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
       icon: IconCalendarEvent,
     },
     { href: "/about", label: t(uiDictionary.nav.about), icon: IconUser },
+    { href: "/gallery", label: t(uiDictionary.nav.gallery), icon: IconPhoto },
     { href: "/contact", label: t(uiDictionary.nav.contact), icon: IconMail },
   ]
 
