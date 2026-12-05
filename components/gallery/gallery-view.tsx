@@ -1,6 +1,6 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useCallback, useMemo, useRef, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import {
@@ -17,6 +17,10 @@ import {
   LightboxModal,
   type GalleryItem,
 } from "@/components/projects/lightbox-gallery"
+import {
+  TimelineScrubber,
+  type TimelineScrubberItem,
+} from "@/components/timeline-scrubber"
 import { Badge } from "@/components/ui/badge"
 import { cn } from "@/lib/utils"
 
@@ -41,6 +45,12 @@ export function GalleryView({ photos }: { photos: GalleryPhotoRecord[] }) {
   const [filter, setFilter] = useState<GalleryFilter>("all")
   const [selectedPhotoIndex, setSelectedPhotoIndex] = useState<number | null>(
     null
+  )
+  const sectionRefs = useRef<Map<string, HTMLElement>>(new Map())
+
+  const getSectionElement = useCallback(
+    (id: string) => sectionRefs.current.get(id) ?? null,
+    []
   )
 
   const countsByCategory = useMemo(() => {
@@ -164,6 +174,22 @@ export function GalleryView({ photos }: { photos: GalleryPhotoRecord[] }) {
     }
   }, [photos, filter])
 
+  const scrubberItems: TimelineScrubberItem[] = useMemo(
+    () =>
+      dateGroups.map((group) => ({
+        id: group.period,
+        label: group.period,
+        sublabel: `${group.photos.length} ${
+          locale === "id"
+            ? "foto"
+            : group.photos.length === 1
+              ? "photo"
+              : "photos"
+        }`,
+      })),
+    [dateGroups, locale]
+  )
+
   return (
     <div className="space-y-8">
       {/* Header */}
@@ -234,7 +260,14 @@ export function GalleryView({ photos }: { photos: GalleryPhotoRecord[] }) {
       {/* Photo Grid Grouped by Date + Lightbox */}
       <div className="space-y-8">
         {dateGroups.map((group) => (
-          <section key={group.period} className="space-y-3.5">
+          <section
+            key={group.period}
+            ref={(el) => {
+              if (el) sectionRefs.current.set(group.period, el)
+              else sectionRefs.current.delete(group.period)
+            }}
+            className="space-y-3.5"
+          >
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-2.5">
               <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                 <div className="flex items-center gap-1.5">
@@ -328,6 +361,12 @@ export function GalleryView({ photos }: { photos: GalleryPhotoRecord[] }) {
         selectedIndex={selectedPhotoIndex}
         onSelectIndex={setSelectedPhotoIndex}
         onClose={() => setSelectedPhotoIndex(null)}
+      />
+
+      <TimelineScrubber
+        items={scrubberItems}
+        getElement={getSectionElement}
+        ariaLabel={t(uiDictionary.gallery.title)}
       />
     </div>
   )

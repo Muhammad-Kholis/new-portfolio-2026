@@ -1,6 +1,6 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useCallback, useMemo, useRef, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
@@ -31,6 +31,10 @@ import {
   LightboxModal,
   type GalleryItem,
 } from "@/components/projects/lightbox-gallery"
+import {
+  TimelineScrubber,
+  type TimelineScrubberItem,
+} from "@/components/timeline-scrubber"
 import { Badge } from "@/components/ui/badge"
 import { cn } from "@/lib/utils"
 
@@ -42,6 +46,12 @@ export function ActivityView() {
   const [filter, setFilter] = useState<FilterOption>("all")
   const [selectedPhotoIndex, setSelectedPhotoIndex] = useState<number | null>(
     null
+  )
+  const itemRefs = useRef<Map<string, HTMLElement>>(new Map())
+
+  const getItemElement = useCallback(
+    (id: string) => itemRefs.current.get(id) ?? null,
+    []
   )
 
   const filterOptions: { value: FilterOption; label: string }[] = [
@@ -63,6 +73,16 @@ export function ActivityView() {
   const allPhotos: GalleryItem[] = useMemo(() => {
     return filteredActivities.flatMap((item) => item.photos ?? [])
   }, [filteredActivities])
+
+  const scrubberItems: TimelineScrubberItem[] = useMemo(
+    () =>
+      filteredActivities.map((item) => ({
+        id: item.id,
+        label: item.period,
+        sublabel: item.organization,
+      })),
+    [filteredActivities]
+  )
 
   const openPhoto = (src: string) => {
     const idx = allPhotos.findIndex((photo) => photo.src === src)
@@ -122,7 +142,14 @@ export function ActivityView() {
       <section className="space-y-4">
         <ol className="relative space-y-4">
           {filteredActivities.map((item, index) => (
-            <li key={item.id} className="relative pl-7">
+            <li
+              key={item.id}
+              ref={(el) => {
+                if (el) itemRefs.current.set(item.id, el)
+                else itemRefs.current.delete(item.id)
+              }}
+              className="relative pl-7"
+            >
               {index < filteredActivities.length - 1 && (
                 <span
                   aria-hidden="true"
@@ -284,6 +311,12 @@ export function ActivityView() {
         selectedIndex={selectedPhotoIndex}
         onSelectIndex={setSelectedPhotoIndex}
         onClose={() => setSelectedPhotoIndex(null)}
+      />
+
+      <TimelineScrubber
+        items={scrubberItems}
+        getElement={getItemElement}
+        ariaLabel={t(uiDictionary.activity.timelineTitle)}
       />
     </div>
   )
