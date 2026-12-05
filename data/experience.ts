@@ -63,21 +63,6 @@ export const experienceList: ExperienceItem[] = [
     },
   },
   {
-    id: "freelance",
-    period: "2022 — Present",
-    title: {
-      en: "Freelance Full Stack & Mobile Developer",
-      id: "Freelance Full Stack & Mobile Developer",
-    },
-    organization: "Self-employed (Remote)",
-    type: "freelance",
-    icon: "",
-    description: {
-      en: "Delivered end-to-end client web and mobile applications from UI/UX design to backend integration using Next.js, React, Flutter, Firebase, and Supabase.",
-      id: "Menyelesaikan berbagai proyek klien aplikasi web dan mobile secara end-to-end mulai dari desain UI/UX hingga integrasi backend dengan Next.js, React, Flutter, Firebase, dan Supabase.",
-    },
-  },
-  {
     id: "komit-pnl",
     period: "2024 — 2025",
     title: {
