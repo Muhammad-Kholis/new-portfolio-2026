@@ -153,6 +153,7 @@ export function HeroSection() {
                 src={profileData.avatars[0]}
                 alt={profileData.name}
                 fill
+                sizes="64px"
                 priority
                 className="object-cover"
               />

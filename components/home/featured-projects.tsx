@@ -47,6 +47,7 @@ export function FeaturedProjects() {
               src={heroProject.coverImage}
               alt={t(heroProject.title)}
               fill
+              sizes="(max-width: 768px) 100vw, 60vw"
               className={
                 heroProject.discipline === "design" ||
                 heroProject.discipline === "photography"
@@ -109,6 +110,11 @@ export function FeaturedProjects() {
                 src={project.coverImage}
                 alt={t(project.title)}
                 fill
+                sizes={
+                  idx === 0 && restProjects.length === 2
+                    ? "(max-width: 768px) 100vw, 66vw"
+                    : "(max-width: 768px) 100vw, 33vw"
+                }
                 className={
                   project.discipline === "design" ||
                   project.discipline === "photography"

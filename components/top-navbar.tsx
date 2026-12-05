@@ -63,6 +63,7 @@ export function TopNavbar() {
                 src={profileData.avatars[0]}
                 alt={profileData.name}
                 fill
+                sizes="32px"
                 className="object-cover"
               />
             </div>

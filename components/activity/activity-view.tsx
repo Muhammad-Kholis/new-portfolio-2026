@@ -237,6 +237,7 @@ export function ActivityView() {
                               src={photo.src}
                               alt={t(photo.caption)}
                               fill
+                              sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                               className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                             />
                             <span className="absolute right-2 bottom-2 inline-flex size-7 items-center justify-center rounded-md bg-background/85 text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">

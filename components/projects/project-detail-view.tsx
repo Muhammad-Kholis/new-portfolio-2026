@@ -163,6 +163,7 @@ export function ProjectDetailView({
             src={project.coverImage}
             alt={t(project.title)}
             fill
+            sizes="(max-width: 1152px) 100vw, 1152px"
             priority
             className="object-cover transition-transform duration-300 group-hover:scale-[1.01]"
           />

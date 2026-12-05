@@ -51,6 +51,7 @@ function ProjectTimelineCard({ project }: { project: Project }) {
           src={project.coverImage}
           alt={t(project.title)}
           fill
+          sizes="(max-width: 640px) 100vw, 256px"
           className={
             project.discipline === "design" ||
             project.discipline === "photography"
