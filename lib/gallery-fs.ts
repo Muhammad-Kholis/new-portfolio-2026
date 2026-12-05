@@ -199,7 +199,14 @@ function collectImageFiles(dir: string): string[] {
   if (!fs.existsSync(dir)) return []
 
   const results: string[] = []
-  const entries = fs.readdirSync(dir, { withFileTypes: true })
+  const entries = fs
+    .readdirSync(dir, { withFileTypes: true })
+    .sort((a, b) =>
+      a.name.localeCompare(b.name, undefined, {
+        numeric: true,
+        sensitivity: "base",
+      })
+    )
 
   for (const entry of entries) {
     if (entry.name.startsWith(".")) continue
