@@ -108,13 +108,13 @@ export function TopNavbar() {
               type="button"
               onClick={() => setCmdOpen(true)}
               aria-label="Open command palette"
-              className="hidden h-8 items-center gap-2 rounded-lg border border-border bg-card px-2.5 text-xs text-muted-foreground transition-colors hover:border-foreground/30 hover:text-foreground sm:inline-flex"
+              className="inline-flex h-8 items-center gap-2 rounded-lg border border-border bg-card px-2 text-xs text-muted-foreground transition-colors hover:border-foreground/30 hover:text-foreground sm:px-2.5"
             >
               <IconSearch className="size-3.5" stroke={1.75} />
               <span className="hidden lg:inline">
                 {locale === "id" ? "Cari..." : "Search..."}
               </span>
-              <kbd className="rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground">
+              <kbd className="hidden rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">
                 ⌘K
               </kbd>
             </button>

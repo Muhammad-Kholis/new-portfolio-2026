@@ -1,6 +1,6 @@
 "use client"
 
-import { useCallback, useMemo, useRef, useState } from "react"
+import { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import {
@@ -173,6 +173,20 @@ export function GalleryView({ photos }: { photos: GalleryPhotoRecord[] }) {
       dateGroups: finalGroups,
     }
   }, [photos, filter])
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const targetPeriod = params.get("period")
+    if (!targetPeriod) return
+    const timer = window.setTimeout(() => {
+      const el = sectionRefs.current.get(targetPeriod)
+      if (el) {
+        const top = el.getBoundingClientRect().top + window.scrollY - 84
+        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" })
+      }
+    }, 80)
+    return () => window.clearTimeout(timer)
+  }, [dateGroups.length])
 
   const scrubberItems: TimelineScrubberItem[] = useMemo(
     () =>
