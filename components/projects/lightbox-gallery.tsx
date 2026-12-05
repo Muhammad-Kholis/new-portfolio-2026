@@ -49,6 +49,49 @@ export function LightboxModal({
   )
 
   const selected = selectedIndex !== null ? items[selectedIndex] : null
+  const isOpen = selectedIndex !== null
+
+  const onCloseRef = React.useRef(onClose)
+  React.useEffect(() => {
+    onCloseRef.current = onClose
+  }, [onClose])
+
+  const pushedHistoryRef = React.useRef(false)
+  const closedViaPopstateRef = React.useRef(false)
+
+  React.useEffect(() => {
+    if (!isOpen) return
+
+    closedViaPopstateRef.current = false
+    pushedHistoryRef.current = true
+    window.history.pushState(
+      { ...(window.history.state ?? {}), __lightboxOpen: true },
+      ""
+    )
+
+    const handlePopState = () => {
+      if (!pushedHistoryRef.current) return
+      pushedHistoryRef.current = false
+      closedViaPopstateRef.current = true
+      onCloseRef.current()
+    }
+
+    window.addEventListener("popstate", handlePopState)
+
+    return () => {
+      window.removeEventListener("popstate", handlePopState)
+      if (
+        pushedHistoryRef.current &&
+        !closedViaPopstateRef.current &&
+        window.history.state?.__lightboxOpen
+      ) {
+        pushedHistoryRef.current = false
+        window.history.back()
+      } else {
+        pushedHistoryRef.current = false
+      }
+    }
+  }, [isOpen])
 
   const zoomIn = React.useCallback(
     () => setZoom((z) => Math.min(3, Number((z + 0.25).toFixed(2)))),
