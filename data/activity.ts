@@ -159,6 +159,16 @@ export const activityList: ActivityItem[] = [
       en: "Produced visual identity, event banners, participant & committee badges, and digital publication assets for the PEI UKM POLICY campus event.",
       id: "Merancang identitas visual, spanduk acara, tanda pengenal panitia & peserta, serta materi publikasi digital untuk kegiatan PEI UKM POLICY.",
     },
+    videos: [
+      {
+        src: "https://www.youtube.com/embed/gszbLwFKK-k",
+        type: "embed",
+        title: {
+          en: "PEI 2025 Documentation | UKM POLICY",
+          id: "Dokumentasi PEI 2025 | UKM POLICY",
+        },
+      },
+    ],
     photos: [
       {
         src: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.png",

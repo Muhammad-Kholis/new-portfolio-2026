@@ -996,6 +996,123 @@ export const projectsData: Project[] = [
     ],
   },
   {
+    slug: "dokumentasi-festival-technology-policy-2023",
+    title: {
+      en: "Festival Technology POLICY 2023 Documentation | UKM POLICY",
+      id: "Dokumentasi Festival Technology POLICY 2023 | UKM POLICY",
+    },
+    subtitle: {
+      en: "Official event documentation and aftermovie for Festival Technology POLICY 2023 at Politeknik Negeri Lhokseumawe.",
+      id: "Dokumentasi resmi dan aftermovie acara Festival Technology POLICY 2023 di Politeknik Negeri Lhokseumawe.",
+    },
+    discipline: "editing",
+    year: 2023,
+    client: "UKM POLICY – Politeknik Negeri Lhokseumawe",
+    role: {
+      en: "Video Editor & Videographer",
+      id: "Video Editor & Videografer",
+    },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/dokumentasi-festival-technology-policy-2023.jpg",
+    tags: ["Video Editing", "Event Documentation", "Aftermovie", "Festival Technology POLICY", "UKM POLICY"],
+    duration: "02:13",
+    aspectRatio: "16:9",
+    videoUrl: "https://www.youtube.com/embed/B8YJIIBgWHk",
+    software: ["Premiere Pro"],
+    gear: ["Canon EOS 250D"],
+    overview: {
+      en: "Official video documentation capturing the key moments, tech competitions, seminars, and collaborative spirit of Festival Technology POLICY 2023 hosted by UKM POLICY at Politeknik Negeri Lhokseumawe.",
+      id: "Video dokumentasi resmi yang merangkum momen utama, rangkaian kompetisi teknologi, seminar, serta semangat kolaborasi dalam acara Festival Technology POLICY 2023 yang diselenggarakan oleh UKM POLICY di Politeknik Negeri Lhokseumawe.",
+    },
+    challenge: {
+      en: "Organizing multi-session footage across varied indoor and stage lighting into a cohesive 2-minute highlight reel.",
+      id: "Menyatukan rekaman dari berbagai sesi acara dengan kondisi pencahayaan panggung dan ruangan yang beragam menjadi video highlight berdurasi 2 menit yang padu.",
+    },
+    solution: {
+      en: "Applied rhythmic pacing, smooth transitions, color matching, and balanced audio mixing to showcase the event's highlights.",
+      id: "Menerapkan ritme editing yang dinamis, transisi yang halus, penyelarasan warna (color matching), serta mixing audio yang seimbang untuk menonjolkan momen terbaik acara.",
+    },
+  },
+  {
+    slug: "mubes-2023-coming-soon-ukm-policy",
+    title: {
+      en: "Mubes 2023 Coming Soon Video | UKM POLICY",
+      id: "Mubes 2023 Coming Soon Video | UKM POLICY",
+    },
+    subtitle: {
+      en: "Promotional teaser video for Musyawarah Besar (Mubes) 2023 of UKM POLICY at Politeknik Negeri Lhokseumawe.",
+      id: "Video teaser promosi untuk Musyawarah Besar (Mubes) 2023 UKM POLICY di Politeknik Negeri Lhokseumawe.",
+    },
+    discipline: "editing",
+    year: 2023,
+    client: "UKM POLICY – Politeknik Negeri Lhokseumawe",
+    role: {
+      en: "Video Editor",
+      id: "Video Editor",
+    },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/mubes-2023-coming-soon-ukm-policy.jpg",
+    tags: ["Video Editing", "Teaser", "Coming Soon", "Mubes 2023", "UKM POLICY"],
+    duration: "00:33",
+    aspectRatio: "16:9",
+    videoUrl: "https://www.youtube.com/embed/Yal2ZDBpEys",
+    software: ["Premiere Pro"],
+    gear: ["Canon EOS 250D"],
+    overview: {
+      en: "A 33-second promotional teaser video produced to build anticipation for the 2023 Musyawarah Besar (Mubes) of UKM POLICY at Politeknik Negeri Lhokseumawe.",
+      id: "Video teaser promosi berdurasi 33 detik yang diproduksi untuk membangun antusiasme menjelang Musyawarah Besar (Mubes) 2023 UKM POLICY di Politeknik Negeri Lhokseumawe.",
+    },
+    challenge: {
+      en: "Delivering a concise, high-impact announcement within 33 seconds that communicates the event's identity and urgency.",
+      id: "Menyampaikan pengumuman acara secara singkat dan berdampak dalam durasi 33 detik dengan tetap mempertahankan identitas visual organisasi.",
+    },
+    solution: {
+      en: "Combined fast-paced cuts, bold title sequencing, and dynamic audio cues to create an engaging coming-soon teaser.",
+      id: "Menggabungkan potongan adegan bertempo cepat, tipografi judul yang tegas, serta penataan audio dinamis untuk menghasilkan teaser yang menarik.",
+    },
+  },
+  {
+    slug: "dokumentasi-pei-2025-ukm-policy",
+    title: {
+      en: "PEI 2025 Documentation | UKM POLICY",
+      id: "Dokumentasi PEI 2025 | UKM POLICY",
+    },
+    subtitle: {
+      en: "Official video documentation and aftermovie for PEI 2025 by UKM POLICY at Politeknik Negeri Lhokseumawe.",
+      id: "Dokumentasi resmi dan aftermovie kegiatan PEI 2025 oleh UKM POLICY di Politeknik Negeri Lhokseumawe.",
+    },
+    discipline: "editing",
+    year: 2025,
+    client: "UKM POLICY – Politeknik Negeri Lhokseumawe",
+    role: {
+      en: "Video Editor & Videographer",
+      id: "Video Editor & Videografer",
+    },
+    status: "Completed",
+    featured: false,
+    coverImage: "/Portfolio/dokumentasi-pei-2025-ukm-policy.jpg",
+    tags: ["Video Editing", "Event Documentation", "Aftermovie", "PEI 2025", "UKM POLICY"],
+    duration: "00:59",
+    aspectRatio: "16:9",
+    videoUrl: "https://www.youtube.com/embed/gszbLwFKK-k",
+    software: ["Premiere Pro"],
+    gear: ["Canon EOS 250D"],
+    overview: {
+      en: "Official video documentation capturing the key moments, activities, and collaborative atmosphere of PEI 2025 organized by UKM POLICY at Politeknik Negeri Lhokseumawe.",
+      id: "Video dokumentasi resmi yang merangkum momen utama, rangkaian kegiatan, serta suasana kebersamaan dalam acara PEI 2025 yang diselenggarakan oleh UKM POLICY di Politeknik Negeri Lhokseumawe.",
+    },
+    challenge: {
+      en: "Condensing multi-moment event footage into a tight, engaging 59-second recap while maintaining smooth pacing and consistent visual tone.",
+      id: "Merangkum rekaman berbagai momen acara ke dalam video rekap berdurasi 59 detik yang padat dan menarik dengan ritme serta tone visual yang konsisten.",
+    },
+    solution: {
+      en: "Structured the edit around rhythmic beat-synced cuts, clean transitions, color balancing, and cohesive audio mixing to highlight the event's energy.",
+      id: "Menyusun alur editing dengan pemotongan yang mengikuti ritme musik, transisi yang rapi, penyeimbangan warna, serta mixing audio yang padu untuk menonjolkan energi acara.",
+    },
+  },
+  {
     slug: "dokumentasi-festival-technology-policy-ii-2024",
     title: {
       en: "Festival Technology POLICY II – 2024 Documentation",
