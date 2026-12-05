@@ -315,10 +315,10 @@ export function getAllGalleryPhotoRecords(): GalleryPhotoRecord[] {
 
   for (const activity of activityList) {
     if (!activity.photos || activity.photos.length === 0) continue
-    if (activity.category === "education") continue
 
     const sortTime = getSortTimeFromPeriod(activity.period)
-    const category: GalleryCategory = activity.category
+    const category: GalleryCategory =
+      activity.category === "education" ? "gallery" : activity.category
     const albumHref = getActivityHref(activity)
 
     for (const photo of activity.photos) {

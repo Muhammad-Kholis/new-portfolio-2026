@@ -73,6 +73,42 @@ const kmipnPhotoFiles = Array.from(
   (_, i) => `KMIPN (${i + 1}).webp`
 )
 
+const smkPhotoFiles = [
+  "1 (1).jpg",
+  "1 (2).jpg",
+  "1 (3).jpg",
+  "1 (4).jpg",
+  "1 (5).jpg",
+  "1 (6).jpg",
+  "2 (1).jpg",
+  "2 (2).jpg",
+  "2 (3).jpg",
+  "2 (4).jpg",
+  "2 (5).jpg",
+  "2 (6).jpg",
+  "3.jpeg",
+  "4 (1).jpeg",
+  "4 (2).jpeg",
+  "4 (3).jpeg",
+  "4 (4).jpeg",
+  "4 (5).jpeg",
+  "5 (1).webp",
+  "5 (2).webp",
+  "6 (1).webp",
+  "6 (2).webp",
+  "6 (3).webp",
+  "6 (4).webp",
+  "6 (5).webp",
+  "7 (1).jpeg",
+  "7 (2).jpeg",
+  "8 (1).jpeg",
+  "8 (2).jpeg",
+  "9 (1).jpeg",
+  "9 (2).jpeg",
+  "10 (1).webp",
+  "10 (2).webp",
+]
+
 export const activityList: ActivityItem[] = [
   {
     id: "tapugha",
@@ -385,6 +421,12 @@ export const activityList: ActivityItem[] = [
       en: "Vocational foundation in software engineering, programming fundamentals, and web development.",
       id: "Fondasi kejuruan di bidang rekayasa perangkat lunak, dasar pemrograman, dan pengembangan web.",
     },
+    photos: mapActivityPhotos(
+      "SMK Negeri 2 Kota Langsa - RPL",
+      smkPhotoFiles,
+      "SMK Negeri 2 Kota Langsa — Software Engineering",
+      "SMK Negeri 2 Kota Langsa — Rekayasa Perangkat Lunak"
+    ),
   },
 ]
 
