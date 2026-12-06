@@ -295,6 +295,7 @@ export const activityList: ActivityItem[] = [
     },
     organization: "Politeknik Negeri Jakarta",
     category: "competition",
+    icon: "/Icon/Logo KMIPN-VI.webp",
     description: {
       en: "Represented Politeknik Negeri Lhokseumawe as a national finalist in the Hackathon category at Kompetisi Mahasiswa Informatika Politeknik Nasional (KMIPN) VI.",
       id: "Mewakili Politeknik Negeri Lhokseumawe sebagai finalis nasional kategori Hackathon pada Kompetisi Mahasiswa Informatika Politeknik Nasional (KMIPN) VI.",
