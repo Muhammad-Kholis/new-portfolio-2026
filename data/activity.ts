@@ -58,6 +58,11 @@ function mapActivityPhotos(
   }))
 }
 
+const tapughaPhotoFiles = Array.from(
+  { length: 6 },
+  (_, i) => `TapugaTech (${i + 1}).webp`
+)
+
 const diskominsaPhotoFiles = Array.from(
   { length: 17 },
   (_, i) => `Dokumentasi (${i + 1}).webp`
@@ -124,6 +129,12 @@ export const activityList: ActivityItem[] = [
       en: "Developed web applications using Golang for backend services and Next.js for frontend, alongside cross-platform mobile apps with Flutter and Docker containerization.",
       id: "Mengembangkan aplikasi web menggunakan Golang untuk layanan backend dan Next.js untuk frontend, serta aplikasi mobile lintas platform dengan Flutter dan kontainerisasi Docker.",
     },
+    photos: mapActivityPhotos(
+      "Tapugha Tech - Fullstack Developer",
+      tapughaPhotoFiles,
+      "Fullstack Developer Documentation — Tapugha Tech",
+      "Dokumentasi Fullstack Developer — Tapugha Tech"
+    ),
   },
   {
     id: "diskominfo-aceh",
