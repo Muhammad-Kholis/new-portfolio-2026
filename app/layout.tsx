@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     google: "Pj9ysNZ4Tsc8bpOYjQZIvz_6Tic2_cB2v9Cjkp5BKpc",
   },
   openGraph: {
-    title: `${profileData.name} — Multi-Disciplinary Portfolio`,
+    title: `${profileData.name} - Portfolio`,
     description:
       "Software engineering, Flutter & Next.js development, UI/UX design, commercial video editing, and visual storytelling.",
     url: profileData.website,
