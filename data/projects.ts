@@ -102,7 +102,7 @@ export const projectsData: Project[] = [
     role: { en: "Full-Stack & Mobile Developer", id: "Full-Stack & Mobile Developer" },
     status: "In Production",
     featured: true,
-    coverImage: "/Portfolio/ZelloPOS.png",
+    coverImage: "/Portfolio/ZelloPOS.webp",
     tags: ["Flutter", "Next.js", "Supabase", "POS", "Mobile"],
     techStack: ["Flutter", "Dart", "Next.js", "Supabase", "PostgreSQL"],
     liveUrl: "https://kholis.vercel.app",
@@ -145,7 +145,7 @@ export const projectsData: Project[] = [
     role: { en: "Full-Stack Web Developer", id: "Full-Stack Web Developer" },
     status: "Completed",
     featured: true,
-    coverImage: "/Portfolio/erpptsemadam.png",
+    coverImage: "/Portfolio/erpptsemadam.webp",
     tags: ["Next.js", "Supabase", "ERP", "RBAC"],
     techStack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
     repoUrl: "https://github.com/TissuGalon",
@@ -182,7 +182,7 @@ export const projectsData: Project[] = [
     role: { en: "UI/UX & Frontend Developer", id: "UI/UX & Frontend Developer" },
     status: "Completed",
     featured: false,
-    coverImage: "/Portfolio/ParzelloWebNew.png",
+    coverImage: "/Portfolio/ParzelloWebNew.webp",
     tags: ["Next.js", "Tailwind CSS", "UI/UX", "Web"],
     techStack: ["Next.js", "React", "Tailwind CSS", "Figma"],
     repoUrl: "https://github.com/TissuGalon",
@@ -480,7 +480,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: false,
     coverImage:
-      "/Portfolio/DesignPortfolio/Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.png",
+      "/Portfolio/DesignPortfolio/Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.webp",
     tags: ["Poster", "Spanduk", "Event Branding", "Photoshop"],
     deliverables: ["Poster Peserta Sempro TI 2022", "Spanduk Sempro TI 2022"],
     palette: ["#18181B", "#F4F4F5", "#0EA5E9", "#EAB308"],
@@ -498,14 +498,14 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.png",
+        src: "/Portfolio/DesignPortfolio/Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.webp",
         caption: {
           en: "Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
           id: "Poster Peserta Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.png",
+        src: "/Portfolio/DesignPortfolio/Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026.webp",
         caption: {
           en: "Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
           id: "Spanduk Sempro TI 2022 - Politeknik Negeri Lhokseumawe - 2026",
@@ -529,7 +529,7 @@ export const projectsData: Project[] = [
     role: { en: "Visual & Social Media Designer", id: "Desainer Visual & Media Sosial" },
     status: "Completed",
     featured: true,
-    coverImage: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 1.png",
+    coverImage: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 1.webp",
     tags: ["Instagram Feed", "Carousel", "Branding", "Figma"],
     deliverables: ["Page 1–7 Carousel Slides", "End Page CTA", "Social Feed Layout"],
     palette: ["#09090B", "#FAFAFA", "#6366F1", "#14B8A6"],
@@ -547,35 +547,35 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 1.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 1.webp",
         caption: { en: "Instagram Feed Parzello — Page 1", id: "Instagram Feed Parzello — Page 1" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 2.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 2.webp",
         caption: { en: "Instagram Feed Parzello — Page 2", id: "Instagram Feed Parzello — Page 2" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 3.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 3.webp",
         caption: { en: "Instagram Feed Parzello — Page 3", id: "Instagram Feed Parzello — Page 3" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 4.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 4.webp",
         caption: { en: "Instagram Feed Parzello — Page 4", id: "Instagram Feed Parzello — Page 4" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 5.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 5.webp",
         caption: { en: "Instagram Feed Parzello — Page 5", id: "Instagram Feed Parzello — Page 5" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 6.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 6.webp",
         caption: { en: "Instagram Feed Parzello — Page 6", id: "Instagram Feed Parzello — Page 6" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 7.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/Page 7.webp",
         caption: { en: "Instagram Feed Parzello — Page 7", id: "Instagram Feed Parzello — Page 7" },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/End Page.png",
+        src: "/Portfolio/DesignPortfolio/Instagram Feed Parzello/End Page.webp",
         caption: { en: "Instagram Feed Parzello — End Page", id: "Instagram Feed Parzello — End Page" },
       },
     ],
@@ -596,7 +596,7 @@ export const projectsData: Project[] = [
     role: { en: "Visual & Event Designer", id: "Desainer Visual & Acara" },
     status: "Completed",
     featured: false,
-    coverImage: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.png",
+    coverImage: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.webp",
     tags: ["Spanduk", "Badge", "Wallpaper", "UKM POLICY"],
     deliverables: [
       "Spanduk PEI 2025",
@@ -619,28 +619,28 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.png",
+        src: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.webp",
         caption: {
           en: "Spanduk - PEI - UKM POLICY 2025",
           id: "Spanduk - PEI - UKM POLICY 2025",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Wallpaper - PEI - UKM POLICY 2025.png",
+        src: "/Portfolio/DesignPortfolio/Wallpaper - PEI - UKM POLICY 2025.webp",
         caption: {
           en: "Wallpaper - PEI - UKM POLICY 2025",
           id: "Wallpaper - PEI - UKM POLICY 2025",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Badge Panitia - PEI - UKM POLICY 2025.png",
+        src: "/Portfolio/DesignPortfolio/Badge Panitia - PEI - UKM POLICY 2025.webp",
         caption: {
           en: "Badge Panitia - PEI - UKM POLICY 2025",
           id: "Badge Panitia - PEI - UKM POLICY 2025",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Badge Peserta - PEI - UKM POLICY 2025.png.png",
+        src: "/Portfolio/DesignPortfolio/Badge Peserta - PEI - UKM POLICY 2025.webp",
         caption: {
           en: "Badge Peserta - PEI - UKM POLICY 2025",
           id: "Badge Peserta - PEI - UKM POLICY 2025",
@@ -665,7 +665,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: false,
     coverImage:
-      "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.png",
+      "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.webp",
     tags: ["Backdrop", "Spanduk", "Event Branding", "UKM POLICY"],
     deliverables: [
       "Backdrop Festival Technology Policy II (2024)",
@@ -686,14 +686,14 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.png",
+        src: "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.webp",
         caption: {
           en: "Backdrop Festival Technology Policy II - UKM POLICY 2024",
           id: "Backdrop Festival Technology Policy II - UKM POLICY 2024",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Spanduk Festival Technology Policy II - UKM POLICY 2024.png",
+        src: "/Portfolio/DesignPortfolio/Spanduk Festival Technology Policy II - UKM POLICY 2024.webp",
         caption: {
           en: "Spanduk Festival Technology Policy II - UKM POLICY 2024",
           id: "Spanduk Festival Technology Policy II - UKM POLICY 2024",
@@ -718,7 +718,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: false,
     coverImage:
-      "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.png.png",
+      "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.webp",
     tags: ["Badge", "Event Branding", "UKM POLICY"],
     deliverables: ["Badge Panitia Open Recruitment UKM POLICY 2024"],
     palette: ["#09090B", "#14B8A6", "#F4F4F5", "#6366F1"],
@@ -736,7 +736,7 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.png.png",
+        src: "/Portfolio/DesignPortfolio/Badge Panitia - OR - UKM POLICY 2024.webp",
         caption: {
           en: "Badge Panitia - OR - UKM POLICY 2024",
           id: "Badge Panitia - OR - UKM POLICY 2024",
@@ -761,7 +761,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: false,
     coverImage:
-      "/Portfolio/DesignPortfolio/Poster Festival Technology Policy - UKM POLICY 2023.png",
+      "/Portfolio/DesignPortfolio/Poster Festival Technology Policy - UKM POLICY 2023.webp",
     tags: ["Poster", "Event", "UKM POLICY"],
     deliverables: ["Poster Festival Technology Policy (2023)"],
     palette: ["#18181B", "#10B981", "#F4F4F5"],
@@ -779,7 +779,7 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Poster Festival Technology Policy - UKM POLICY 2023.png",
+        src: "/Portfolio/DesignPortfolio/Poster Festival Technology Policy - UKM POLICY 2023.webp",
         caption: {
           en: "Poster Festival Technology Policy - UKM POLICY 2023",
           id: "Poster Festival Technology Policy - UKM POLICY 2023",
@@ -804,7 +804,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: false,
     coverImage:
-      "/Portfolio/DesignPortfolio/Poster Cyber Day - UKM POLICY 2023.png",
+      "/Portfolio/DesignPortfolio/Poster Cyber Day - UKM POLICY 2023.webp",
     tags: ["Poster", "Spanduk", "Cyber Day", "UKM POLICY"],
     deliverables: ["Poster Cyber Day 2023", "Spanduk Cyber Day 2023"],
     palette: ["#09090B", "#0EA5E9", "#22C55E", "#F4F4F5"],
@@ -822,14 +822,14 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/DesignPortfolio/Poster Cyber Day - UKM POLICY 2023.png",
+        src: "/Portfolio/DesignPortfolio/Poster Cyber Day - UKM POLICY 2023.webp",
         caption: {
           en: "Poster Cyber Day - UKM POLICY 2023",
           id: "Poster Cyber Day - UKM POLICY 2023",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Spanduk Cyber Day - UKM POLICY 2023.png",
+        src: "/Portfolio/DesignPortfolio/Spanduk Cyber Day - UKM POLICY 2023.webp",
         caption: {
           en: "Spanduk Cyber Day - UKM POLICY 2023",
           id: "Spanduk Cyber Day - UKM POLICY 2023",
@@ -854,7 +854,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: true,
     coverImage:
-      "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 1.png",
+      "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 1.webp",
     tags: ["Graduation", "Portrait", "Canon EOS 250D", "Lightroom Web"],
     location: "Lhokseumawe, Aceh",
     exif: {
@@ -879,39 +879,39 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 1.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 1.webp",
         caption: { en: "Slide 1", id: "Slide 1" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 2.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 2.webp",
         caption: { en: "Slide 2", id: "Slide 2" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 3.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 3.webp",
         caption: { en: "Slide 3", id: "Slide 3" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 4.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 4.webp",
         caption: { en: "Slide 4", id: "Slide 4" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 5.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 5.webp",
         caption: { en: "Slide 5", id: "Slide 5" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 6.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 6.webp",
         caption: { en: "Slide 6", id: "Slide 6" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 7.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 7.webp",
         caption: { en: "Slide 7", id: "Slide 7" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 8.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 8.webp",
         caption: { en: "Slide 8", id: "Slide 8" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 9.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaDindaFitriaIndriana/Slide 9.webp",
         caption: { en: "Slide 9", id: "Slide 9" },
       },
     ],
@@ -933,7 +933,7 @@ export const projectsData: Project[] = [
     status: "Completed",
     featured: false,
     coverImage:
-      "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis.png",
+      "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis.webp",
     tags: ["Graduation", "Portrait", "Canon EOS 250D", "Lightroom Web"],
     location: "Politeknik Negeri Lhokseumawe",
     exif: {
@@ -958,39 +958,39 @@ export const projectsData: Project[] = [
     },
     gallery: [
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis.webp",
         caption: { en: "Carousel Kholis — 1", id: "Carousel Kholis — 1" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-2.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-2.webp",
         caption: { en: "Carousel Kholis — 2", id: "Carousel Kholis — 2" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-3.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-3.webp",
         caption: { en: "Carousel Kholis — 3", id: "Carousel Kholis — 3" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-4.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-4.webp",
         caption: { en: "Carousel Kholis — 4", id: "Carousel Kholis — 4" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-5.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-5.webp",
         caption: { en: "Carousel Kholis — 5", id: "Carousel Kholis — 5" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-7.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-7.webp",
         caption: { en: "Carousel Kholis — 6", id: "Carousel Kholis — 6" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-8.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-8.webp",
         caption: { en: "Carousel Kholis — 7", id: "Carousel Kholis — 7" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-9.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-9.webp",
         caption: { en: "Carousel Kholis — 8", id: "Carousel Kholis — 8" },
       },
       {
-        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-10.png",
+        src: "/Portfolio/FotografiPortfolio/FotografiWisudaMuhammadKholis/Carousel Kholis-10.webp",
         caption: { en: "Carousel Kholis — 9", id: "Carousel Kholis — 9" },
       },
     ],

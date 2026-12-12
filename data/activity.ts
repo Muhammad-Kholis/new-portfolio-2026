@@ -201,7 +201,7 @@ export const activityList: ActivityItem[] = [
     },
     organization: "UKM POLICY — Politeknik Negeri Lhokseumawe",
     category: "organization",
-    icon: "/Icon/UKMPolicy.png",
+    icon: "/Icon/UKMPolicy.webp",
     description: {
       en: "Produced visual identity, event banners, participant & committee badges, and digital publication assets for the PEI UKM POLICY campus event.",
       id: "Merancang identitas visual, spanduk acara, tanda pengenal panitia & peserta, serta materi publikasi digital untuk kegiatan PEI UKM POLICY.",
@@ -218,14 +218,14 @@ export const activityList: ActivityItem[] = [
     ],
     photos: [
       {
-        src: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.png",
+        src: "/Portfolio/DesignPortfolio/Spanduk - PEI - UKM POLICY 2025.webp",
         caption: {
           en: "Official Event Banner — PEI UKM POLICY 2025",
           id: "Spanduk Resmi Kegiatan — PEI UKM POLICY 2025",
         },
       },
       {
-        src: "/Portfolio/DesignPortfolio/Badge Panitia - PEI - UKM POLICY 2025.png",
+        src: "/Portfolio/DesignPortfolio/Badge Panitia - PEI - UKM POLICY 2025.webp",
         caption: {
           en: "Committee ID Badge — PEI UKM POLICY 2025",
           id: "Tanda Pengenal Panitia — PEI UKM POLICY 2025",
@@ -242,7 +242,7 @@ export const activityList: ActivityItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     category: "organization",
-    icon: "/Icon/PoliteknikNegeriLhokseumawe.png",
+    icon: "/Icon/PoliteknikNegeriLhokseumawe.webp",
     description: {
       en: "Designed and produced creative visual assets and high-quality digital publication materials to support organization events and branding.",
       id: "Merancang dan menyediakan aset visual kreatif serta materi publikasi digital berkualitas tinggi untuk mendukung kegiatan dan branding organisasi.",
@@ -266,7 +266,7 @@ export const activityList: ActivityItem[] = [
     },
     organization: "UKM POLICY — Politeknik Negeri Lhokseumawe",
     category: "organization",
-    icon: "/Icon/UKMPolicy.png",
+    icon: "/Icon/UKMPolicy.webp",
     description: {
       en: "Contributed to visual branding, stage backdrop design, event documentation, and aftermovie video production for Festival Technology Policy II 2024.",
       id: "Berkontribusi dalam branding visual, desain backdrop panggung, dokumentasi acara, serta produksi video aftermovie untuk Festival Technology Policy II 2024.",
@@ -283,7 +283,7 @@ export const activityList: ActivityItem[] = [
     ],
     photos: [
       {
-        src: "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.png",
+        src: "/Portfolio/DesignPortfolio/Backdrop Festival Technology Policy II - UKM POLICY 2024.webp",
         caption: {
           en: "Stage Backdrop Design — Festival Technology Policy II 2024",
           id: "Desain Backdrop Panggung — Festival Technology Policy II 2024",
@@ -355,7 +355,7 @@ export const activityList: ActivityItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     category: "organization",
-    icon: "/Icon/UKMPolicy.png",
+    icon: "/Icon/UKMPolicy.webp",
     description: {
       en: "Led application development initiatives, maintained the organization's official website, and supported campus tech events such as Cyber Day 2023.",
       id: "Memimpin pengembangan kebutuhan aplikasi, melakukan pemeliharaan situs web resmi organisasi, serta mendukung kegiatan teknologi kampus seperti Cyber Day 2023.",
@@ -399,7 +399,7 @@ export const activityList: ActivityItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     category: "education",
-    icon: "/Icon/PoliteknikNegeriLhokseumawe.png",
+    icon: "/Icon/PoliteknikNegeriLhokseumawe.webp",
     description: {
       en: "Focused on software engineering, web & mobile application development, and active in campus tech & creative communities.",
       id: "Berfokus pada rekayasa perangkat lunak, pengembangan aplikasi web & mobile, serta aktif di komunitas teknologi dan kreatif kampus.",

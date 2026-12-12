@@ -71,7 +71,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     type: "organization",
-    icon: "/Icon/PoliteknikNegeriLhokseumawe.png",
+    icon: "/Icon/PoliteknikNegeriLhokseumawe.webp",
     description: {
       en: "Designed and produced creative visual assets and high-quality digital publication materials to support organization events and branding.",
       id: "Merancang dan menyediakan aset visual kreatif serta materi publikasi digital berkualitas tinggi untuk mendukung kegiatan dan branding organisasi.",
@@ -86,7 +86,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     type: "organization",
-    icon: "/Icon/UKMPolicy.png",
+    icon: "/Icon/UKMPolicy.webp",
     description: {
       en: "Led application development initiatives and maintained the organization's official website throughout the term.",
       id: "Mengembangkan kebutuhan aplikasi dan melakukan pemeliharaan situs web organisasi selama periode kepengurusan.",
@@ -101,7 +101,7 @@ export const experienceList: ExperienceItem[] = [
     },
     organization: "Politeknik Negeri Lhokseumawe",
     type: "education",
-    icon: "/Icon/PoliteknikNegeriLhokseumawe.png",
+    icon: "/Icon/PoliteknikNegeriLhokseumawe.webp",
     description: {
       en: "Focused on software engineering, web & mobile application development, and active in campus tech & creative communities.",
       id: "Berfokus pada rekayasa perangkat lunak, pengembangan aplikasi web & mobile, serta aktif di komunitas teknologi dan kreatif kampus.",
