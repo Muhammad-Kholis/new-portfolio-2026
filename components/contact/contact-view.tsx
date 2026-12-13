@@ -61,22 +61,62 @@ export function ContactView() {
       return
     }
 
+    const disciplineMap = uiDictionary.disciplines as Record<
+      string,
+      { en: string; id: string }
+    >
+    const disciplineLabel = disciplineMap[parsed.data.discipline]
+      ? t(disciplineMap[parsed.data.discipline])
+      : parsed.data.discipline
+
+    const budgetText = parsed.data.budget?.trim() || "-"
+
+    const lines =
+      locale === "id"
+        ? [
+            "Halo Muhammad Kholis, saya ingin berdiskusi mengenai proyek:",
+            "",
+            `*Nama:* ${parsed.data.name.trim()}`,
+            `*Email:* ${parsed.data.email.trim()}`,
+            `*Bidang:* ${disciplineLabel}`,
+            `*Anggaran:* ${budgetText}`,
+            "",
+            "*Detail Proyek:*",
+            parsed.data.message.trim(),
+          ]
+        : [
+            "Hi Muhammad Kholis, I would like to discuss a project:",
+            "",
+            `*Name:* ${parsed.data.name.trim()}`,
+            `*Email:* ${parsed.data.email.trim()}`,
+            `*Discipline:* ${disciplineLabel}`,
+            `*Budget:* ${budgetText}`,
+            "",
+            "*Project Brief:*",
+            parsed.data.message.trim(),
+          ]
+
+    const waUrl = `https://wa.me/6285161787501?text=${encodeURIComponent(lines.join("\n"))}`
+
     setSubmitting(true)
-    setTimeout(() => {
-      setSubmitting(false)
-      setForm({
-        name: "",
-        email: "",
-        discipline: "it",
-        budget: "",
-        message: "",
-      })
-      toast.success(
-        locale === "id"
-          ? "Terima kasih! Pesan proyek Anda telah tercatat."
-          : "Thank you! Your project inquiry has been received."
-      )
-    }, 350)
+    const opened = window.open(waUrl, "_blank", "noopener,noreferrer")
+    if (!opened) {
+      window.location.href = waUrl
+    }
+
+    setSubmitting(false)
+    setForm({
+      name: "",
+      email: "",
+      discipline: "it",
+      budget: "",
+      message: "",
+    })
+    toast.success(
+      locale === "id"
+        ? "Mengarahkan ke WhatsApp..."
+        : "Redirecting to WhatsApp..."
+    )
   }
 
   return (
