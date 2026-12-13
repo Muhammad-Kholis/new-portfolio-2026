@@ -28,6 +28,7 @@ interface BaseProject {
   subtitle: LocalizedText
   discipline: Discipline
   year: number
+  period?: LocalizedText
   client: string
   role: LocalizedText
   status: ProjectStatus
@@ -44,8 +45,10 @@ export interface ITProject extends BaseProject {
   discipline: "it"
   techStack: string[]
   liveUrl?: string
+  playStoreUrl?: string
   repoUrl?: string
   architecture: LocalizedText
+  gallery?: { src: string; caption: LocalizedText }[]
 }
 
 export interface DesignProject extends BaseProject {
@@ -98,6 +101,7 @@ export const projectsData: Project[] = [
     },
     discipline: "it",
     year: 2026,
+    period: { en: "April 2026", id: "April 2026" },
     client: "Google Play Store & Web",
     role: { en: "Full-Stack & Mobile Developer", id: "Full-Stack & Mobile Developer" },
     status: "In Production",
@@ -105,8 +109,7 @@ export const projectsData: Project[] = [
     coverImage: "/Portfolio/ZelloPOS.webp",
     tags: ["Flutter", "Next.js", "Supabase", "POS", "Mobile"],
     techStack: ["Flutter", "Dart", "Next.js", "Supabase", "PostgreSQL"],
-    liveUrl: "https://kholis.vercel.app",
-    repoUrl: "https://github.com/TissuGalon",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.parzello.pos_mobile",
     overview: {
       en: "Cross-platform Point of Sale (POS) system built for MSMEs, featuring real-time inventory tracking, secure transaction processing, and unified multi-platform synchronization. Published on Google Play Store.",
       id: "Sistem Point of Sale (POS) lintas platform yang dirancang untuk UMKM, menampilkan pelacakan inventaris waktu nyata, pemrosesan transaksi yang aman, serta sinkronisasi multi-platform terpadu. Dipublikasikan di Google Play Store.",
@@ -128,6 +131,95 @@ export const projectsData: Project[] = [
       { label: { en: "Sync Mode", id: "Mode Sinkron" }, value: "Real-time" },
       { label: { en: "Target", id: "Target" }, value: "UMKM / F&B" },
     ],
+    gallery: [
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Google Play Store - ZelloPOS.webp",
+        caption: {
+          en: "ZelloPOS on Google Play Store",
+          id: "Halaman ZelloPOS di Google Play Store",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Login.webp",
+        caption: { en: "Login Screen", id: "Halaman Login" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Register.webp",
+        caption: { en: "Register Screen", id: "Halaman Registrasi" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pilih Toko.webp",
+        caption: { en: "Select Store", id: "Pilih Toko" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Daftar Toko.webp",
+        caption: { en: "Store Registration", id: "Daftar Toko" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Dashboard Owner.webp",
+        caption: { en: "Owner Dashboard", id: "Dasbor Owner" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Katalog Produk - Owner.webp",
+        caption: { en: "Product Catalog (Owner)", id: "Katalog Produk (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Tambah Produk - Owner.webp",
+        caption: { en: "Add Product (Owner)", id: "Tambah Produk (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Kelola Kategori - Owner.webp",
+        caption: { en: "Manage Categories (Owner)", id: "Kelola Kategori (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pembayaran - Owner.webp",
+        caption: { en: "Checkout & Payment (Owner)", id: "Pembayaran (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Struk - Owner.webp",
+        caption: { en: "Digital Receipt (Owner)", id: "Struk Digital (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Riwayat - Owner.webp",
+        caption: { en: "Transaction History (Owner)", id: "Riwayat Transaksi (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Laporan - Owner.webp",
+        caption: { en: "Analytics Report (Owner)", id: "Laporan Analitik (Owner)" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pengaturan - Owner.webp",
+        caption: { en: "Owner Settings", id: "Pengaturan Owner" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Dahboard - Pelanggan.webp",
+        caption: { en: "Customer Dashboard", id: "Dasbor Pelanggan" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Riwayat - Pelanggan.webp",
+        caption: { en: "Customer Order History", id: "Riwayat Pelanggan" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pengaturan - Pelanggan.webp",
+        caption: { en: "Customer Settings", id: "Pengaturan Pelanggan" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030203.webp",
+        caption: { en: "Mobile App Preview 1", id: "Pratinjau Aplikasi 1" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030210.webp",
+        caption: { en: "Mobile App Preview 2", id: "Pratinjau Aplikasi 2" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030214.webp",
+        caption: { en: "Mobile App Preview 3", id: "Pratinjau Aplikasi 3" },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030218.webp",
+        caption: { en: "Mobile App Preview 4", id: "Pratinjau Aplikasi 4" },
+      },
+    ],
   },
   {
     slug: "sistem-erp-pt-semadam",
@@ -140,7 +232,8 @@ export const projectsData: Project[] = [
       id: "Sistem web ERP terintegrasi untuk inventaris, transaksi, dan pelaporan bisnis.",
     },
     discipline: "it",
-    year: 2025,
+    year: 2026,
+    period: { en: "May 2026", id: "Mei 2026" },
     client: "PT Semadam",
     role: { en: "Full-Stack Web Developer", id: "Full-Stack Web Developer" },
     status: "Completed",
@@ -445,6 +538,7 @@ export const projectsData: Project[] = [
     tags: ["Next.js", "Tailwind CSS", "MDX", "Web"],
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "MDX"],
     liveUrl: "https://kholis.vercel.app",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.parzello.pos_mobile",
     repoUrl: "https://github.com/TissuGalon",
     overview: {
       en: "Personal portfolio website built with Next.js and Tailwind CSS to showcase early web, mobile, and UI/UX case studies.",
@@ -475,6 +569,7 @@ export const projectsData: Project[] = [
     },
     discipline: "design",
     year: 2026,
+    period: { en: "March 2026", id: "Maret 2026" },
     client: "Politeknik Negeri Lhokseumawe",
     role: { en: "Graphic Designer", id: "Desainer Grafis" },
     status: "Completed",
@@ -849,6 +944,7 @@ export const projectsData: Project[] = [
     },
     discipline: "photography",
     year: 2026,
+    period: { en: "November 3, 2026", id: "3 November 2026" },
     client: "Dinda Fitria Indriana",
     role: { en: "Photographer & Retoucher", id: "Fotografer & Retoucher" },
     status: "Completed",
@@ -928,6 +1024,7 @@ export const projectsData: Project[] = [
     },
     discipline: "photography",
     year: 2026,
+    period: { en: "November 3, 2026", id: "3 November 2026" },
     client: "Muhammad Kholis",
     role: { en: "Photographer & Visual Editor", id: "Fotografer & Editor Visual" },
     status: "Completed",
@@ -1163,6 +1260,7 @@ export const projectsData: Project[] = [
     },
     discipline: "editing",
     year: 2026,
+    period: { en: "November 21, 2026", id: "21 November 2026" },
     client: "Personal Project",
     role: {
       en: "Video Editor & Videographer",

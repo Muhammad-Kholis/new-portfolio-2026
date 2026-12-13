@@ -8,6 +8,7 @@ import {
   IconArrowRight,
   IconBrandFigma,
   IconBrandGithub,
+  IconBrandGooglePlay,
   IconCamera,
   IconExternalLink,
   IconZoomIn,
@@ -60,7 +61,7 @@ export function ProjectDetailView({
             {t(uiDictionary.disciplines[project.discipline])}
           </Badge>
           <span className="text-xs text-muted-foreground">
-            {project.year} • {project.client} • {t(project.role)}
+            {project.period ? t(project.period) : project.year} • {project.client} • {t(project.role)}
           </span>
         </div>
 
@@ -81,6 +82,17 @@ export function ProjectDetailView({
               >
                 <IconExternalLink className="mr-1.5 size-3.5" />
                 {t(uiDictionary.projects.liveDemo)}
+              </Button>
+            )}
+            {project.playStoreUrl && (
+              <Button
+                size="lg"
+                className="h-11 px-5 text-sm font-semibold"
+                render={<a href={project.playStoreUrl} target="_blank" rel="noreferrer" />}
+              >
+                <IconBrandGooglePlay className="mr-2 size-5" />
+                {t(uiDictionary.projects.playStore)}
+                <IconExternalLink className="ml-2 size-4 opacity-80" />
               </Button>
             )}
             {project.repoUrl && (
@@ -220,20 +232,44 @@ export function ProjectDetailView({
 
       {/* Discipline-Specific Sections */}
       {project.discipline === "it" && (
-        <section className="space-y-4 rounded-xl border border-border bg-card p-5">
-          <h2 className="text-sm font-semibold text-foreground">
-            {t(uiDictionary.projects.techStack)}
-          </h2>
-          <div className="flex flex-wrap gap-2">
-            {project.techStack.map((tech) => (
-              <Badge key={tech} variant="secondary">
-                {tech}
-              </Badge>
-            ))}
+        <section className="space-y-5">
+          <div className="space-y-4 rounded-xl border border-border bg-card p-5">
+            <h2 className="text-sm font-semibold text-foreground">
+              {t(uiDictionary.projects.techStack)}
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {project.techStack.map((tech) => (
+                <Badge key={tech} variant="secondary">
+                  {tech}
+                </Badge>
+              ))}
+            </div>
+            <p className="text-xs leading-relaxed text-muted-foreground">
+              {t(project.architecture)}
+            </p>
           </div>
-          <p className="text-xs leading-relaxed text-muted-foreground">
-            {t(project.architecture)}
-          </p>
+
+          {project.gallery && project.gallery.length > 0 && (
+            <div className="space-y-4">
+              <h2 className="text-sm font-semibold text-foreground">
+                {t(uiDictionary.projects.screenshots)}
+              </h2>
+              <LightboxGallery items={project.gallery} carousel />
+              {project.playStoreUrl && (
+                <div className="pt-1">
+                  <Button
+                    size="lg"
+                    className="h-12 w-full px-7 text-base font-semibold sm:w-auto"
+                    render={<a href={project.playStoreUrl} target="_blank" rel="noreferrer" />}
+                  >
+                    <IconBrandGooglePlay className="mr-2 size-5" />
+                    {t(uiDictionary.projects.playStore)}
+                    <IconExternalLink className="ml-2 size-4 opacity-80" />
+                  </Button>
+                </div>
+              )}
+            </div>
+          )}
         </section>
       )}
 

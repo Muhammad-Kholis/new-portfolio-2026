@@ -76,8 +76,10 @@ export const uiDictionary = {
     cameraExif: { en: "Camera & EXIF Metadata", id: "Metadata Kamera & EXIF" },
     productionInfo: { en: "Production Details", id: "Detail Produksi" },
     liveDemo: { en: "Live Demo", id: "Demo Langsung" },
+    playStore: { en: "Google Play", id: "Google Play" },
     sourceCode: { en: "Source Code", id: "Kode Sumber" },
     designFile: { en: "Design File", id: "File Desain" },
+    screenshots: { en: "Screenshots", id: "Tangkapan Layar" },
   },
   dashboard: {
     title: { en: "Portfolio Dashboard", id: "Dasbor Portofolio" },

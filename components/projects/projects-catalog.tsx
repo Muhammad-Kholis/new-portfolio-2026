@@ -28,6 +28,14 @@ const filters: DisciplineFilter[] = [
   "photography",
 ]
 
+function getProjectTimestamp(project: Project): number {
+  if (project.period?.en) {
+    const parsed = Date.parse(project.period.en)
+    if (!Number.isNaN(parsed)) return parsed
+  }
+  return Date.UTC(project.year, 0, 1)
+}
+
 function getProjectStack(project: Project): string[] {
   if (project.discipline === "it") return project.techStack
   if (project.discipline === "design") return project.deliverables
@@ -65,7 +73,7 @@ function ProjectTimelineCard({ project }: { project: Project }) {
         <div className="flex items-start justify-between gap-3">
           <div className="space-y-1">
             <p className="text-[11px] font-medium tracking-wider text-muted-foreground uppercase">
-              {project.client} • {project.year}
+              {project.client} • {project.period ? t(project.period) : project.year}
             </p>
             <h3 className="text-base font-semibold text-foreground group-hover:underline">
               {t(project.title)}
@@ -149,6 +157,8 @@ export function ProjectsCatalog({
         project.subtitle.id,
         project.client,
         String(project.year),
+        project.period?.en ?? "",
+        project.period?.id ?? "",
         ...project.tags,
         ...getProjectStack(project),
       ]
@@ -161,7 +171,9 @@ export function ProjectsCatalog({
 
   const groupedByYear = React.useMemo(() => {
     const groups = new Map<number, Project[]>()
-    const sorted = [...filtered].sort((a, b) => b.year - a.year)
+    const sorted = [...filtered].sort(
+      (a, b) => getProjectTimestamp(b) - getProjectTimestamp(a)
+    )
 
     for (const project of sorted) {
       const list = groups.get(project.year) ?? []

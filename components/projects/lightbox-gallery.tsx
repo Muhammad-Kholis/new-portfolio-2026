@@ -234,19 +234,98 @@ export function LightboxGallery({
   items,
   contain = false,
   feed = false,
+  carousel = false,
   columns = 2,
 }: {
   items: GalleryItem[]
   contain?: boolean
   feed?: boolean
+  carousel?: boolean
   columns?: 2 | 3 | 4
 }) {
   const { t } = useLanguage()
   const [selectedIndex, setSelectedIndex] = React.useState<number | null>(null)
+  const scrollRef = React.useRef<HTMLDivElement>(null)
+  const [canScrollLeft, setCanScrollLeft] = React.useState(false)
+  const [canScrollRight, setCanScrollRight] = React.useState(false)
+
+  const updateScrollButtons = React.useCallback(() => {
+    const el = scrollRef.current
+    if (!el) return
+    setCanScrollLeft(el.scrollLeft > 4)
+    setCanScrollRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 4)
+  }, [])
+
+  React.useEffect(() => {
+    if (!carousel) return
+    updateScrollButtons()
+    window.addEventListener("resize", updateScrollButtons)
+    return () => window.removeEventListener("resize", updateScrollButtons)
+  }, [carousel, items.length, updateScrollButtons])
+
+  const scrollByAmount = React.useCallback((direction: -1 | 1) => {
+    const el = scrollRef.current
+    if (!el) return
+    const step = Math.max(280, Math.round(el.clientWidth * 0.7))
+    el.scrollBy({ left: direction * step, behavior: "smooth" })
+  }, [])
 
   return (
     <>
-      {feed ? (
+      {carousel ? (
+        <div className="relative">
+          <div
+            ref={scrollRef}
+            onScroll={updateScrollButtons}
+            className="flex gap-3 overflow-x-auto scroll-smooth pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          >
+            {items.map((item, idx) => (
+              <button
+                key={`${item.src}-${idx}`}
+                type="button"
+                onClick={() => setSelectedIndex(idx)}
+                aria-label={t(item.caption)}
+                title={t(item.caption)}
+                className="group relative shrink-0 overflow-hidden rounded-xl border border-border bg-card shadow-xs transition-all hover:border-foreground/30 focus:outline-none"
+              >
+                <Image
+                  src={item.src}
+                  alt={t(item.caption)}
+                  width={1200}
+                  height={800}
+                  sizes="(max-width: 640px) 70vw, 320px"
+                  className="h-[320px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02] sm:h-[380px]"
+                />
+                <span className="pointer-events-none absolute right-2.5 bottom-2.5 inline-flex size-7 items-center justify-center rounded-md bg-background/85 text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">
+                  <IconZoomIn className="size-4" stroke={1.75} />
+                </span>
+              </button>
+            ))}
+          </div>
+
+          {canScrollLeft && (
+            <button
+              type="button"
+              onClick={() => scrollByAmount(-1)}
+              aria-label="Previous screenshots"
+              className="absolute top-1/2 left-2 z-10 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background/95 text-foreground shadow-md backdrop-blur-xs transition-colors hover:bg-background"
+            >
+              <IconChevronLeft className="size-5" stroke={1.75} />
+            </button>
+          )}
+
+          {canScrollRight && (
+            <button
+              type="button"
+              onClick={() => scrollByAmount(1)}
+              aria-label="Next screenshots"
+              className="absolute top-1/2 right-2 z-10 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background/95 text-foreground shadow-md backdrop-blur-xs transition-colors hover:bg-background"
+            >
+              <IconChevronRight className="size-5" stroke={1.75} />
+            </button>
+          )}
+        </div>
+      ) : feed ? (
         <div className="grid grid-cols-3 gap-1 overflow-hidden rounded-xl border border-border bg-border sm:gap-1.5">
           {items.map((item, idx) => (
             <button
