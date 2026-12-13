@@ -26,10 +26,10 @@ export const metadata: Metadata = {
     template: `%s — ${profileData.name}`,
   },
   description:
-    "Portfolio of Muhammad Kholis (@TissuGalon), Informatics Engineering graduate building web & mobile apps with Flutter, Next.js, React, Golang, Firebase, Supabase, UI/UX Design, and Visual Production.",
+    "Portfolio of Muhammad Kholis (@its.przvl._), Informatics Engineering graduate building web & mobile apps with Flutter, Next.js, React, Golang, Firebase, Supabase, UI/UX Design, and Visual Production.",
   keywords: [
     "Muhammad Kholis",
-    "TissuGalon",
+    "its.przvl._",
     "Kholis Studio",
     "Portfolio",
     "Full Stack Developer",

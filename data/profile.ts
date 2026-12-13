@@ -41,7 +41,7 @@ export interface ProfileData {
 export const profileData: ProfileData = {
   name: "Muhammad Kholis",
   firstName: "Kholis",
-  handle: "@TissuGalon",
+  handle: "@its.przvl._",
   location: {
     en: "Kota Langsa, Indonesia",
     id: "Kota Langsa, Indonesia",
