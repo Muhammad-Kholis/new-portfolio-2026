@@ -53,7 +53,7 @@ export const profileData: ProfileData = {
   availableForWork: true,
   email: "parzivalxdd@gmail.com",
   phone: "+62 851-6178-7501",
-  website: "https://kholis.vercel.app",
+  website: "https://kholis.parzello.my.id",
   cvUrls: {
     en: "/resume-eng.pdf",
     id: "/resume-id.pdf",
