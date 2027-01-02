@@ -90,6 +90,99 @@ export type Project =
 
 export const projectsData: Project[] = [
   {
+    slug: "sipidie-sistem-informasi-pidie",
+    title: {
+      en: "Sipidie – Pidie Regency Information System",
+      id: "Sipidie – Sistem Informasi Kabupaten Pidie",
+    },
+    subtitle: {
+      en: "Regional digital service mobile app for Pidie Regency developed at Tapuga Tech, covering news, villages, tourism, local products, BUMDes, and government profile.",
+      id: "Aplikasi mobile layanan informasi daerah Kabupaten Pidie yang dikembangkan saat bekerja di Tapuga Tech, mencakup berita, desa, wisata, produk unggulan, BUMDes, dan profil pemerintah.",
+    },
+    discipline: "it",
+    year: 2026,
+    period: { en: "August 2026", id: "Agustus 2026" },
+    client: "Tapuga Tech — Kab. Pidie",
+    role: { en: "Fullstack Developer", id: "Fullstack Developer" },
+    status: "Completed",
+    featured: true,
+    coverImage: "/Portfolio/sipidie.webp",
+    tags: ["Flutter", "Golang", "Next.js", "REST API", "Docker"],
+    techStack: ["Flutter", "Dart", "Golang", "Next.js", "REST API", "Docker"],
+    overview: {
+      en: "Sipidie (Sistem Informasi Pidie) is a regional public information mobile application built during my tenure as Fullstack Developer at Tapuga Tech for the Government of Pidie Regency. It centralizes local news, village profiles, tourism destinations, flagship MSME products, village-owned enterprises (BUMDes), and regional government vision & mission into one accessible platform.",
+      id: "Sipidie (Sistem Informasi Pidie) adalah aplikasi mobile informasi publik daerah yang dikembangkan saat saya bekerja sebagai Fullstack Developer di Tapuga Tech untuk Pemerintah Kabupaten Pidie. Aplikasi ini menyatukan berita daerah, profil desa, destinasi wisata, produk unggulan desa, BUMDes & unit usaha, serta profil visi dan misi pemerintah dalam satu platform yang mudah diakses.",
+    },
+    challenge: {
+      en: "Citizens and visitors needed a unified, mobile-friendly gateway to discover verified regional news, village data, tourism spots, and local MSME products across districts in Pidie Regency.",
+      id: "Masyarakat dan pengunjung membutuhkan satu pintu informasi mobile yang rapi untuk mengakses berita daerah, data desa, destinasi wisata, serta produk unggulan UMKM dari berbagai kecamatan di Kabupaten Pidie.",
+    },
+    solution: {
+      en: "Developed cross-platform mobile features integrated with backend REST APIs, unified search and category filters across modules (news, villages, tourism, products, and BUMDes), and structured government profile pages using Tapuga Tech's Flutter, Golang, Next.js, and Docker workflow.",
+      id: "Mengembangkan fitur aplikasi mobile lintas platform yang terintegrasi dengan layanan REST API backend, pencarian terpadu serta filter kategori di tiap modul (berita, desa, wisata, produk, dan BUMDes), serta halaman profil pemerintah menggunakan alur kerja Flutter, Golang, Next.js, dan Docker di Tapuga Tech.",
+    },
+    architecture: {
+      en: "Cross-platform Flutter mobile client connected to Golang REST API services and Next.js web/admin interfaces, containerized and standardized with Docker.",
+      id: "Klien mobile lintas platform Flutter yang terhubung dengan layanan REST API Golang dan antarmuka web/admin Next.js, serta distandarkan menggunakan Docker.",
+    },
+    metrics: [
+      { label: { en: "Core Modules", id: "Modul Utama" }, value: "7 Fitur" },
+      { label: { en: "Company", id: "Perusahaan" }, value: "Tapuga Tech" },
+      { label: { en: "Target", id: "Target" }, value: "Kab. Pidie" },
+    ],
+    gallery: [
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/01_home.png",
+        caption: {
+          en: "Home Screen — Unified search & featured Pidie news",
+          id: "Beranda — Pencarian terpadu & berita utama Kabupaten Pidie",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/02_news.png",
+        caption: {
+          en: "News Module — Category tabs & headline carousel",
+          id: "Modul Berita — Tab kategori & sorotan berita utama",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/03_village.png",
+        caption: {
+          en: "Village Directory — Search, filter & recommended villages",
+          id: "Daftar Desa — Pencarian, filter & rekomendasi desa produktif",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/04_wisata.png",
+        caption: {
+          en: "Tourism Directory — Featured destinations & category filters",
+          id: "Daftar Wisata — Destinasi pilihan & filter kategori wisata",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/05_produk.png",
+        caption: {
+          en: "Flagship Products — Local MSME & village product catalog",
+          id: "Produk Unggulan Desa — Katalog produk lokal & UMKM",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/06_bumdes.png",
+        caption: {
+          en: "BUMDes & Business Units — Categorized local enterprises",
+          id: "BUMDes & Unit Usaha — Daftar unit usaha desa per kategori",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Sipidie/07_profil_pidie.png",
+        caption: {
+          en: "Government Profile — Leadership, vision & strategic mission of Pidie Regency",
+          id: "Profil Pemerintah — Pimpinan daerah, visi & misi strategis Kabupaten Pidie",
+        },
+      },
+    ],
+  },
+  {
     slug: "zellopos-sistem-pos-umkm",
     title: {
       en: "ZelloPOS – Offline-First MSME POS System",

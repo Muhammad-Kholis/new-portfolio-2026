@@ -129,6 +129,12 @@ export const activityList: ActivityItem[] = [
       en: "Built and maintained Golang backend services and Next.js web interfaces for core application workflows, developed cross-platform Flutter mobile features integrated with data/auth services, and standardized dev/build workflows with Docker.",
       id: "Membangun dan memelihara layanan backend berbasis Golang serta antarmuka web Next.js, mengembangkan fitur mobile lintas platform Flutter yang terintegrasi dengan layanan data dan autentikasi, serta menstandarkan alur build dengan Docker.",
     },
+    highlights: [
+      {
+        en: "Contributed to Sipidie (Sistem Informasi Pidie), a regional mobile information app covering news, villages, tourism, local products, BUMDes, and Pidie Regency government profile.",
+        id: "Berkontribusi pada proyek Sipidie (Sistem Informasi Pidie), aplikasi mobile informasi daerah yang mencakup berita, desa, wisata, produk unggulan, BUMDes, dan profil Pemerintah Kabupaten Pidie.",
+      },
+    ],
     photos: mapActivityPhotos(
       "Tapugha Tech - Fullstack Developer",
       tapughaPhotoFiles,
