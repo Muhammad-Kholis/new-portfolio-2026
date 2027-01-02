@@ -182,7 +182,7 @@ export const certificationsList: CertificationItem[] = [
     id: "kmipn-vi",
     title: "Finalis – Hackathon KMIPN VI (No. 1232/PL3/KM.05/03/2024)",
     issuer: "Politeknik Negeri Jakarta",
-    year: "Mar 2024",
+    year: "Jul 2024",
     certificateUrl: "/Sertifikat/Sertifikat Finalis KMIPN 2024.pdf",
     thumbnail: "/Sertifikat/thumbnails/kmipn-2024.jpg",
   },

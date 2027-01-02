@@ -299,7 +299,7 @@ export const activityList: ActivityItem[] = [
   },
   {
     id: "kmipn-vi-2024",
-    period: "Mar 2024",
+    period: "Jul 2024",
     title: {
       en: "National Finalist — Hackathon KMIPN VI",
       id: "Finalis Nasional — Hackathon KMIPN VI",
