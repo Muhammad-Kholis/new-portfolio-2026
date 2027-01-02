@@ -70,7 +70,9 @@ export function AboutView() {
 
             <Button
               size="sm"
-              render={<a href={resumeHref} download={resumeFilename} />}
+              render={
+                <a href={`${resumeHref}&download=1`} download={resumeFilename} />
+              }
             >
               <IconDownload className="mr-1.5 size-4" stroke={1.75} />
               {t(uiDictionary.home.downloadResume)}

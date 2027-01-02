@@ -55,8 +55,8 @@ export const profileData: ProfileData = {
   phone: "+62 851-6178-7501",
   website: "https://kholis.parzello.my.id",
   cvUrls: {
-    en: "/resume-eng.pdf",
-    id: "/resume-id.pdf",
+    en: "/api/resume?lang=en",
+    id: "/api/resume?lang=id",
   },
   avatars: [
     "/images/foto2.webp",

@@ -134,7 +134,9 @@ export function HeroSection() {
             size="icon"
             aria-label={t(uiDictionary.home.downloadResume)}
             title={t(uiDictionary.home.downloadResume)}
-            render={<a href={resumeHref} download={resumeFilename} />}
+            render={
+              <a href={`${resumeHref}&download=1`} download={resumeFilename} />
+            }
           >
             <IconDownload className="size-4" stroke={1.75} />
           </Button>
