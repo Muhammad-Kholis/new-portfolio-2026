@@ -126,8 +126,8 @@ export const activityList: ActivityItem[] = [
     category: "work",
     icon: "/Icon/TapugaTech.jpg",
     description: {
-      en: "Developed web applications using Golang for backend services and Next.js for frontend, alongside cross-platform mobile apps with Flutter and Docker containerization.",
-      id: "Mengembangkan aplikasi web menggunakan Golang untuk layanan backend dan Next.js untuk frontend, serta aplikasi mobile lintas platform dengan Flutter dan kontainerisasi Docker.",
+      en: "Built and maintained Golang backend services and Next.js web interfaces for core application workflows, developed cross-platform Flutter mobile features integrated with data/auth services, and standardized dev/build workflows with Docker.",
+      id: "Membangun dan memelihara layanan backend berbasis Golang serta antarmuka web Next.js, mengembangkan fitur mobile lintas platform Flutter yang terintegrasi dengan layanan data dan autentikasi, serta menstandarkan alur build dengan Docker.",
     },
     photos: mapActivityPhotos(
       "Tapugha Tech - Fullstack Developer",
@@ -138,7 +138,7 @@ export const activityList: ActivityItem[] = [
   },
   {
     id: "diskominfo-aceh",
-    period: "Agu 2025 — Jan 2026",
+    period: "Aug 2025 — Jan 2026",
     title: {
       en: "Mobile Developer Intern",
       id: "Mobile Developer Intern",
@@ -147,8 +147,8 @@ export const activityList: ActivityItem[] = [
     category: "work",
     icon: "/Icon/DiskominsaBandaAceh.jpg",
     description: {
-      en: "Developed and maintained provincial government digital service mobile applications using Flutter and Firebase, collaborating with the IT team for user-friendly public services.",
-      id: "Mengembangkan dan memelihara aplikasi mobile untuk layanan digital pemerintah provinsi menggunakan Flutter dan Firebase bersama tim IT.",
+      en: "Developed and maintained government digital service mobile applications built with Flutter, integrating Firebase and Supabase, and coordinated with the technical team to streamline data flows, form validation, and internal release stability.",
+      id: "Mengembangkan dan memelihara aplikasi layanan digital pemerintahan berbasis Flutter dengan integrasi Firebase dan Supabase, serta berkoordinasi dengan tim teknis untuk merapikan alur data, validasi form, dan stabilitas rilis internal.",
     },
     photos: mapActivityPhotos(
       "Diskominsa Aceh - Mobile Developer Intern",

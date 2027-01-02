@@ -43,13 +43,13 @@ export const experienceList: ExperienceItem[] = [
     type: "work",
     icon: "/Icon/TapugaTech.jpg",
     description: {
-      en: "Developed web applications using Golang for backend services and Next.js for frontend, alongside cross-platform mobile apps with Flutter and Docker containerization.",
-      id: "Mengembangkan aplikasi web menggunakan Golang untuk layanan backend dan Next.js untuk frontend, serta aplikasi mobile lintas platform dengan Flutter dan kontainerisasi Docker.",
+      en: "Built and maintained Golang backend services and Next.js web interfaces for core application workflows, developed cross-platform Flutter mobile features integrated with data/auth services, and standardized dev/build workflows with Docker.",
+      id: "Membangun dan memelihara layanan backend berbasis Golang serta antarmuka web Next.js, mengembangkan fitur mobile lintas platform Flutter yang terintegrasi dengan layanan data dan autentikasi, serta menstandarkan alur build dengan Docker.",
     },
   },
   {
     id: "diskominfo-aceh",
-    period: "Agu 2025 — Jan 2026",
+    period: "Aug 2025 — Jan 2026",
     title: {
       en: "Mobile Developer Intern",
       id: "Mobile Developer Intern",
@@ -58,8 +58,8 @@ export const experienceList: ExperienceItem[] = [
     type: "work",
     icon: "/Icon/DiskominsaBandaAceh.jpg",
     description: {
-      en: "Developed and maintained provincial government digital service mobile applications using Flutter and Firebase, collaborating with the IT team for user-friendly public services.",
-      id: "Mengembangkan dan memelihara aplikasi mobile untuk layanan digital pemerintah provinsi menggunakan Flutter dan Firebase bersama tim IT.",
+      en: "Developed and maintained government digital service mobile applications built with Flutter, integrating Firebase and Supabase, and coordinated with the technical team to streamline data flows, form validation, and internal release stability.",
+      id: "Mengembangkan dan memelihara aplikasi layanan digital pemerintahan berbasis Flutter dengan integrasi Firebase dan Supabase, serta berkoordinasi dengan tim teknis untuk merapikan alur data, validasi form, dan stabilitas rilis internal.",
     },
   },
   {
@@ -96,8 +96,8 @@ export const experienceList: ExperienceItem[] = [
     id: "edu-pnl",
     period: "2022 — 2026",
     title: {
-      en: "Informatics Engineering (GPA: 3.54 / 4.00)",
-      id: "Teknik Informatika (IPK: 3.54 / 4.00)",
+      en: "D4 Informatics Engineering (GPA: 3.54 / 4.00)",
+      id: "D4 Teknik Informatika (IPK: 3,54 / 4,00)",
     },
     organization: "Politeknik Negeri Lhokseumawe",
     type: "education",
@@ -133,16 +133,16 @@ export const gearCategories: GearCategory[] = [
     },
     items: [
       {
-        name: "Flutter, Dart & Android Studio",
-        note: { en: "Cross-platform Android & iOS mobile builds", id: "Pengembangan aplikasi mobile lintas platform" },
+        name: "Rust, Tauri, Flutter & Dart",
+        note: { en: "Cross-platform mobile & desktop builds", id: "Pengembangan aplikasi mobile & desktop lintas platform" },
       },
       {
         name: "Next.js, React, TypeScript & Tailwind CSS",
         note: { en: "Modern responsive web interfaces & SSR", id: "Antarmuka web modern responsif & SSR" },
       },
       {
-        name: "Golang, Firebase, Supabase & PostgreSQL",
-        note: { en: "Backend services, real-time sync & relational data", id: "Layanan backend, sinkronisasi real-time & database" },
+        name: "Golang, REST API, PostgreSQL, SQLite, Supabase & Firebase",
+        note: { en: "Backend services, offline-first sync & relational data", id: "Layanan backend, sinkronisasi offline-first & database" },
       },
     ],
   },

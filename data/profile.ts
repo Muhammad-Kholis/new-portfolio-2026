@@ -64,8 +64,8 @@ export const profileData: ProfileData = {
     "/images/foto2.webp",
   ],
   bioBeforeStudio: {
-    en: "Informatics Engineering graduate from Politeknik Negeri Lhokseumawe (GPA 3.54/4.00) building web & mobile applications since 2022. Specialized in Flutter, Next.js, React, Golang, Firebase, and Supabase—crafting clean interfaces and impactful digital products through ",
-    id: "Lulusan Teknik Informatika dari Politeknik Negeri Lhokseumawe (IPK 3.54/4.00) dengan pengalaman membangun aplikasi web & mobile sejak 2022. Menguasai Flutter, Next.js, React, Golang, Firebase, dan Supabase—merancang antarmuka bersih serta solusi digital berdampak melalui ",
+    en: "D4 Informatics Engineering graduate from Politeknik Negeri Lhokseumawe (GPA 3.54/4.00) with fullstack experience in Golang backend services, Next.js/React web interfaces, and cross-platform mobile apps. Experienced in end-to-end development lifecycles—from API design, authentication/access control, and SQL/NoSQL data synchronization to deploying products used by real users, alongside ",
+    id: "Lulusan D4 Teknik Informatika Politeknik Negeri Lhokseumawe (IPK 3,54/4,00) dengan pengalaman fullstack pada layanan backend Golang, antarmuka web Next.js/React, dan aplikasi mobile lintas platform. Terbiasa mengerjakan siklus pengembangan end-to-end—mulai dari perancangan API, autentikasi/kontrol akses, dan sinkronisasi data SQL/NoSQL hingga deployment produk yang dipakai pengguna, serta ",
   },
   bioStudioName: "Freelance & Studio",
   bioAfterStudio: {
