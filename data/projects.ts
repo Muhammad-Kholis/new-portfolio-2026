@@ -47,6 +47,7 @@ export interface ITProject extends BaseProject {
   liveUrl?: string
   playStoreUrl?: string
   repoUrl?: string
+  videoUrl?: string
   architecture: LocalizedText
   gallery?: { src: string; caption: LocalizedText }[]
   galleryLayout?: "carousel" | "grid"
@@ -440,15 +441,16 @@ export const projectsData: Project[] = [
   {
     slug: "ticzy-money-tracker-app",
     title: {
-      en: "Ticzy – Money Tracker & Budgeting App",
-      id: "Ticzy – Money Tracker & Budgeting App",
+      en: "Ticzy: Finance – Multi-Book Money Tracker",
+      id: "Ticzy: Keuangan – Catat Keuangan Multi-Buku",
     },
     subtitle: {
-      en: "Personal finance app with budgets, analytics, and auto-categorization across Play Store, Web, and Desktop.",
-      id: "Aplikasi pelacak keuangan dengan anggaran bulanan, analitik, dan kategorisasi otomatis di Play Store, Web, dan Desktop.",
+      en: "Personal finance assistant with multi-book support, smart offline mode, cloud sync, financial recaps, and flexible import/export.",
+      id: "Asisten keuangan pribadi dengan fitur multi-buku, mode offline cerdas, sinkronisasi cloud otomatis, rekap keuangan, dan ekspor/impor data.",
     },
     discipline: "it",
-    year: 2025,
+    year: 2026,
+    period: { en: "July 2026", id: "Juli 2026" },
     client: "Google Play Store, Web & Desktop",
     role: { en: "Full-Stack & Mobile Developer", id: "Full-Stack & Mobile Developer" },
     status: "In Production",
@@ -458,23 +460,87 @@ export const projectsData: Project[] = [
     techStack: ["Rust", "Tauri", "React", "SQLite", "Supabase"],
     liveUrl: "https://ticzy.parzello.my.id/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.parzello.ticzy.finance",
-    repoUrl: "https://github.com/TissuGalon",
+    videoUrl: "https://www.youtube.com/embed/K-n9Jpz7eiY",
     overview: {
-      en: "Personal money tracker and budgeting application with transaction logging, monthly budget controls, financial analytics, and automatic categorization. Available on Google Play Store, Web, and Desktop.",
-      id: "Aplikasi pencatat keuangan dan penganggaran pribadi dengan pencatatan transaksi, kontrol anggaran bulanan, analitik keuangan, serta dukungan kategorisasi otomatis. Tersedia di Google Play Store, Web, dan Desktop.",
+      en: "Ticzy: Finance is a modern personal finance assistant built for students, freelancers, households, and small business owners. It combines a clean, user-friendly interface (with Dark Mode) with multi-book tracking (Personal Wallet, Business/MSME Cash, Vacation Savings, Household Budget), real-time balance summaries, category breakdowns, Google login, and flexible data import/export.",
+      id: "Ticzy: Keuangan adalah asisten keuangan pribadi modern untuk mahasiswa, freelancer, ibu rumah tangga, hingga pemilik usaha kecil. Menggabungkan antarmuka bersih dan nyaman (termasuk Mode Gelap) dengan fitur Multi-Buku (Dompet Pribadi, Kas Bisnis/UMKM, Tabungan Liburan, Anggaran Rumah Tangga), ringkasan saldo real-time, rincian kategori, login akun Google, serta impor/ekspor data fleksibel.",
     },
     challenge: {
-      en: "Making daily expense logging fast enough to encourage consistent habit building across devices.",
-      id: "Membuat pencatatan pengeluaran harian cukup cepat dan praktis lintas perangkat agar pengguna konsisten mencatat setiap hari.",
+      en: "Many users avoid tracking expenses because traditional finance apps feel complicated, mix personal and business funds together, or stop working reliably without internet connectivity.",
+      id: "Banyak pengguna malas mencatat pengeluaran karena aplikasi keuangan terasa rumit, mencampur dana pribadi dengan kas bisnis, atau tidak bisa digunakan dengan lancar saat koneksi internet terputus.",
     },
     solution: {
-      en: "Built a fast cross-platform Rust/Tauri + React app with local SQLite storage, Supabase cloud sync, and automatic transaction categorization.",
-      id: "Merancang aplikasi lintas platform Rust/Tauri + React dengan penyimpanan lokal SQLite, sinkronisasi cloud Supabase, dan kategorisasi transaksi otomatis.",
+      en: "Built an offline-first app using local SQLite storage with automatic Supabase cloud synchronization, separate multi-book ledgers, fast transaction entry/editing, period & category filters, shareable summary cards, and flexible JSON/CSV/Excel backup & restore.",
+      id: "Merancang aplikasi offline-first dengan penyimpanan lokal SQLite dan sinkronisasi cloud Supabase otomatis, pemisahan multi-buku, pencatatan/edit transaksi cepat, filter periode & kategori, kartu ringkasan yang dapat dibagikan, serta cadangan & impor data fleksibel.",
     },
     architecture: {
-      en: "Rust & Tauri shell with React UI, local SQLite offline store, and Supabase cloud synchronization.",
-      id: "Rust & Tauri dengan antarmuka React, penyimpanan lokal SQLite, dan sinkronisasi cloud Supabase.",
+      en: "Cross-platform Rust & Tauri shell with React UI, local SQLite offline-first store, Google Auth, and real-time Supabase cloud synchronization.",
+      id: "Rust & Tauri lintas platform dengan antarmuka React, penyimpanan lokal offline-first SQLite, autentikasi Google, dan sinkronisasi cloud Supabase real-time.",
     },
+    metrics: [
+      { label: { en: "Platform", id: "Platform" }, value: "Play Store, Web & Desktop" },
+      { label: { en: "Sync Mode", id: "Mode Sinkron" }, value: "Offline + Cloud" },
+      { label: { en: "Feature", id: "Fitur Utama" }, value: "Multi-Buku" },
+    ],
+    galleryLayout: "carousel",
+    gallery: [
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/01_onboarding.png",
+        caption: {
+          en: "Onboarding — Quick intro to income & expense tracking",
+          id: "Onboarding — Pengenalan fitur pencatatan pemasukan & pengeluaran",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/02_beranda.png",
+        caption: {
+          en: "Home Screen — Total balance, period filter & synced transactions",
+          id: "Beranda — Total saldo, filter periode & riwayat transaksi tersinkron",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/03_kategori.png",
+        caption: {
+          en: "Categories — Breakdown of income & spending by category",
+          id: "Kategori — Ringkasan pemasukan & pengeluaran per kategori",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/04_recap.png",
+        caption: {
+          en: "Financial Recap — Daily cashflow chart & top categories",
+          id: "Rekap Keuangan — Grafik arus kas harian & kategori teratas",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/05_tambah_transaksi.png",
+        caption: {
+          en: "Add Transaction — Fast modal for income or expense entry",
+          id: "Tambah Transaksi — Form cepat pencatatan pemasukan & pengeluaran",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/06_profil.png",
+        caption: {
+          en: "Profile — Book management, cloud sync & JSON import/export",
+          id: "Profil — Kelola buku, sinkronisasi cloud & import/export JSON",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/07_kelola_buku.png",
+        caption: {
+          en: "Manage Books — Multi-book tracking (Personal, Business, Goals)",
+          id: "Kelola Buku — Dukungan multi-buku (Pribadi, Bisnis, Target)",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/Ticzy/08_bagikan_ringkasan.png",
+        caption: {
+          en: "Share Summary — Customizable summary card generator",
+          id: "Bagikan Ringkasan — Generator kartu ringkasan keuangan yang dapat dikustomisasi",
+        },
+      },
+    ],
   },
   {
     slug: "ukm-policy-website",

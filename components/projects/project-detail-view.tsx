@@ -74,10 +74,11 @@ export function ProjectDetailView({
 
         {/* Action links */}
         {project.discipline === "it" && (
-          <div className="flex flex-wrap gap-2 pt-1">
+          <div className="flex flex-wrap items-center gap-2 pt-1">
             {project.liveUrl && (
               <Button
                 size="sm"
+                className="h-9 px-4 text-xs font-medium"
                 render={<a href={project.liveUrl} target="_blank" rel="noreferrer" />}
               >
                 <IconExternalLink className="mr-1.5 size-3.5" />
@@ -86,19 +87,20 @@ export function ProjectDetailView({
             )}
             {project.playStoreUrl && (
               <Button
-                size="lg"
-                className="h-11 px-5 text-sm font-semibold"
+                size="sm"
+                className="h-9 px-4 text-xs font-medium"
                 render={<a href={project.playStoreUrl} target="_blank" rel="noreferrer" />}
               >
-                <IconBrandGooglePlay className="mr-2 size-5" />
+                <IconBrandGooglePlay className="mr-1.5 size-3.5" />
                 {t(uiDictionary.projects.playStore)}
-                <IconExternalLink className="ml-2 size-4 opacity-80" />
+                <IconExternalLink className="ml-1.5 size-3.5 opacity-80" />
               </Button>
             )}
             {project.repoUrl && (
               <Button
                 size="sm"
                 variant="outline"
+                className="h-9 px-4 text-xs font-medium"
                 render={<a href={project.repoUrl} target="_blank" rel="noreferrer" />}
               >
                 <IconBrandGithub className="mr-1.5 size-3.5" />
@@ -248,6 +250,20 @@ export function ProjectDetailView({
               {t(project.architecture)}
             </p>
           </div>
+
+          {project.videoUrl && (
+            <div className="overflow-hidden rounded-xl border border-border bg-black">
+              <div className="aspect-video w-full">
+                <iframe
+                  src={project.videoUrl}
+                  title={t(project.title)}
+                  className="h-full w-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </div>
+          )}
 
           {project.gallery && project.gallery.length > 0 && (
             <div className="space-y-4">
