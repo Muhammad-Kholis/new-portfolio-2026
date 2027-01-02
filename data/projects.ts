@@ -187,16 +187,16 @@ export const projectsData: Project[] = [
   {
     slug: "zellopos-sistem-pos-umkm",
     title: {
-      en: "ZelloPOS – Offline-First MSME POS System",
-      id: "ZelloPOS – Sistem POS Offline-First UMKM",
+      en: "ZelloPOS – Modern Mobile & Multi-Store POS",
+      id: "ZelloPOS – Kasir Digital Modern & Multi-Toko",
     },
     subtitle: {
-      en: "Offline-first POS for MSMEs on Google Play Store, Web, and Desktop.",
-      id: "Sistem POS offline-first untuk UMKM di Google Play Store, Web, dan Desktop.",
+      en: "Fast, ergonomic Point of Sale app with barcode scanning, multi-store management, thermal printer support, KDS, and real-time analytics.",
+      id: "Aplikasi kasir Point of Sale (POS) cepat & ergonomis dengan barcode scanning, multi-toko, dukungan printer thermal, KDS, dan analitik real-time.",
     },
     discipline: "it",
     year: 2026,
-    period: { en: "April 2026", id: "April 2026" },
+    period: { en: "June 2026", id: "Juni 2026" },
     client: "Google Play Store, Web & Desktop",
     role: { en: "Full-Stack & Mobile Developer", id: "Full-Stack & Mobile Developer" },
     status: "In Production",
@@ -206,114 +206,85 @@ export const projectsData: Project[] = [
     techStack: ["Rust", "Tauri", "React", "SQLite", "Supabase"],
     liveUrl: "https://zellopos.parzello.my.id/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.parzello.pos_mobile",
+    videoUrl: "https://www.youtube.com/embed/A553hQHJkL4",
     overview: {
-      en: "Offline-first Point of Sale (POS) system designed for MSMEs using local SQLite storage and Supabase cloud synchronization so transactions stay uninterrupted during unstable connectivity. Available on Google Play Store, Web, and Desktop.",
-      id: "Sistem Point of Sale (POS) offline-first untuk UMKM dengan penyimpanan lokal SQLite dan sinkronisasi cloud Supabase untuk menjaga transaksi tetap berjalan saat jaringan tidak stabil. Tersedia di Google Play Store, Web, dan Desktop.",
+      en: "ZelloPOS is a mobile, tablet, web, and desktop Point of Sale (POS) solution designed for fast, secure, and ergonomic transactions without expensive hardware. Tailored for F&B (restaurants, cafés, coffee shops, bakeries) and retail businesses, it delivers touch-friendly checkout, camera barcode scanning, multi-store switching, real-time sales & profit reports, Bluetooth/USB thermal printer support (58mm/80mm), cash drawer integration, Table & Kitchen Display System (KDS), offline mode, and RBAC (Owner & Cashier).",
+      id: "ZelloPOS adalah solusi Point of Sale (POS) lintas platform (mobile, tablet, web, dan desktop) untuk transaksi cepat, aman, dan ergonomis tanpa perlu perangkat mahal. Cocok untuk F&B (restoran, kafe, coffee shop, bakery) maupun ritel, dilengkapi kasir ramah sentuh, scan barcode kamera, manajemen multi-toko, laporan & analitik real-time, dukungan printer thermal Bluetooth/USB (58mm/80mm), laci kasir otomatis, sistem meja & KDS (Kitchen Display System), mode offline, serta manajemen hak akses RBAC (Owner & Kasir).",
     },
     challenge: {
-      en: "Small businesses needed an affordable cashier app that keeps working reliably without internet and stays synchronized across mobile, web, and desktop devices.",
-      id: "Pelaku UMKM membutuhkan aplikasi kasir yang tetap berjalan lancar saat jaringan tidak stabil dan tersinkronisasi lintas perangkat mobile, web, serta desktop.",
+      en: "MSMEs in F&B and retail needed an affordable yet full-featured cashier system with strong role separation, hardware printer support, and reliable operation across unstable internet connections and multiple outlets.",
+      id: "Pelaku UMKM di bidang F&B dan ritel membutuhkan sistem kasir terjangkau namun lengkap, dengan pemisahan hak akses yang aman, dukungan printer struk, serta operasional yang tetap lancar di banyak outlet maupun saat jaringan tidak stabil.",
     },
     solution: {
-      en: "Architected an offline-first Rust/Tauri + React app with local SQLite persistence and Supabase cloud sync for inventory tracking and transaction logging.",
-      id: "Merancang arsitektur offline-first berbasis Rust/Tauri + React dengan penyimpanan lokal SQLite dan sinkronisasi cloud Supabase untuk manajemen inventaris dan pencatatan transaksi.",
+      en: "Architected an offline-first Rust/Tauri + React POS featuring local SQLite storage, Supabase cloud synchronization with RBAC, instant barcode scanning, stock alerts, thermal printer integration, and a modern Vibrant Lime dark-mode interface.",
+      id: "Merancang arsitektur POS offline-first berbasis Rust/Tauri + React dengan penyimpanan lokal SQLite, sinkronisasi cloud Supabase dengan RBAC, barcode scanning instan, manajemen & peringatan stok, integrasi printer thermal, serta antarmuka modern Vibrant Lime.",
     },
     architecture: {
-      en: "Rust & Tauri shell with React UI, local SQLite offline store, and Supabase Postgres cloud synchronization with row-level security.",
-      id: "Rust & Tauri dengan antarmuka React, penyimpanan offline lokal SQLite, dan sinkronisasi cloud Supabase Postgres dengan row-level security.",
+      en: "Rust & Tauri shell with React UI, local SQLite offline-first store, thermal printer (Bluetooth/USB) integration, and Supabase Postgres cloud synchronization with row-level security.",
+      id: "Rust & Tauri dengan antarmuka React, penyimpanan lokal offline-first SQLite, integrasi printer thermal (Bluetooth/USB), dan sinkronisasi cloud Supabase Postgres dengan row-level security.",
     },
     metrics: [
       { label: { en: "Platform", id: "Platform" }, value: "Play Store, Web & Desktop" },
-      { label: { en: "Sync Mode", id: "Mode Sinkron" }, value: "Offline-First" },
-      { label: { en: "Target", id: "Target" }, value: "UMKM / F&B" },
+      { label: { en: "Security", id: "Keamanan" }, value: "Multi-Toko & RBAC" },
+      { label: { en: "Hardware", id: "Hardware" }, value: "Thermal 58/80mm" },
     ],
+    galleryLayout: "carousel",
     gallery: [
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Google Play Store - ZelloPOS.webp",
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/01-login.png",
         caption: {
-          en: "ZelloPOS on Google Play Store",
-          id: "Halaman ZelloPOS di Google Play Store",
+          en: "Login Screen — Email & Google sign-in with language switcher",
+          id: "Halaman Login — Masuk dengan email atau Google & pilihan bahasa",
         },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Login.webp",
-        caption: { en: "Login Screen", id: "Halaman Login" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/02-dashboard.png",
+        caption: {
+          en: "Dashboard — Quick actions & real-time performance summary",
+          id: "Dashboard — Akses cepat & ringkasan performa real-time",
+        },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Register.webp",
-        caption: { en: "Register Screen", id: "Halaman Registrasi" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/03-kasir.png",
+        caption: {
+          en: "Cashier Screen — Touch-friendly checkout & barcode scan shortcut",
+          id: "Kasir — Antarmuka checkout ramah sentuh & pintasan scan barcode",
+        },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pilih Toko.webp",
-        caption: { en: "Select Store", id: "Pilih Toko" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/04-riwayat.png",
+        caption: {
+          en: "Transaction History — Filter by status, payment method & date",
+          id: "Riwayat Transaksi — Filter berdasarkan status, pembayaran & tanggal",
+        },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Daftar Toko.webp",
-        caption: { en: "Store Registration", id: "Daftar Toko" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/05-tren-analitik.png",
+        caption: {
+          en: "Trends & Analytics — Sales chart & best-selling products",
+          id: "Tren & Analitik — Grafik penjualan & produk terlaris",
+        },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Dashboard Owner.webp",
-        caption: { en: "Owner Dashboard", id: "Dasbor Owner" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/06-katalog.png",
+        caption: {
+          en: "Product Catalog — Manage items, SKUs, prices & categories",
+          id: "Katalog Produk — Kelola produk, SKU, harga & kategori",
+        },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Katalog Produk - Owner.webp",
-        caption: { en: "Product Catalog (Owner)", id: "Katalog Produk (Owner)" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/07-stok.png",
+        caption: {
+          en: "Stock Management — Low-stock filter & quick quantity controls",
+          id: "Kelola Stok — Filter stok menipis & penyesuaian jumlah cepat",
+        },
       },
       {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Tambah Produk - Owner.webp",
-        caption: { en: "Add Product (Owner)", id: "Tambah Produk (Owner)" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Kelola Kategori - Owner.webp",
-        caption: { en: "Manage Categories (Owner)", id: "Kelola Kategori (Owner)" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pembayaran - Owner.webp",
-        caption: { en: "Checkout & Payment (Owner)", id: "Pembayaran (Owner)" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Struk - Owner.webp",
-        caption: { en: "Digital Receipt (Owner)", id: "Struk Digital (Owner)" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Riwayat - Owner.webp",
-        caption: { en: "Transaction History (Owner)", id: "Riwayat Transaksi (Owner)" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Laporan - Owner.webp",
-        caption: { en: "Analytics Report (Owner)", id: "Laporan Analitik (Owner)" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pengaturan - Owner.webp",
-        caption: { en: "Owner Settings", id: "Pengaturan Owner" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Dahboard - Pelanggan.webp",
-        caption: { en: "Customer Dashboard", id: "Dasbor Pelanggan" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Riwayat - Pelanggan.webp",
-        caption: { en: "Customer Order History", id: "Riwayat Pelanggan" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Pengaturan - Pelanggan.webp",
-        caption: { en: "Customer Settings", id: "Pengaturan Pelanggan" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030203.webp",
-        caption: { en: "Mobile App Preview 1", id: "Pratinjau Aplikasi 1" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030210.webp",
-        caption: { en: "Mobile App Preview 2", id: "Pratinjau Aplikasi 2" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030214.webp",
-        caption: { en: "Mobile App Preview 3", id: "Pratinjau Aplikasi 3" },
-      },
-      {
-        src: "/Portfolio/ITPortfolio/ZelloPOS/Screenshot/Screenshot_20260611-030218.webp",
-        caption: { en: "Mobile App Preview 4", id: "Pratinjau Aplikasi 4" },
+        src: "/Portfolio/ITPortfolio/ZelloPOS/NewScreenshot/08-menu.png",
+        caption: {
+          en: "Settings & Multi-Store — Switch outlets, sync & staff management",
+          id: "Pengaturan & Multi-Toko — Ganti outlet, sinkronisasi & kelola staf",
+        },
       },
     ],
   },
