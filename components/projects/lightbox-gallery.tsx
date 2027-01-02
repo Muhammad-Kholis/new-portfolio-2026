@@ -293,7 +293,7 @@ export function LightboxGallery({
                   alt={t(item.caption)}
                   width={1200}
                   height={800}
-                  sizes="(max-width: 640px) 70vw, 320px"
+                  sizes="(max-width: 640px) 85vw, 640px"
                   className="h-[320px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02] sm:h-[380px]"
                 />
                 <span className="pointer-events-none absolute right-2.5 bottom-2.5 inline-flex size-7 items-center justify-center rounded-md bg-background/85 text-foreground opacity-0 shadow-xs backdrop-blur-xs transition-opacity group-hover:opacity-100">

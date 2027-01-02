@@ -49,6 +49,7 @@ export interface ITProject extends BaseProject {
   repoUrl?: string
   architecture: LocalizedText
   gallery?: { src: string; caption: LocalizedText }[]
+  galleryLayout?: "carousel" | "grid"
 }
 
 export interface DesignProject extends BaseProject {
@@ -372,6 +373,7 @@ export const projectsData: Project[] = [
     coverImage: "/Portfolio/ParzelloWebNew.webp",
     tags: ["Next.js", "Tailwind CSS", "UI/UX", "Web"],
     techStack: ["Next.js", "React", "Tailwind CSS", "Figma"],
+    liveUrl: "https://www.parzello.my.id/",
     repoUrl: "https://github.com/TissuGalon",
     overview: {
       en: "Official website for Parzello digital agency showcasing services, case studies, and conversion-focused UI design.",
@@ -389,6 +391,51 @@ export const projectsData: Project[] = [
       en: "Next.js App Router static/hybrid web build styled with Tailwind CSS.",
       id: "Aplikasi web Next.js App Router dengan styling Tailwind CSS.",
     },
+    galleryLayout: "grid",
+    gallery: [
+      {
+        src: "/Portfolio/ITPortfolio/ParzelloWebsite/01_home.webp",
+        caption: {
+          en: "Home Page — Hero section, key metrics & tools overview",
+          id: "Beranda — Hero section, metrik utama & daftar teknologi",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ParzelloWebsite/02_apps.webp",
+        caption: {
+          en: "Apps Page — Published products (ZelloPOS & Ticzy)",
+          id: "Halaman Apps — Produk & aplikasi rilis (ZelloPOS & Ticzy)",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ParzelloWebsite/03_work.webp",
+        caption: {
+          en: "Projects Page — Software engineering & agency case studies",
+          id: "Halaman Proyek — Portofolio pengembangan perangkat lunak",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ParzelloWebsite/04_about.webp",
+        caption: {
+          en: "About Page — Background, philosophy & studio identity",
+          id: "Halaman Tentang — Latar belakang, filosofi & identitas studio",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ParzelloWebsite/05_blog.webp",
+        caption: {
+          en: "Blog Page — Technical articles & engineering journal",
+          id: "Halaman Blog — Artikel teknologi & jurnal rekayasa",
+        },
+      },
+      {
+        src: "/Portfolio/ITPortfolio/ParzelloWebsite/06_gallery.webp",
+        caption: {
+          en: "Gallery Page — Visual collection of products & projects",
+          id: "Halaman Galeri — Koleksi visual produk & proyek",
+        },
+      },
+    ],
   },
   {
     slug: "ticzy-money-tracker-app",

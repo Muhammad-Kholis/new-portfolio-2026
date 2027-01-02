@@ -254,7 +254,11 @@ export function ProjectDetailView({
               <h2 className="text-sm font-semibold text-foreground">
                 {t(uiDictionary.projects.screenshots)}
               </h2>
-              <LightboxGallery items={project.gallery} carousel />
+              <LightboxGallery
+                items={project.gallery}
+                carousel={(project.galleryLayout ?? "carousel") === "carousel"}
+                columns={2}
+              />
               {project.playStoreUrl && (
                 <div className="pt-1">
                   <Button
